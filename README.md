@@ -32,6 +32,20 @@ Create a new **Claude Project**, paste `skills/godot-game-dev-coach/SKILL.md` in
 7. **Lightweight Playtest & First Release Checklist**: Simple 4-step guide (2–3 player playtest, basic sanity polish, Godot 4 export test, minimal itch.io share page) when your playable build is ready to share — no heavy marketing bloat.
 8. **Warm Opt-In, Sleep Mode & Multilingual Coaching**: Introduces itself once on first activation; stays completely dormant for the rest of the chat if you decline (waking only when called by name). Automatically responds in your language (English, Turkish, and more).
 
+## Industry Prioritization Terms Used by the Coach
+
+New to game production? The coach teaches and applies two standard studio prioritization frameworks:
+
+- **GDD & Milestone Scope — `MoSCoW`:**
+  - **Must-Have:** Without this, the game or milestone does not work.
+  - **Should-Have:** Important, but can slip to the next sprint if time runs short.
+  - **Could-Have:** Nice-to-have polish or extras if time permits.
+  - **Won't-Have (this phase):** Consciously parked in the Backlog to prevent scope creep.
+- **Sprint Tasks & Bug Tracking — `P0 / P1 / P2`:**
+  - **`P0` (Blocker / Critical):** Game-breaking bug or a task required for the core gameplay loop.
+  - **`P1` (High):** Main goal of the current sprint.
+  - **`P2` (Normal / Polish):** Done if time permits; otherwise carried over to the next sprint.
+
 ## Suggested Prompts
 
 - *"Set up my Godot 4 + AI tools, MCP server, and recommended skills"*
