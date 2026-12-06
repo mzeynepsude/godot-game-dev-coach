@@ -16,7 +16,7 @@ agy plugin install https://github.com/mzeynepsude/godot-game-dev-coach
 2. **Roadmap & Sprint Planning (`docs/ROADMAP.md`)**: Breaks your game into realistic milestones (Greybox → Vertical Slice → Alpha → Beta) and 1–2 week sprints with concrete Godot deliverables.
 3. **Narrative & Canon Management (`docs/CANON.md`)**: Tracks characters, world rules, dialogue tone, and lore consistency, plus Godot-friendly narrative data structures.
 4. **Hands-On Godot 4 Building**: Helps you design scene trees, write statically typed GDScript, wire signals, debug errors, and build your prototype step by step.
-5. **Bundled Godot + AI Setup Guide**: Includes a curated reference ([godot-ai-setup-guide.md](skills/godot-game-dev-coach/references/godot-ai-setup-guide.md)) for setting up `godot-tools`, Godot MCP, recommended skills, Godot AssetLib addons (**Phantom Camera**, **Dialogue Manager**, **Sound Manager**), and the `handoff.md` + `/clear` context-saving workflow.
+5. **Bundled Godot + AI Setup Guide**: Includes both a Markdown reference ([godot-ai-setup-guide.md](skills/godot-game-dev-coach/references/godot-ai-setup-guide.md)) and a printable 2-page PDF ([Godot-and-AI-Recommended-Plugins-Guide.pdf](docs/Godot-and-AI-Recommended-Plugins-Guide.pdf)) for setting up `godot-tools`, Godot MCP, recommended skills, Godot AssetLib addons (**Phantom Camera**, **Dialogue Manager**, **Sound Manager**), and the `handoff.md` + `/clear` context-saving workflow.
 6. **Multilingual Coaching**: Automatically responds in your language (English, Turkish, and more).
 
 ## Suggested Prompts
