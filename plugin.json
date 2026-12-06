@@ -1,7 +1,7 @@
 {
   "name": "godot-game-dev-coach",
   "displayName": "Godot Game Dev Coach",
-  "logo": "assets/logo.png",
+  "logo": "assets/coach-logo.png",
   "description": "Interactive Godot 4 game development coach: Q&A-driven GDDs & modular GDD Vaults, roadmaps, sprint planning, narrative/canon tracking, Godot + AI setup guide, and hands-on GDScript & scene building.",
   "version": "1.3.0",
   "author": {
