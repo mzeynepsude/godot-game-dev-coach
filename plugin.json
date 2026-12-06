@@ -11,8 +11,8 @@
   "repository": "https://github.com/mzeynepsude/godot-game-dev-coach",
   "homepage": "https://github.com/mzeynepsude/godot-game-dev-coach",
   "suggestedPrompts": [
-    "Ask me questions to design a new Godot 4 game and write a GDD",
-    "Create a milestone roadmap and weekly sprint plan for my game idea",
+    "Set up my Godot 4 + AI tools, MCP server, and recommended skills",
+    "Ask me questions to design a Godot 4 game, GDD, and sprint roadmap",
     "Help me build my first playable Godot 4 prototype step by step"
   ]
 }
