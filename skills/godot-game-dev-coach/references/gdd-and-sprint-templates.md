@@ -1,6 +1,6 @@
 # GDD, Roadmap, Sprint & Handoff Templates
 
-Use these templates inside `docs/` so every game project starts organized, realistic, and easy to build in Godot 4.
+Use these templates inside `docs/` (alongside an empty `docs/.gdignore` file so Godot's FileSystem panel stays uncluttered) so every game project starts organized, realistic, and easy to build in Godot 4.
 
 ---
 
