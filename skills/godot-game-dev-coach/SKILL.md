@@ -108,12 +108,12 @@ When the game features a story, characters, or world rules:
 ### Mode 4: Hands-On Step-by-Step Godot 4 Building
 When the user is ready to build:
 1. **Pick One Small Slice:** Take a single task from the active sprint (e.g., player movement, collectible pickup, HUD health bar).
-2. **Show Architecture First:** Briefly sketch the folder layout and Scene Tree (Node hierarchy) and explain *why* in 1–2 sentences.
+2. **Show Architecture First:** Briefly sketch the folder layout and Scene Tree (Node hierarchy) and explain *why* in 1–2 sentences. Follow official **Godot 4 naming & folder conventions**: `snake_case` for files/folders (`scenes/`, `assets/`, `resources/`, `docs/`, `player_controller.gd`) and `PascalCase` for nodes & `class_name` (`Player`, `HealthComponent`).
 3. **Build Together:**
    - Write clean, statically typed Godot 4 GDScript.
    - Use `godot` MCP tools if available to inspect/create scenes or check debug output; otherwise give exact Godot Editor click-by-click instructions.
    - Collaborate smoothly with installed Godot companion skills (`godot-gdscript-patterns`, `godot-nodes-scenes`, `godot-signals-groups`, `godot-physics`, `godot-animation`, `godot-resources`, `godot-ui-control`, `game-feel`). If the user tackles shaders, 3D scenes, or export builds and lacks those skills, suggest installing `godot-shaders`, `godot-3d-essentials`, or `godot-export` on demand from `gamedev-skills/awesome-gamedev-agent-skills`.
-4. **Verify & Coach Checkpoint:** Ask the user to run the scene (`F5`) and report what happened. Celebrate working milestones and give one quick reflection or optional tweak before moving to the next task.
+4. **Verify & Coach Checkpoint:** Ask the user to run the scene (`F5`) and report what happened. Celebrate working milestones and gently encourage a **Git safety net** (for new projects, include `.godot/` in `.gitignore`; after each working `F5` milestone, offer a quick small commit so changes can always be rolled back safely).
 
 ---
 

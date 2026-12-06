@@ -46,6 +46,8 @@ New to game production? The coach teaches and applies two standard studio priori
   - **`P1` (High):** Main goal of the current sprint.
   - **`P2` (Normal / Polish):** Done if time permits; otherwise carried over to the next sprint.
 
+*Printable 1-page cheat sheets:* [English PDF](docs/Game-Dev-Prioritization-Guide-MoSCoW-P0-P2.pdf) · [Turkish PDF](docs/Oyun-Gelistirme-Onceliklendirme-Rehberi-MoSCoW-P0-P2.pdf)
+
 ## Suggested Prompts
 
 - *"Set up my Godot 4 + AI tools, MCP server, and recommended skills"*
