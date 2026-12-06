@@ -41,14 +41,16 @@ Use these templates inside `docs/` so every game project starts organized, reali
 - **Autoloads (Singletons):** `GameManager`, `EventBus` (only if truly global)
 - **Custom Resources (`.tres`):** <e.g., `WeaponData`, `EnemyStats`, `DialogueNode`>
 
-## 6. Scope Guard: MVP vs. Later Phases
-### MVP (Must-Have for First Playable)
-- [ ] <Core movement + 1 primary mechanic>
-- [ ] <1 test level + win/lose loop>
-- [ ] <Minimal HUD>
-
-### Later Phases / Backlog (Do NOT build during M1)
-- [ ] <Extra bosses, cosmetics, skill trees, multiplayer, etc.>
+## 6. Scope Guard — MoSCoW Prioritization (Industry Standard)
+- **Must-Have (MVP — required for M1 playable):**
+  - [ ] <Core movement + 1 primary mechanic>
+  - [ ] <1 test level + win/lose loop>
+- **Should-Have (important, can slip to next sprint if needed):**
+  - [ ] <Minimal HUD + basic audio feedback>
+- **Could-Have (nice polish if time permits):**
+  - [ ] <Extra juice, screen shake, particle effects>
+- **Won't-Have (this milestone — parked in Backlog to prevent scope creep):**
+  - [ ] <Extra bosses, cosmetics, skill trees, multiplayer, etc.>
 ```
 
 ---
@@ -98,10 +100,11 @@ Each Element card includes a compact **Attributes** table (name, stats, tags, st
 - **Duration:** <e.g., 1 week / 6 hours>
 - **Sprint Goal:** <One concrete sentence>
 
-## Tasks (1–3 hours each)
-- [ ] **T1:** Create project folder structure and InputMap actions → `project.godot`
-- [ ] **T2:** Build `player.tscn` (`CharacterBody2D`) with typed movement script → `scenes/player/player.gd`
-- [ ] **T3:** Build greybox test arena with collisions → `scenes/levels/test_arena.tscn`
+## Tasks (1–3 hours each — `P0` Blocker/Core, `P1` Sprint Goal, `P2` Polish/If Time)
+- [ ] **[P0] T1:** Create project folder structure and InputMap actions → `project.godot`
+- [ ] **[P0] T2:** Build `player.tscn` (`CharacterBody2D`) with typed movement script → `scenes/player/player.gd`
+- [ ] **[P1] T3:** Build greybox test arena with collisions → `scenes/levels/test_arena.tscn`
+- [ ] **[P2] T4:** Add basic placeholder sound or camera smoothing → `scenes/player/player.tscn`
 
 ## Definition of Done (DoD)
 - Pressing `F5` launches `test_arena.tscn`, player moves smoothly without snagging, and zero errors appear in the Godot Debugger.

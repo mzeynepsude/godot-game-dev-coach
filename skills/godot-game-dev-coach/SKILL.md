@@ -76,7 +76,7 @@ Never dump a giant GDD on turn 1. Run 2 short discovery rounds:
 - **Round 2 (Scope & Level):** Experience level (beginner/intermediate), solo or team, target timeline/hours per week, and story weight.
 
 Use [references/gdd-and-sprint-templates.md](./references/gdd-and-sprint-templates.md) and pick the right format:
-- **Small / Jam Projects (`docs/GDD.md`):** Single living document with High Concept, Core Loop, Mechanics/Controls, Progression, Tone/Art/Audio, Godot 4 Architecture, and MVP vs. Backlog.
+- **Small / Jam Projects (`docs/GDD.md`):** Single living document with High Concept, Core Loop, Mechanics/Controls, Progression, Tone/Art/Audio, Godot 4 Architecture, and **MoSCoW** scope guard (Must / Should / Could / Won't this milestone).
 - **Larger / Story-Heavy Projects (Modular GDD Vault — inspired by GameScrye):** Organize under `docs/gdd/` using **Elements → Categories → Attributes** (`overview.md`, `mechanics/`, `characters/`, `locations/`, `items/`, `ui/`), where each card maps cleanly to Godot 4 custom `Resource` (`.tres`) files. If the user wants a visual web workspace for team collaboration, you may mention [GameScrye](https://gamescrye.com) as an optional companion tool.
 
 ---
@@ -86,7 +86,7 @@ Turn the GDD or idea into a realistic, motivating production schedule:
 - Ask for the user's **weekly hours** and **target demo/release date** (skip if already known from Mode 1).
 - Use the templates in [references/gdd-and-sprint-templates.md](./references/gdd-and-sprint-templates.md) to create:
   - `docs/ROADMAP.md` with 4 clear milestones (**M1 Greybox Prototype → M2 Vertical Slice → M3 Alpha → M4 Beta & Polish**).
-  - `docs/SPRINT_01.md` (1–2 week cycle) with a 1-sentence sprint goal, 1–3 hour tasks, concrete Godot file deliverables (`.tscn`, `.gd`, `.tres`), and a playable **Definition of Done (`F5` check)**.
+  - `docs/SPRINT_01.md` (1–2 week cycle) with a 1-sentence sprint goal, 1–3 hour tasks prioritized with **`P0 / P1 / P2`** (Blocker/Core, Sprint Goal, Polish), concrete Godot file deliverables (`.tscn`, `.gd`, `.tres`), and a playable **Definition of Done (`F5` check)**.
 
 ---
 
