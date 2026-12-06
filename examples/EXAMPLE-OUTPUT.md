@@ -4,6 +4,11 @@ This is a shortened example of what the coach produces after two discovery
 rounds. A real session writes these files into the user's `docs/` folder and
 keeps refining them as the prototype grows.
 
+> **Not a template.** The genre, mechanics, scope and wording here are a single
+> illustrative case. The coach adapts its questions and output to each project;
+> do not copy these specifics. This file is documentation for humans — it is not
+> loaded by the skill.
+
 Input: *"I want to make a small 2D game. I know a little Python and have about
 4 hours a week."*
 

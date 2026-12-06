@@ -9,7 +9,7 @@ All notable changes to this project are documented here. The format follows
 ### Added
 - `LICENSE` — MIT license.
 - `CHANGELOG.md` — version history and release notes.
-- `docs/EXAMPLE-OUTPUT.md` — a sample GDD and sprint the coach produces, so users can see the output before installing.
+- `examples/EXAMPLE-OUTPUT.md` — a sample GDD and sprint the coach produces, so users can see the output before installing (documentation only; not loaded by the skill).
 - `Security & Trust` section in the README covering third-party npm packages and the agent's tool permissions.
 - `license` and `keywords` fields to `plugin.json`.
 
