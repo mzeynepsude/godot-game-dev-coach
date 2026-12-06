@@ -1,0 +1,18 @@
+{
+  "name": "ogk-godot-egitmen",
+  "displayName": "OGK Godot Eğitmen Asistanı",
+  "logo": "assets/logo.png",
+  "description": "Godot 4 oyun geliştirme eğitmen asistanı: soru-cevapla GDD, yol haritası, sprint planlama, senaryo/canon takibi ve adım adım oyun geliştirme rehberliği.",
+  "version": "1.0.0",
+  "author": {
+    "name": "mzeynepsude",
+    "url": "https://github.com/mzeynepsude"
+  },
+  "repository": "https://github.com/mzeynepsude/ogk-godot-egitmen",
+  "homepage": "https://github.com/mzeynepsude/ogk-godot-egitmen",
+  "suggestedPrompts": [
+    "Yeni bir Godot oyunu tasarlayalım, bana sorular sorarak GDD çıkaralım",
+    "Oyun fikrim için yol haritası ve haftalık sprint planı oluştur",
+    "Godot'ta ilk oynanabilir prototipimi adım adım birlikte yapalım"
+  ]
+}
