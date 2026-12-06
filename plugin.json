@@ -1,18 +1,18 @@
 {
-  "name": "ogk-godot-egitmen",
-  "displayName": "OGK Godot Eğitmen Asistanı",
+  "name": "godot-game-dev-coach",
+  "displayName": "Godot Game Dev Coach",
   "logo": "assets/logo.png",
-  "description": "Godot 4 oyun geliştirme eğitmen asistanı: soru-cevapla GDD, yol haritası, sprint planlama, senaryo/canon takibi ve adım adım oyun geliştirme rehberliği.",
+  "description": "Interactive Godot 4 game development coach: guides you through Q&A-driven GDD creation, roadmaps, sprint planning, narrative/canon tracking, and hands-on GDScript & scene building.",
   "version": "1.0.0",
   "author": {
     "name": "mzeynepsude",
     "url": "https://github.com/mzeynepsude"
   },
-  "repository": "https://github.com/mzeynepsude/ogk-godot-egitmen",
-  "homepage": "https://github.com/mzeynepsude/ogk-godot-egitmen",
+  "repository": "https://github.com/mzeynepsude/godot-game-dev-coach",
+  "homepage": "https://github.com/mzeynepsude/godot-game-dev-coach",
   "suggestedPrompts": [
-    "Yeni bir Godot oyunu tasarlayalım, bana sorular sorarak GDD çıkaralım",
-    "Oyun fikrim için yol haritası ve haftalık sprint planı oluştur",
-    "Godot'ta ilk oynanabilir prototipimi adım adım birlikte yapalım"
+    "Ask me questions to design a new Godot 4 game and write a GDD",
+    "Create a milestone roadmap and weekly sprint plan for my game idea",
+    "Help me build my first playable Godot 4 prototype step by step"
   ]
 }

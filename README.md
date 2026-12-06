@@ -1,24 +1,25 @@
-# OGK Godot Eğitmen Asistanı
+# Godot Game Dev Coach
 
-Godot 4 ile oyun geliştirme sürecinde sana soru sorarak rehberlik eden ve oyunu adım adım birlikte inşa etmene yardım eden **Google Antigravity** eklentisi.
+An interactive **Google Antigravity** plugin for Godot 4 game developers — guiding you from raw idea to playable game through Q&A-driven GDDs, roadmaps, sprint planning, narrative/canon tracking, and hands-on GDScript & scene building.
 
-## Kurulum
+## Installation
 
-Antigravity CLI (`agy`) ile tek komutla kurabilirsin:
+Install directly with the Antigravity CLI (`agy`):
 
 ```bash
-agy plugin install https://github.com/mzeynepsude/ogk-godot-egitmen
+agy plugin install https://github.com/mzeynepsude/godot-game-dev-coach
 ```
 
-## Neler Yapar?
+## What It Does
 
-1. **Soru-Cevapla GDD (Game Design Document):** Önce kısa ve net sorular sorarak oyun fikrini netleştirir, ardından `docs/GDD.md` çıkarır.
-2. **Yol Haritası (Roadmap) & Sprint Planlama:** Projeyi Milestone'lara (Gri Kutu Prototip → Dikey Kesit → Alpha → Beta) ve haftalık küçük görevlere böler, kapsam taşmasını (scope creep) engeller.
-3. **Senaryo & Canon Yönetimi:** Hikâye akışı, karakterler, diyaloglar ve evren tutarlılığını (`docs/CANON.md`) takip eder.
-4. **Adım Adım Godot 4 Geliştirme:** Sahne/Node ağacı, tipli GDScript, signal mimarisi ve hata ayıklama adımlarında oyunu doğrudan birlikte kurmana yardım eder.
+1. **Q&A-Driven GDD (`docs/GDD.md`)**: Asks focused questions first to clarify your genre, hook, core loop, and MVP scope before generating a structured Game Design Document.
+2. **Roadmap & Sprint Planning (`docs/ROADMAP.md`)**: Breaks your game into realistic milestones (Greybox → Vertical Slice → Alpha → Beta) and 1–2 week sprints with concrete Godot deliverables.
+3. **Narrative & Canon Management (`docs/CANON.md`)**: Tracks characters, world rules, dialogue tone, and lore consistency, plus Godot-friendly narrative data structures.
+4. **Hands-On Godot 4 Building**: Helps you design scene trees, write statically typed GDScript, wire signals, debug errors, and build your prototype step by step.
+5. **Multilingual Coaching**: Automatically responds in your language (English, Turkish, and more).
 
-## Örnek Başlangıç Komutları
+## Suggested Prompts
 
-- *"Yeni bir Godot oyunu tasarlayalım, bana sorular sorarak GDD çıkaralım"*
-- *"Oyun fikrim için yol haritası ve haftalık sprint planı oluştur"*
-- *"Godot'ta ilk oynanabilir prototipimi adım adım birlikte yapalım"*
+- *"Ask me questions to design a new Godot 4 game and write a GDD"*
+- *"Create a milestone roadmap and weekly sprint plan for my game idea"*
+- *"Help me build my first playable Godot 4 prototype step by step"*
