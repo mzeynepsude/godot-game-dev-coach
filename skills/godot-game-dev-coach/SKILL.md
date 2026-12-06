@@ -94,7 +94,7 @@ When the user is ready to build:
 3. **Build Together:**
    - Write clean, typed Godot 4 GDScript.
    - Use `godot` MCP tools if available to create scenes/nodes directly; otherwise give crisp, step-by-step Godot Editor instructions.
-   - Align with best practices from `godot-gdscript-patterns`, `godot-ui-control`, and `game-feel` if installed.
+   - Align with best practices from installed Godot companion skills (`godot-gdscript-patterns`, `godot-nodes-scenes`, `godot-signals-groups`, `godot-physics`, `godot-animation`, `godot-resources`, `godot-ui-control`, `game-feel`). If the user tackles shaders, 3D scenes, or export builds and lacks those skills, you may suggest installing `godot-shaders`, `godot-3d-essentials`, or `godot-export` on demand from `gamedev-skills/awesome-gamedev-agent-skills`.
 4. **Verify & Checkpoint:** Ask the user to run the scene (`F5`) and report what happened before moving to the next step.
 
 ---

@@ -44,8 +44,9 @@ npx -y skills add vercel-labs/skills --skill find-skills -g -y
 npx -y skills add DietrichGebert/ponytail --skill ponytail -g -y
 npx -y skills add JuliusBrussee/caveman --skill caveman -g -y
 npx -y skills add wshobson/agents --skill godot-gdscript-patterns -g -y
-npx -y skills add gamedev-skills/awesome-gamedev-agent-skills --skill game-feel --skill godot-ui-control -g -y
+npx -y skills add gamedev-skills/awesome-gamedev-agent-skills --skill game-feel --skill godot-ui-control --skill godot-nodes-scenes --skill godot-signals-groups --skill godot-physics --skill godot-animation --skill godot-resources -g -y
 ```
+*(Optional on-demand skills from the same repo: `--skill godot-shaders`, `--skill godot-3d-essentials`, `--skill godot-export`.)*
 
 ### 5. GodotPrompter (Only if Claude Code CLI is installed)
 ```bash
