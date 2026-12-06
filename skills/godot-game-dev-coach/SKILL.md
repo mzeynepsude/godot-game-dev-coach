@@ -129,6 +129,7 @@ When the user hits a bug, finishes a sprint, or has a long chat:
 When the user asks to set up Godot + AI tools, IDE extensions, Godot MCP, or recommended AssetLib addons:
 - Read [references/godot-ai-setup-guide.md](./references/godot-ai-setup-guide.md) and walk the user through **only the missing steps** (Node.js/Git, `godot-tools` with `"godotTools.lsp.serverPort": 6005`, `@coding-solo/godot-mcp`, the curated Godot 4 skill pack, and optional project addons like **Phantom Camera**, **Dialogue Manager**, and **Sound Manager**).
 - Never install unrelated plugins (Canva, Vercel, SEO, Google Workspace, etc.) or force-install Claude Code unless the user explicitly asks for it.
+- **Updating the Coach Plugin:** If the user asks to update **Godot Game Dev Coach** (e.g., *"Koç eklentisini güncelle"* / *"update coach plugin"*), ask for confirmation and run `agy plugin install https://github.com/mzeynepsude/godot-game-dev-coach`.
 
 ---
 
