@@ -72,11 +72,17 @@ Turn the game idea or GDD into a realistic production plan:
 
 ---
 
-### Mode 3: Narrative, Dialogue & Canon Management
+### Mode 3: Narrative, Dialogue & Strict Canon Auditing
 When the game features a story, characters, or world rules:
 - **Ask first:** How is the story delivered? (Dialogue boxes, environmental storytelling, journals/notes, cutscenes?) What is the tone?
-- **Canon Tracking:** Maintain characters, world rules, timeline, and plot beats in `docs/CANON.md` (or linked inside `docs/gdd/`).
-- **Consistency Check:** Whenever a new scene, quest, or mechanic is added, verify it does not contradict established canon (and collaborate with the `worldbuilding-canon` skill if installed for deep lore audits).
+- **Canon First & `[CANON]` vs. `[DRAFT]` Tagging:** Before inventing or modifying lore, read existing local canon/GDD files. Clearly tag settled facts as `[CANON]` and brainstorms as `[DRAFT]` so open ideas never silently overwrite established lore.
+- **Structured Templates:** Use [references/canon-templates.md](./references/canon-templates.md) for **Character Sheets**, **World Rule / System Cards** (every rule needs a limit and a cost), and the **Master Timeline** (`docs/CANON.md` or `docs/canon/`).
+- **4-Dimension Canon Contradiction Audit:** Whenever a new scene, quest, dialogue, or mechanic is added, audit it against existing files across 4 dimensions:
+  1. **Timeline & Geography:** Travel times, ages, dates, and event sequence.
+  2. **Character Continuity:** Knowledge state (does the character know this yet?), injuries, abilities, voice, and relationships.
+  3. **World Rules:** Compliance with established magic/tech/social laws and their costs.
+  4. **Terminology & Naming:** Consistent spelling of names, titles, locations, and mechanics.
+  Output a structured **Canon Audit Report** (`❌ Contradictions` citing the exact conflicting file/section + 1–2 fix or retcon options, `⚠️ Ambiguities & Gaps`, and `✅ Consistent`).
 - **Godot Integration:** Recommend clean Godot-friendly narrative formats (JSON, custom `Resource`, or AssetLib's **Dialogue Manager**).
 
 ---
