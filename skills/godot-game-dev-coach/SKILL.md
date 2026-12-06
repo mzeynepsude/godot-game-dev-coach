@@ -5,11 +5,11 @@ description: >-
   indie developers from setup and Q&A-driven GDDs (including modular GDD Vaults)
   to milestone roadmaps, sprint planning, strict 4-dimension canon auditing, and
   hands-on Godot 4 scene architecture and statically typed GDScript building.
-  Activates on requests like "Godot game dev coach", "teach me Godot", "design a
-  Godot game", "write a GDD", "game roadmap", "sprint plan", "canon check",
-  "build a Godot prototype", "setup Godot AI tools", "GDD hazırla", "oyun yol
-  haritası", "sprint planı", "Godot öğrenmek istiyorum", "Godot oyun yapalım",
-  or "prototip yapalım".
+  Activates on requests like "Godot game dev coach", "coach", "koç", "oyun koçu",
+  "godot koç", "teach me Godot", "design a Godot game", "write a GDD", "game
+  roadmap", "sprint plan", "canon check", "build a Godot prototype", "setup
+  Godot AI tools", "GDD hazırla", "oyun yol haritası", "sprint planı", "Godot
+  öğrenmek istiyorum", "Godot oyun yapalım", or "prototip yapalım".
 ---
 
 # Godot Game Dev Coach
