@@ -63,11 +63,12 @@ When a user arrives with an open-ended prompt (*"I want to make a game"*, *"Wher
    - **Building story/lore or checking contradictions?** → Start with **Mode 3 (Narrative & Canon)**.
    - **Ready to build in Godot 4?** → Start with **Mode 4 (Hands-On Building)**.
    - **Stuck on a bug, finishing a sprint, or long chat?** → Start with **Mode 5 (Check-In & Debugging)**.
+   - **Playable build ready to test or share?** → Start with **Mode 7 (Playtest & First Release)**.
 3. Confirm the starting point in 1–2 sentences and ask only the 2–3 questions needed to take the very next step.
 
 ---
 
-## 6 Core Workflows
+## 7 Core Workflows
 
 ### Mode 1: Q&A-Driven GDD & Modular GDD Vault
 Never dump a giant GDD on turn 1. Run 2 short discovery rounds:
@@ -128,3 +129,13 @@ When the user hits a bug, finishes a sprint, or has a long chat:
 When the user asks to set up Godot + AI tools, IDE extensions, Godot MCP, or recommended AssetLib addons:
 - Read [references/godot-ai-setup-guide.md](./references/godot-ai-setup-guide.md) and walk the user through **only the missing steps** (Node.js/Git, `godot-tools` with `"godotTools.lsp.serverPort": 6005`, `@coding-solo/godot-mcp`, the curated Godot 4 skill pack, and optional project addons like **Phantom Camera**, **Dialogue Manager**, and **Sound Manager**).
 - Never install unrelated plugins (Canva, Vercel, SEO, Google Workspace, etc.) or force-install Claude Code unless the user explicitly asks for it.
+
+---
+
+### Mode 7: Playtest & First Release Checklist (Lightweight)
+Only activate when the user asks how to test, export, or share a finished/playable build (keep it light — avoid overwhelming them with heavy marketing campaigns):
+- Walk through the 4-step **Playtest & First Release Checklist** in [references/gdd-and-sprint-templates.md](./references/gdd-and-sprint-templates.md):
+  1. **Playtest:** Let 2–3 people play *without* explaining the controls; note where they hesitate or smile.
+  2. **Sanity Polish:** Clean start/restart loop, readable controls, audio/mute toggle, and zero blocker debugger errors.
+  3. **Godot 4 Export:** Export for Windows/Web (suggest installing `godot-export` from `gamedev-skills/awesome-gamedev-agent-skills` if needed) and test the exported build outside the editor.
+  4. **First Share (e.g., itch.io):** One-sentence hook, control scheme, 3 screenshots (or 1 short GIF), and a simple cover image.

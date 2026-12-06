@@ -121,3 +121,33 @@ Each Element card includes a compact **Attributes** table (name, stats, tags, st
 5. **What Didn't Work & Why:** <Dead ends or bugs to avoid repeating>
 6. **Next Step:** <The exact single next task to resume with>
 ```
+
+---
+
+## 6. Playtest & First Release Checklist (Lightweight — Export / itch.io)
+
+```markdown
+# Playtest & Release Checklist — <Game Title>
+
+## 1. Playtest (2–3 Players)
+- [ ] Watch players try the game **without explaining the controls first**
+- [ ] Note top 3 moments where players got confused or stuck
+- [ ] Fix blocker issues only (park big new features in Backlog)
+
+## 2. Basic Sanity Polish
+- [ ] Clear title / start action and easy restart after game over
+- [ ] Controls visible in-game or on the page description
+- [ ] Master volume / mute works cleanly
+- [ ] Zero crash/blocker errors in Godot Debugger
+
+## 3. Godot 4 Export
+- [ ] Install Export Templates (`Editor → Manage Export Templates`)
+- [ ] Export target build (Web HTML5 and/or Windows `.exe`)
+- [ ] Run and test the exported build **outside** the Godot Editor
+
+## 4. Minimal itch.io / Share Page
+- [ ] Title + one-sentence hook
+- [ ] Controls list + known issues (if prototype)
+- [ ] 3 clear gameplay screenshots (or 1 short GIF)
+- [ ] Simple cover image (`630×500` recommended for itch.io)
+```
