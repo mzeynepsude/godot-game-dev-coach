@@ -4,11 +4,22 @@ An interactive **Google Antigravity** plugin for Godot 4 game developers — gui
 
 ## Installation
 
+### Google Antigravity (Full Plugin)
 Install directly with the Antigravity CLI (`agy`):
 
 ```bash
 agy plugin install https://github.com/mzeynepsude/godot-game-dev-coach
 ```
+
+### Claude Code (Skill + References)
+Install via the open Agent Skills CLI:
+
+```bash
+npx -y skills add mzeynepsude/godot-game-dev-coach --agent claude-code -g -y
+```
+
+### Claude.ai (Web / Desktop)
+Create a new **Claude Project**, paste `skills/godot-game-dev-coach/SKILL.md` into **Project Instructions**, and upload the 3 files under `skills/godot-game-dev-coach/references/`.
 
 ## What It Does
 
