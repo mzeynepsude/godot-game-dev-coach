@@ -16,6 +16,14 @@ With **Godot Game Dev Coach** installed, simply ask your AI assistant:
 
 Install **only** the curated Godot + AI stack below. Do not install unrelated plugins (Canva, Vercel, SEO, marketing, Google Workspace, etc.) during initial setup. **Do not install Claude Code unless the user explicitly asks for it** — Antigravity alone is sufficient.
 
+> **Safety check before installing.** Everything below except the coach itself is a
+> third-party package or extension (`@coding-solo/godot-mcp`, `godot-tools`,
+> `vscode-pdf`, external skill repositories). None of them are audited or endorsed
+> by this project, and global npm installs may run package scripts. Name each tool,
+> say what it does, and get explicit confirmation before running an install command
+> or editing `settings.json` / MCP configuration. This repository itself ships no
+> executable code.
+
 ### 1. Check Node.js and Git
 - Run `node -v`, `npm -v`, and `git --version` (Git is required for cloning skills and plugins).
 - If missing, ask the user for confirmation and install:
