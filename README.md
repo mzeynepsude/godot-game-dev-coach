@@ -125,5 +125,5 @@ binaries.
 
 ## License
 
-[MIT](LICENSE) © 2026 mzeynepsude. You may use, modify, and redistribute this
-project with attribution.
+[MIT](LICENSE) © 2026 Zeynep Sude Mutlu (mzeynepsude). You may use, modify, and
+redistribute this project with attribution.
