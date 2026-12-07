@@ -4,6 +4,18 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [1.4.5] - 2026-12-07
+
+### Added
+- **Beginner Quick Start** route in Step 0: setup → first visible result (`F5`) → five-bullet GDD → sprint. First-time users no longer start with a full GDD.
+- **Mode 6, Step 0:** install Godot 4 itself and create an empty project before any AI tooling.
+- Plain-language beginner phrasing for Mode 1 discovery questions ("What does the player do most of the time?").
+- Download & asset links: Godot (official/Steam/Epic), Antigravity IDE, Kenney / Poly Pizza / Quaternius, optional Evren API (flagged as third-party).
+
+### Changed
+- Setup guide now numbers Godot installation as Step 0 and requires a running editor before tooling.
+- Agent definition documents the Beginner Quick Start and the Godot-first setup order.
+
 ## [1.4.4] - 2026-12-07
 
 ### Added

@@ -1,6 +1,6 @@
 # Godot Game Dev Coach
 
-[![Version](https://img.shields.io/badge/version-1.4.4-blue)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.4.5-blue)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Godot](https://img.shields.io/badge/Godot-4.x-478cbf)](https://godotengine.org)
 
@@ -9,11 +9,11 @@ game developers — guiding you from raw idea to playable game through Q&A-drive
 GDDs, modular GDD Vaults, roadmaps, sprint planning, narrative/canon tracking,
 Godot + AI environment setup, and hands-on GDScript & scene building.
 
-Latest release: **1.4.4** — see [CHANGELOG.md](CHANGELOG.md).
+Latest release: **1.4.5** — see [CHANGELOG.md](CHANGELOG.md).
 
 ## Requirements
 
-- **Godot 4** (Standard edition) for the hands-on building modes.
+- **Godot 4** (Standard edition) for the hands-on building modes — [official download](https://godotengine.org/download/) · [Steam](https://store.steampowered.com/app/404790/Godot_Engine/) · [Epic](https://store.epicgames.com/p/godot-engine).
 - **Google Antigravity** for the full plugin, or **Claude Code** for the skill.
 - Node.js and Git only if you use the setup guide (Mode 6).
 
@@ -65,6 +65,13 @@ npx -y skills add mzeynepsude/godot-game-dev-coach --agent claude-code -g -y
 
 There is no automatic update path for Claude.ai projects; re-paste the files after
 a new release.
+
+## Download & Assets
+
+- **Godot 4:** [official](https://godotengine.org/download/) · [Steam](https://store.steampowered.com/app/404790/Godot_Engine/) · [Epic](https://store.epicgames.com/p/godot-engine)
+- **Antigravity IDE:** <https://antigravity.google/>
+- **Free 2D/3D assets:** [Kenney](https://kenney.nl/assets) · [Poly Pizza](https://poly.pizza) · [Quaternius](https://quaternius.com)
+- **Optional third-party API:** [Evren API](https://evren.ssyz.org.tr) (free tier, 15M tokens) — not affiliated with this project; review its terms.
 
 ## What It Does
 

@@ -10,6 +10,22 @@ With **Godot Game Dev Coach** installed, simply ask your AI assistant:
 
 > *"Set up my Godot 4 + AI tools, MCP server, and recommended skills."*
 
+## Download & Asset Links
+
+**Engine & IDE**
+- Godot 4 (Official — Standard): <https://godotengine.org/download/>
+- Godot (Steam): <https://store.steampowered.com/app/404790/Godot_Engine/>
+- Godot (Epic Games): <https://store.epicgames.com/p/godot-engine>
+- Antigravity IDE: <https://antigravity.google/>
+
+**Free 2D / 3D assets**
+- Kenney (2D/3D, CC0): <https://kenney.nl/assets>
+- Poly Pizza (3D): <https://poly.pizza>
+- Quaternius (low-poly 3D): <https://quaternius.com>
+
+**Optional third-party API**
+- Evren API (free tier, 15M tokens): <https://evren.ssyz.org.tr> — not affiliated with this project; review its terms and limits before use.
+
 ---
 
 ## Step-by-Step Setup Instructions (For AI Assistants)
@@ -23,6 +39,16 @@ Install **only** the curated Godot + AI stack below. Do not install unrelated pl
 > say what it does, and get explicit confirmation before running an install command
 > or editing `settings.json` / MCP configuration. This repository itself ships no
 > executable code.
+
+### 0. Install Godot 4 and Create a Project
+
+Do this **before** any AI tooling:
+
+- Confirm Godot 4 (Standard) is installed: run `godot --version`, or try opening the editor.
+- If missing, download the Standard edition from <https://godotengine.org/download/> (Steam: <https://store.steampowered.com/app/404790/Godot_Engine/>, Epic: <https://store.epicgames.com/p/godot-engine>). On Windows, `winget install Godot.Godot` also works.
+- Launch Godot → **New Project** → name it (e.g. `MyFirstGame`) → **Create & Edit**.
+- Open the same project folder in the IDE (`File → Open Folder`).
+- **Verify:** the editor opens with an empty scene and `F5` is available. Only then continue.
 
 ### 1. Check Node.js and Git
 - Run `node -v`, `npm -v`, and `git --version` (Git is required for cloning skills and plugins).
@@ -75,7 +101,7 @@ claude plugin install godot-prompter@skillsmith
 ---
 
 ## Prerequisites & Connection Test
-- **Prerequisites:** Only **Godot 4 (Standard edition)** and **Antigravity IDE** are required beforehand.
+- **Prerequisites:** **Godot 4 (Standard edition)** and **Antigravity IDE**. If Godot is not installed, do **Step 0** above first.
 - **Connection Test:** Open a new chat and ask: *"Check my Godot version with Godot MCP."* Seeing your Godot version confirms everything is wired up.
 
 ### 3-Step Workflow
