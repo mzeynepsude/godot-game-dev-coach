@@ -4,6 +4,13 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [1.4.7] - 2026-12-07
+
+### Changed
+- Experience is inferred from the user's wording and the workspace; the coach no longer asks "Is this your first game?" every session.
+- If the level is genuinely unknown, the coach asks once and stores the answer in `docs/COACH.md` (`level: beginner|experienced`), then reads it in later sessions.
+- Beginner pacing starts only when the user explicitly says this is their first Godot project.
+
 ## [1.4.6] - 2026-12-07
 
 ### Added
