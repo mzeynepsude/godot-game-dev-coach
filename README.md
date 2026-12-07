@@ -1,6 +1,6 @@
 # Godot Game Dev Coach
 
-[![Version](https://img.shields.io/badge/version-1.4.7-blue)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.4.8-blue)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Godot](https://img.shields.io/badge/Godot-4.x-478cbf)](https://godotengine.org)
 
@@ -9,13 +9,12 @@ game developers — guiding you from raw idea to playable game through Q&A-drive
 GDDs, modular GDD Vaults, roadmaps, sprint planning, narrative/canon tracking,
 Godot + AI environment setup, and hands-on GDScript & scene building.
 
-Latest release: **1.4.7** — see [CHANGELOG.md](CHANGELOG.md).
+Latest release: **1.4.8** — see [CHANGELOG.md](CHANGELOG.md).
 
-**Who it's for:** first-time Godot users who need a guided first slice, and
-returning developers starting a new project who want a repeatable
-GDD → roadmap → sprint kickoff. Small games and jam prototypes take a lighter
-track. The coach does not re-ask your experience every session: it infers the
-level and stores it in `docs/COACH.md` when it has to ask once.
+**What it helps with:** building a GDD question by question, turning it into a
+roadmap and sprint plan, then building the game in Godot 4 with someone who
+suggests the next step and reminds you to test. It works for a first project or
+a tenth — no level labels, no experience quiz.
 
 ## Requirements
 
@@ -81,7 +80,7 @@ a new release.
 
 ## What It Does
 
-1. **Adaptive Coaching, Project Triage & Clean Discipline**: Inspects existing workspace files first (`project.godot`, `docs/`, `handoff.md`), adapts to your level (**Beginner / Intermediate / Game Jam**), applies strict **Godot 4** standards (typed GDScript, *Call Down / Signal Up*, `snake_case` files & `docs/.gdignore`, named `InputMap`/Physics Layers), shares a short *what & why* mini-plan before editing, leads with 1 clear recommendation, suggests `F5` checks (2-nudge cap), and keeps a calm, objective mentor tone.
+1. **Collaborative Coaching & Project Discipline**: Inspects existing workspace files first (`project.godot`, `docs/`, `handoff.md`), adapts depth to what you ask for, applies strict **Godot 4** standards (typed GDScript, *Call Down / Signal Up*, `snake_case` files & `docs/.gdignore`, named `InputMap`/Physics Layers), shares a short *what & why* mini-plan before editing, leads with 1 clear recommendation, suggests `F5` checks (2-nudge cap), and keeps a calm, objective mentor tone.
 2. **Q&A-Driven GDD & Modular GDD Vault (`docs/GDD.md` or `docs/gdd/`)**: Asks focused questions first to clarify your genre, hook, core loop, and MVP scope using bundled templates ([gdd-and-sprint-templates.md](skills/godot-game-dev-coach/references/gdd-and-sprint-templates.md)). Supports both single-file GDDs for game jams and modular **Elements → Categories → Attributes** GDD Vaults that map cleanly to Godot 4 `Resource` data models.
 3. **Roadmap & Sprint Planning (`docs/ROADMAP.md` & `docs/SPRINT_01.md`)**: Breaks your game into realistic milestones (Greybox → Vertical Slice → Alpha → Beta) and 1–2 week sprints with 1–3h tasks and playable `F5` Definition of Done checks.
 4. **Narrative & Strict Canon Auditing (`docs/CANON.md` & `docs/canon/`)**: Tags settled lore (`[CANON]`) vs. proposals (`[DRAFT]`), provides Character Sheet, World Rule, and Master Timeline templates ([canon-templates.md](skills/godot-game-dev-coach/references/canon-templates.md)), and runs 4-dimension contradiction audits (Timeline & Geography, Character Continuity, World Rules, Terminology & Naming) with `❌ / ⚠️ / ✅` reports.

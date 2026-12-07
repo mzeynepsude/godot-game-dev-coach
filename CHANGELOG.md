@@ -4,6 +4,17 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [1.4.8] - 2026-12-07
+
+### Changed
+- Simplified the skill to its core purpose: build the GDD together, turn it into a roadmap and sprint, coach the build.
+- Removed experience labels (beginner / experienced), the calibration question, and the `docs/COACH.md` level file.
+- Removed micro-rules (question counts, nudge caps, fixed intro script) so the coach can adapt naturally; the workflow sections are shorter and plainer.
+- The coach now works by suggestion and collaboration: ask, recommend, suggest an order, remind about `F5`, update the docs.
+
+### Removed
+- The numbered 7-mode structure and the experience-based routing table.
+
 ## [1.4.7] - 2026-12-07
 
 ### Changed
