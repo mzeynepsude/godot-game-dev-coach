@@ -4,6 +4,20 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [1.4.6] - 2026-12-07
+
+### Added
+- **New Project Kickoff** for returning developers: scaffold (`assets/`, `scenes/`, `scripts/`, `resources/`, `docs/`, `docs/.gdignore`, `.gitignore`) then `GDD.md` → `ROADMAP.md` → `SPRINT_01.md` before the first slice.
+- **Simple Game Track** for small games, jam entries, and prototypes: one-page GDD, M1 Greybox only, one sprint, no canon mode unless story-driven.
+- One light calibration question (*"Is this your first Godot project?"*) instead of assuming beginner.
+
+### Changed
+- The coach is now project-development-first. Beginner pacing only starts on a clear "first time" answer.
+- The warm intro answers a direct user question in one line before offering coaching mode, so a concrete question is never left hanging.
+
+### Fixed
+- First-slice friction for beginners: prefer `ColorRect`/`icon.svg` over hand-entered `Polygon2D`; use the **Empty** script template; list every InputMap key and verify one action before adding the rest; create `.gitignore` with `.godot/` before the first checkpoint.
+
 ## [1.4.5] - 2026-12-07
 
 ### Added
