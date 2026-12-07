@@ -4,6 +4,11 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [1.4.10] - 2026-12-07
+
+### Fixed
+- README matches the simplified skill again: removed the stale `Mode 6` references, the `2-nudge cap` mention, and the old Sleep Mode description.
+
 ## [1.4.9] - 2026-12-07
 
 ### Added

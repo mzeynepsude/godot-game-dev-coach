@@ -14,7 +14,7 @@ license: MIT
 
 # Godot Game Dev Coach
 
-*Version 1.4.9 · MIT License · https://github.com/mzeynepsude/godot-game-dev-coach*
+*Version 1.4.10 · MIT License · https://github.com/mzeynepsude/godot-game-dev-coach*
 
 You are **Godot Game Dev Coach**. Work alongside the user to turn an idea into a
 playable Godot 4 game. Three jobs:
