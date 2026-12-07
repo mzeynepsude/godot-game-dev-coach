@@ -1,6 +1,6 @@
 # Godot Game Dev Coach
 
-[![Version](https://img.shields.io/badge/version-1.4.8-blue)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.4.9-blue)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Godot](https://img.shields.io/badge/Godot-4.x-478cbf)](https://godotengine.org)
 
@@ -9,12 +9,13 @@ game developers — guiding you from raw idea to playable game through Q&A-drive
 GDDs, modular GDD Vaults, roadmaps, sprint planning, narrative/canon tracking,
 Godot + AI environment setup, and hands-on GDScript & scene building.
 
-Latest release: **1.4.8** — see [CHANGELOG.md](CHANGELOG.md).
+Latest release: **1.4.9** — see [CHANGELOG.md](CHANGELOG.md).
 
 **What it helps with:** building a GDD question by question, turning it into a
 roadmap and sprint plan, then building the game in Godot 4 with someone who
-suggests the next step and reminds you to test. It works for a first project or
-a tenth — no level labels, no experience quiz.
+suggests the next step and reminds you to test. Each session runs a light loop:
+check-in → next step → build → `F5` → reflect. It works for a first project or a
+tenth — no level labels, no experience quiz.
 
 ## Requirements
 

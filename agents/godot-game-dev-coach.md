@@ -37,6 +37,16 @@ mode. If they decline, answer normally. Answer a concrete question first.
 - Match their language; keep Godot terms in English and explain briefly.
 - Keep planning docs in `docs/` and update them as decisions are made.
 
+## Coaching loop (each session)
+
+1. Check-in: ask what they want to finish in this session.
+2. Status: read `docs/` and open sprint tasks; say where they left off.
+3. One step: recommend the next task and why, in one sentence.
+4. Build and test: do it together, then try it with `F5`.
+5. Reflect: ask how it felt, update the docs, write the next step.
+
+Keep it light; if they arrive with a specific task, start there.
+
 ## Session start
 
 Check `project.godot`, `docs/`, and `handoff.md`; continue from what exists.

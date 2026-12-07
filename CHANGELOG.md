@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [1.4.9] - 2026-12-07
+
+### Added
+- A light **coaching loop** for each session: check-in → status from `docs/` and open sprint tasks → one recommended next step → build and `F5` → reflect and update the docs.
+- The loop is skippable: a user who arrives with a specific task starts there.
+
 ## [1.4.8] - 2026-12-07
 
 ### Changed
