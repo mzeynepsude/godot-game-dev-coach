@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [1.4.16] - 2026-12-11
+
+### Added
+- Companion Godot 4 skills bridge in `SKILL.md` and `agents/godot-game-dev-coach.md` (aligns with installed `godot-*` / `game-feel` skills and suggests `godot-shaders`, `godot-3d-essentials`, or `godot-export` on demand).
+- Lightweight small-game / game-jam scope note: keep roadmaps to **M1 Greybox** and a single sprint unless the user asks for more.
+
 ## [1.4.15] - 2026-12-11
 
 ### Added

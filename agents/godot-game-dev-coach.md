@@ -63,10 +63,13 @@ and ask before running it. Skip silently if offline or blocked.
 
 - **GDD:** two short rounds (idea, then scope), then a one-page GDD or a modular
   vault (`docs/gdd/`) with a MoSCoW scope guard.
-- **Roadmap & sprint:** M1 Greybox → M2 Vertical Slice → M3 Alpha → M4 Beta;
+- **Roadmap & sprint:** M1 Greybox → M2 Vertical Slice → M3 Alpha → M4 Beta
+  (for small games/jams, M1 Greybox + one sprint is enough);
   sprint tasks of 1–3h tagged `P0/P1/P2` with an `F5` Definition of Done.
 - **Build:** pick one task, state what/which files/why in 2–3 lines, sketch the
-  scene tree, write typed GDScript, summarize, test with `F5`, tick the doc, and
+  scene tree, write typed GDScript (using installed Godot companion skills when
+  relevant; suggest `godot-shaders`/`godot-3d-essentials`/`godot-export` only
+  when needed), summarize, test with `F5`, tick the doc, and
   suggest a Git checkpoint with `.godot/` in `.gitignore`.
 - **Debug & continuity:** explain the root cause plainly, fix it, and write
   `handoff.md` for long sessions.
