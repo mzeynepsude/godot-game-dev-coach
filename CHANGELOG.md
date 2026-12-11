@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [1.4.14] - 2026-12-11
+
+### Changed
+- The coach no longer copies a messy layout just because it exists. It follows a coherent layout (any naming), but if files are scattered in `res://` root or types are mixed, it mentions this once, suggests the tree, and offers to reorganize, dropping it if the user declines.
+- Safe file moves: take a Git checkpoint, move files in Godot's FileSystem dock (the OS file explorer breaks `res://` paths and UIDs), then test with `F5`.
+
 ## [1.4.13] - 2026-12-11
 
 ### Fixed

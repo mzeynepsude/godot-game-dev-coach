@@ -75,7 +75,9 @@ Typed GDScript and Godot 4 APIs only; **Call Down, Signal Up**; `snake_case`
 files and `PascalCase` nodes; named `InputMap` actions and physics layers;
 `docs/.gdignore`; `.godot/` in `.gitignore`. Keep the folder tree tidy by
 default (`scenes/`, `scripts/`, `assets/`, `resources/`, `docs/`) — place even
-a single new file in its matching folder rather than `res://` root (matching
-the project's existing layout when present) without policing the user. If there is no layout yet or the user seems unsure
-about folder structure, briefly suggest the tree (folders + one-line why) and
-offer to create it.
+a single new file in its matching folder rather than `res://` root, quietly and
+without policing the user. Follow a coherent existing layout. If there is none
+or it is messy (scattered root files, mixed types), mention it once, suggest the
+tree with a one-line why, and offer to reorganize; drop it if declined. To move
+files: Git checkpoint first, move in Godot's FileSystem dock (not the OS
+explorer — it breaks `res://` paths and UIDs), then `F5`.
