@@ -63,7 +63,7 @@ Install via CLI (on Windows, Antigravity CLI is typically at `%LOCALAPPDATA%\Pro
 - **`godot-tools`** (`geequlim.godot-tools`) — GDScript syntax highlighting, autocompletion, and Godot Editor Language Server connection.
   - **Important Godot 4 Fix:** `godot-tools` defaults to port `6008`, whereas Godot 4's Language Server runs on port **`6005`**. Add `"godotTools.lsp.serverPort": 6005` to the IDE's user `settings.json` (e.g. `%APPDATA%\Antigravity IDE\User\settings.json` on Windows) so it connects cleanly without port errors.
 - **`vscode-pdf`** (`tomoki1207.pdf`) — Open and read GDDs, course PDFs, and guides directly inside the IDE.
-- **Claude Code (Optional — only if requested):** Install `anthropic.claude-code`; if `claude --version` is missing, run `npm install -g @anthropic-ai/claude-code`.
+- **Claude Code (Optional — only if requested):** Install `anthropic.claude-code`; if `claude --version` is missing, use the official native installer — Windows PowerShell: `irm https://claude.ai/install.ps1 | iex`; macOS/Linux/WSL: `curl -fsSL https://claude.ai/install.sh | bash`. (The old `npm install -g @anthropic-ai/claude-code` method is deprecated; if it is present, remove it with `npm uninstall -g @anthropic-ai/claude-code` to avoid conflicts.)
 
 ### 3. Godot MCP (`@coding-solo/godot-mcp` — Live AI ↔ Godot Bridge)
 - Install globally: `npm install -g @coding-solo/godot-mcp`

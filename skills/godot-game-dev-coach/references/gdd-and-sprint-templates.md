@@ -37,7 +37,8 @@ Use these templates inside `docs/` (alongside an empty `docs/.gdignore` file so 
 - **Audio Mood:**
 
 ## 5. Godot 4 Technical Architecture
-- **Main Scenes:** `main.tscn`, `player.tscn`, `level_01.tscn`, `hud.tscn`
+- **Folders:** `scenes/`, `scripts/`, `assets/`, `resources/`, `docs/` (match the project's layout if it already has one)
+- **Main Scenes:** `scenes/main.tscn`, `scenes/player.tscn`, `scenes/levels/level_01.tscn`, `scenes/ui/hud.tscn`
 - **Autoloads (Singletons):** `GameManager`, `EventBus` (only if truly global)
 - **Custom Resources (`.tres`):** <e.g., `WeaponData`, `EnemyStats`, `DialogueNode`>
 
@@ -102,9 +103,9 @@ Each Element card includes a compact **Attributes** table (name, stats, tags, st
 
 ## Tasks (1–3 hours each — `P0` Blocker/Core, `P1` Sprint Goal, `P2` Polish/If Time)
 - [ ] **[P0] T1:** Create project folder structure and InputMap actions → `project.godot`
-- [ ] **[P0] T2:** Build `player.tscn` (`CharacterBody2D`) with typed movement script → `scenes/player/player.gd`
+- [ ] **[P0] T2:** Build `player.tscn` (`CharacterBody2D`) with typed movement script → `scenes/player.tscn`, `scripts/player.gd`
 - [ ] **[P1] T3:** Build greybox test arena with collisions → `scenes/levels/test_arena.tscn`
-- [ ] **[P2] T4:** Add basic placeholder sound or camera smoothing → `scenes/player/player.tscn`
+- [ ] **[P2] T4:** Add basic placeholder sound or camera smoothing → `scenes/player.tscn`
 
 ## Definition of Done (DoD)
 - Pressing `F5` launches `test_arena.tscn`, player moves smoothly without snagging, and zero errors appear in the Godot Debugger.

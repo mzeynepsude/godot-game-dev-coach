@@ -4,6 +4,16 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [1.4.13] - 2026-12-11
+
+### Fixed
+- One folder layout everywhere: sprint template now uses `scenes/player.tscn` + `scripts/player.gd` (was `scenes/player/player.gd`), and GDD template / example list scene paths under `scenes/`.
+- Setup guide uses the official native Claude Code installer instead of the deprecated `npm install -g @anthropic-ai/claude-code`.
+- README adds a Windows PowerShell variant of the Claude Code reinstall command (`rm -rf` does not work in PowerShell).
+
+### Changed
+- README: "strict" wording softened; folder-tree habit mentioned in *What It Does*.
+
 ## [1.4.12] - 2026-12-11
 
 ### Changed

@@ -52,7 +52,7 @@ Input: *"I want to make a small 2D game. I know a little Python and have about
 
 ## 5. Godot 4 Technical Architecture
 
-- **Main Scenes:** `main.tscn`, `player.tscn`, `level_01.tscn`, `hud.tscn`
+- **Main Scenes:** `scenes/main.tscn`, `scenes/player.tscn`, `scenes/levels/level_01.tscn`, `scenes/ui/hud.tscn`
 - **Autoloads:** `GameManager` (score, battery, scene restart)
 - **Custom Resources:** `CellData` (spawn weight, battery value)
 - **InputMap:** `move_left`, `move_right`, `move_up`, `move_down`, `pause`

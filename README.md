@@ -1,6 +1,6 @@
 # Godot Game Dev Coach
 
-[![Version](https://img.shields.io/badge/version-1.4.12-blue)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.4.13-blue)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Godot](https://img.shields.io/badge/Godot-4.x-478cbf)](https://godotengine.org)
 
@@ -9,7 +9,7 @@ game developers — guiding you from raw idea to playable game through Q&A-drive
 GDDs, modular GDD Vaults, roadmaps, sprint planning, narrative/canon tracking,
 Godot + AI environment setup, and hands-on GDScript & scene building.
 
-Latest release: **1.4.12** — see [CHANGELOG.md](CHANGELOG.md).
+Latest release: **1.4.13** — see [CHANGELOG.md](CHANGELOG.md).
 
 **What it helps with:** building a GDD question by question, turning it into a
 roadmap and sprint plan, then building the game in Godot 4 with someone who
@@ -59,7 +59,14 @@ This copies `skills/godot-game-dev-coach/SKILL.md` and its `references/` folder 
 existing install, remove `~/.claude/skills/godot-game-dev-coach` first, then rerun:
 
 ```bash
+# macOS / Linux
 rm -rf ~/.claude/skills/godot-game-dev-coach
+npx -y skills add mzeynepsude/godot-game-dev-coach --agent claude-code -g -y
+```
+
+```powershell
+# Windows (PowerShell)
+Remove-Item -Recurse -Force "$env:USERPROFILE\.claude\skills\godot-game-dev-coach"
 npx -y skills add mzeynepsude/godot-game-dev-coach --agent claude-code -g -y
 ```
 
@@ -81,7 +88,7 @@ a new release.
 
 ## What It Does
 
-1. **Collaborative Coaching & Project Discipline**: Inspects existing workspace files first (`project.godot`, `docs/`, `handoff.md`), adapts depth to what you ask for, applies strict **Godot 4** standards (typed GDScript, *Call Down / Signal Up*, `snake_case` files & `docs/.gdignore`, named `InputMap`/Physics Layers), shares a short *what & why* mini-plan before editing, leads with 1 clear recommendation, suggests `F5` checks, and keeps a calm, objective mentor tone.
+1. **Collaborative Coaching & Project Discipline**: Inspects existing workspace files first (`project.godot`, `docs/`, `handoff.md`), adapts depth to what you ask for, follows **Godot 4** standards (typed GDScript, *Call Down / Signal Up*, `snake_case` files & `docs/.gdignore`, named `InputMap`/Physics Layers), keeps a tidy folder tree (`scenes/`, `scripts/`, `assets/`, `resources/`, `docs/`) and suggests one when the project has none, shares a short *what & why* mini-plan before editing, leads with 1 clear recommendation, suggests `F5` checks, and keeps a calm, objective mentor tone.
 2. **Q&A-Driven GDD & Modular GDD Vault (`docs/GDD.md` or `docs/gdd/`)**: Asks focused questions first to clarify your genre, hook, core loop, and MVP scope using bundled templates ([gdd-and-sprint-templates.md](skills/godot-game-dev-coach/references/gdd-and-sprint-templates.md)). Supports both single-file GDDs for game jams and modular **Elements → Categories → Attributes** GDD Vaults that map cleanly to Godot 4 `Resource` data models.
 3. **Roadmap & Sprint Planning (`docs/ROADMAP.md` & `docs/SPRINT_01.md`)**: Breaks your game into realistic milestones (Greybox → Vertical Slice → Alpha → Beta) and 1–2 week sprints with 1–3h tasks and playable `F5` Definition of Done checks.
 4. **Narrative & Strict Canon Auditing (`docs/CANON.md` & `docs/canon/`)**: Tags settled lore (`[CANON]`) vs. proposals (`[DRAFT]`), provides Character Sheet, World Rule, and Master Timeline templates ([canon-templates.md](skills/godot-game-dev-coach/references/canon-templates.md)), and runs 4-dimension contradiction audits (Timeline & Geography, Character Continuity, World Rules, Terminology & Naming) with `❌ / ⚠️ / ✅` reports.
