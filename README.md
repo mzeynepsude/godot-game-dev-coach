@@ -143,6 +143,13 @@ binaries.
   `6005`) and MCP configuration; the coach asks before making changes.
 - **Updates.** Only update from this repository URL. The coach shares the update command on request and never runs updates without confirmation.
 
+## Credits & Inspiration
+
+- **Modular GDD Vault** structure inspired by [GameScrye](https://gamescrye.com) — a collaborative game design workspace for indie developers.
+- **Canon Contradiction Auditing & Templates** adapted from the **Worldbuilding & Canon** skill workflow (`[CANON]` vs. `[DRAFT]` tagging, 4-dimension contradiction audit, and character/rule/timeline templates).
+- **Godot + AI Curated Setup Guide** adapted from the **OGK (Erciyes University Game Development Club / Godot 4 + AI Training)** setup handbook.
+- **Open-Source Ecosystem Referenced in Setup Guide:** [godot-tools](https://github.com/godotengine/godot-vscode-plugin), [@coding-solo/godot-mcp](https://github.com/Coding-Solo/godot-mcp), [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills), [wshobson/agents](https://github.com/wshobson/agents), [find-skills](https://github.com/vercel-labs/skills), [ponytail](https://github.com/DietrichGebert/ponytail), [caveman](https://github.com/JuliusBrussee/caveman), and [GodotPrompter](https://github.com/jame581/skillsmith).
+
 ## License
 
 [MIT](LICENSE) © 2026 Zeynep Sude Mutlu (mzeynepsude). You may use, modify, and
