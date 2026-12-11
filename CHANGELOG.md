@@ -4,6 +4,11 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [1.4.12] - 2026-12-11
+
+### Changed
+- When a project has no layout yet or the user seems unsure about folder structure, the coach briefly suggests the folder tree (with a one-line why) and offers to create it.
+
 ## [1.4.11] - 2026-12-11
 
 ### Changed
