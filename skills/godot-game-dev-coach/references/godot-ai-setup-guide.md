@@ -51,44 +51,34 @@ Do this **before** any AI tooling:
 - **Verify:** the editor opens with an empty scene and `F5` is available. Only then continue.
 
 ### 1. Check Node.js and Git
-- Run `node -v`, `npm -v`, and `git --version` (Git is required for cloning skills and plugins).
-- If missing, ask the user for confirmation and install:
-  - **Windows (Node.js):** `winget install OpenJS.NodeJS.LTS --accept-package-agreements --accept-source-agreements`
-  - **Windows (Git):** `winget install Git.Git --accept-package-agreements --accept-source-agreements`
-  - **macOS:** `brew install node git` (or `xcode-select --install` for Git)
-- Refresh `PATH` after installation and verify versions. On Windows PowerShell, use `npm.cmd` / `npx.cmd` if execution policy blocks `.ps1` scripts. If `winget` / `brew` is unavailable, share `https://nodejs.org` and `https://git-scm.com`.
+- Check whether `node -v`, `npm -v`, and `git --version` are available (Git is needed for version control and cloning skills).
+- If missing, direct the user to the official installers — Node.js LTS (<https://nodejs.org>) and Git (<https://git-scm.com>) — or let them run `winget install OpenJS.NodeJS.LTS` / `winget install Git.Git` (Windows) or `brew install node git` (macOS) themselves.
 
 ### 2. IDE Extensions & Port 6005 Fix
-Install via CLI (on Windows, Antigravity CLI is typically at `%LOCALAPPDATA%\Programs\Antigravity IDE\bin\antigravity-ide.cmd`; for VS Code use `code`) or Extensions panel (`Ctrl+Shift+X`):
+The user can install these from the Extensions panel (`Ctrl+Shift+X`):
 - **`godot-tools`** (`geequlim.godot-tools`) — GDScript syntax highlighting, autocompletion, and Godot Editor Language Server connection.
-  - **Important Godot 4 Fix:** `godot-tools` defaults to port `6008`, whereas Godot 4's Language Server runs on port **`6005`**. Add `"godotTools.lsp.serverPort": 6005` to the IDE's user `settings.json` (e.g. `%APPDATA%\Antigravity IDE\User\settings.json` on Windows) so it connects cleanly without port errors.
-- **`vscode-pdf`** (`tomoki1207.pdf`) — Open and read GDDs, course PDFs, and guides directly inside the IDE.
-- **Claude Code (Optional — only if requested):** Install `anthropic.claude-code`; if `claude --version` is missing, use the official native installer — Windows PowerShell: `irm https://claude.ai/install.ps1 | iex`; macOS/Linux/WSL: `curl -fsSL https://claude.ai/install.sh | bash`. (The old `npm install -g @anthropic-ai/claude-code` method is deprecated; if it is present, remove it with `npm uninstall -g @anthropic-ai/claude-code` to avoid conflicts.)
+  - **Important Godot 4 Fix:** `godot-tools` defaults to port `6008`, whereas Godot 4's Language Server runs on port **`6005`**. Show the user this setting to add to their IDE `settings.json` (and ask before editing it):
+    ```json
+    "godotTools.lsp.serverPort": 6005
+    ```
+- **`vscode-pdf`** (`tomoki1207.pdf`) — View GDDs, course PDFs, and guides inside the IDE.
+- **Claude Code (Optional — only if requested):** Install the `anthropic.claude-code` IDE extension and follow Anthropic's official installation docs (<https://claude.ai/code>) to install the native CLI. (Avoid the deprecated global npm package.)
 
-### 3. Godot MCP (`@coding-solo/godot-mcp` — Live AI ↔ Godot Bridge)
-- Install globally: `npm install -g @coding-solo/godot-mcp`
-- Locate the user's Godot 4 executable (Steam / Epic / local folder) and configure `GODOT_PATH`.
-- Register it under the name `godot` in Antigravity (`~/.gemini/config/mcp_config.json`) — and in Claude Code (`user` scope pointing to `node .../build/index.js`) if installed.
-- Verify by running a quick Godot version check via the `godot` MCP server.
+### 3. Godot MCP (`@coding-solo/godot-mcp` — Optional Live AI ↔ Godot Bridge)
+- Third-party package; let the user review `@coding-solo/godot-mcp` on npm before installing (`npm install -g @coding-solo/godot-mcp`).
+- Help the user locate their Godot 4 executable (`GODOT_PATH`) and show the MCP configuration entry to register under the name `godot` in their IDE's MCP settings (ask before editing config files).
+- Verify by asking the assistant to check the Godot version via the `godot` MCP server.
 
-### 4. Curated Godot 4 & Productivity Skill Pack
-Skip any skill already installed. If Claude Code is also installed and the user wants it synced, run a second pass with `--agent claude-code`:
+### 4. Curated Godot 4 & Productivity Skill Pack (Optional)
+Name each third-party repository so the user can review and choose which skills to install (skip any already installed):
+- **Godot 4 core skills** (`gamedev-skills/awesome-gamedev-agent-skills`): `godot-nodes-scenes`, `godot-signals-groups`, `godot-physics`, `godot-animation`, `godot-resources`, `godot-ui-control`, `game-feel` *(optional on demand: `godot-shaders`, `godot-3d-essentials`, `godot-export`)*
+- **GDScript patterns** (`wshobson/agents`): `godot-gdscript-patterns`
+- **General productivity (optional):** `find-skills` (`vercel-labs/skills`), `ponytail` (`DietrichGebert/ponytail`), `caveman` (`JuliusBrussee/caveman`)
 
-```bash
-npx -y skills add vercel-labs/skills --skill find-skills -g -y
-npx -y skills add DietrichGebert/ponytail --skill ponytail -g -y
-npx -y skills add JuliusBrussee/caveman --skill caveman -g -y
-npx -y skills add wshobson/agents --skill godot-gdscript-patterns -g -y
-npx -y skills add gamedev-skills/awesome-gamedev-agent-skills --skill game-feel --skill godot-ui-control --skill godot-nodes-scenes --skill godot-signals-groups --skill godot-physics --skill godot-animation --skill godot-resources -g -y
-```
-*(Optional on-demand skills from the same repo when needed: `--skill godot-shaders`, `--skill godot-3d-essentials`, `--skill godot-export`.)*
+The user can install any chosen skill interactively with `npx skills add <owner/repo> --skill <name> -g` (and add `--agent claude-code` if syncing to Claude Code).
 
-### 5. GodotPrompter (Only if Claude Code CLI is installed)
-```bash
-claude plugin marketplace add jame581/skillsmith
-claude plugin install godot-prompter@skillsmith
-```
-*(Skip if Claude Code CLI is not installed.)*
+### 5. GodotPrompter (Optional — Claude Code CLI only)
+If the user uses Claude Code and wants the `jame581/skillsmith` plugin (`godot-prompter`), let them review the repository first and install it from Claude Code's plugin marketplace.
 
 ### 6. Project-Specific Godot Addons & Optional Tools
 - If the workspace contains a `project.godot` file, offer to help install recommended AssetLib addons into `addons/` (then enable via `Project → Project Settings → Plugins → Enable`):

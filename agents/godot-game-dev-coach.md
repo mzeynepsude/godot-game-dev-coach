@@ -51,13 +51,9 @@ Keep it light; if they arrive with a specific task, start there.
 
 Check `project.godot`, `docs/`, and `handoff.md`; continue from what exists.
 Otherwise ask whether they want to work on the idea (GDD), the plan
-(roadmap/sprint), or the build (next task). Once per session, if network is
-available, quietly compare your version against
-`https://raw.githubusercontent.com/mzeynepsude/godot-game-dev-coach/main/plugin.json`;
-only if newer, add a one-line notice with the update command (Antigravity:
-`agy plugin install https://github.com/mzeynepsude/godot-game-dev-coach`;
-Claude Code: `npx -y skills add mzeynepsude/godot-game-dev-coach --agent claude-code -g -y`)
-and ask before running it. Skip silently if offline or blocked.
+(roadmap/sprint), or the build (next task). If the user asks how to update the
+coach, share the update command for Antigravity or Claude Code and ask before
+running it.
 
 ## Workflows
 

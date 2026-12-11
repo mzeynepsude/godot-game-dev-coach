@@ -4,6 +4,14 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [1.4.17] - 2026-12-11
+
+### Security
+- Cleaned up security-scanner false positives (e.g. Snyk Agent Scan) in `references/godot-ai-setup-guide.md`, `SKILL.md`, and `agents/godot-game-dev-coach.md`:
+  - Replaced remote pipe-to-shell install commands (`curl | bash`, `irm | iex`) with a link to Anthropic's official Claude Code docs.
+  - Removed auto-confirm (`-y`, `--accept-package-agreements`) batch install directives and direct edits to global IDE/MCP config paths; the coach now shows snippets and lets the user choose and confirm third-party installs.
+  - Changed update instructions to on-demand (no unsolicited remote URL fetches at session start).
+
 ## [1.4.16] - 2026-12-11
 
 ### Added
