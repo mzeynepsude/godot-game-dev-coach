@@ -4,6 +4,11 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [1.4.15] - 2026-12-11
+
+### Added
+- Quiet once-per-session update check against `plugin.json` on GitHub: shows a one-line notice with the update command (Antigravity & Claude Code) only when a newer version is available, skips silently if offline, and asks before running the update.
+
 ## [1.4.14] - 2026-12-11
 
 ### Changed

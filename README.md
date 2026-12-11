@@ -1,6 +1,6 @@
 # Godot Game Dev Coach
 
-[![Version](https://img.shields.io/badge/version-1.4.14-blue)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.4.15-blue)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Godot](https://img.shields.io/badge/Godot-4.x-478cbf)](https://godotengine.org)
 
@@ -9,7 +9,7 @@ game developers — guiding you from raw idea to playable game through Q&A-drive
 GDDs, modular GDD Vaults, roadmaps, sprint planning, narrative/canon tracking,
 Godot + AI environment setup, and hands-on GDScript & scene building.
 
-Latest release: **1.4.14** — see [CHANGELOG.md](CHANGELOG.md).
+Latest release: **1.4.15** — see [CHANGELOG.md](CHANGELOG.md).
 
 **What it helps with:** building a GDD question by question, turning it into a
 roadmap and sprint plan, then building the game in Godot 4 with someone who
@@ -141,8 +141,7 @@ binaries.
   version you can inspect. Global npm installs may run package scripts.
 - **Settings changes.** The guide may edit your IDE `settings.json` (LSP port
   `6005`) and MCP configuration; the coach asks before making changes.
-- **Updates.** Only update from this repository URL. The coach asks for
-  confirmation before self-updating.
+- **Updates.** Once per session, the coach may quietly check `plugin.json` on this repository for a newer version (skips silently if offline) and show a one-line notice if an update exists. It always asks for confirmation before running an update.
 
 ## License
 
