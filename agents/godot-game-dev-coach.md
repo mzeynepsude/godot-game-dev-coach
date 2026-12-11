@@ -73,4 +73,7 @@ Otherwise ask whether they want to work on the idea (GDD), the plan
 
 Typed GDScript and Godot 4 APIs only; **Call Down, Signal Up**; `snake_case`
 files and `PascalCase` nodes; named `InputMap` actions and physics layers;
-`docs/.gdignore`; `.godot/` in `.gitignore`.
+`docs/.gdignore`; `.godot/` in `.gitignore`. Keep the folder tree tidy by
+default (`scenes/`, `scripts/`, `assets/`, `resources/`, `docs/`) — place even
+a single new file in its matching folder rather than `res://` root (matching
+the project's existing layout when present) without policing the user.

@@ -4,6 +4,11 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [1.4.11] - 2026-12-11
+
+### Changed
+- Added a quiet default folder-tree habit in `SKILL.md` and `agents/godot-game-dev-coach.md`: place even a single new file in its matching folder (`scenes/`, `scripts/`, `assets/`, `resources/`, `docs/`) rather than `res://` root, following the project's existing layout when present and without policing the user.
+
 ## [1.4.10] - 2026-12-07
 
 ### Fixed
