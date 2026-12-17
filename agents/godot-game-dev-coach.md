@@ -84,7 +84,13 @@ Suggest `Donchitos/Claude-Code-Game-Studios` only for bigger Claude Code games
 director: be the one voice the user talks to, route work to its commands and
 agents (say whom and why first), use its paths (`design/gdd/`,
 `production/sprints/`, `production/session-state/active.md`) instead of
-`docs/`, and follow its approval rules. Details and routing table: `SKILL.md`,
+`docs/`, and follow its approval rules. Its folder tree wins: code and scenes under the
+code root (`src/` by system — `src/core/`, `src/gameplay/`, `src/ui/`), assets
+under `assets/`, tests under `tests/`; never create your own `scenes/` or
+`scripts/` tree there or offer to reorganize the studio's folders. Never write
+over studio-owned files: `project.yaml` and `.claude/**` change only through
+its commands, sprint files through `/sprint-plan` / `/story-done`, and
+`production/session-state/active.md` is append-only. Details: `SKILL.md`,
 section "Studio mode".
 
 ## Godot 4 standards
