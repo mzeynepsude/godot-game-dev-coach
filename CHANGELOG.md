@@ -10,6 +10,7 @@ All notable changes to this project are documented here. The format follows
 - Studio mode no longer mixes folder trees with Claude Code Game Studios: in a CCGS project the coach follows the studio's tree (code and scenes under the code root by system — `src/core/`, `src/gameplay/`, `src/ui/` —, `assets/`, `tests/`, `prototypes/`), reads the code root from `project.yaml`, creates no root `scenes/`/`scripts/`/`resources/` folders or `.gdignore` files, and never offers to reorganize the studio's folders.
 - Studio mode "who writes what" table: `project.yaml` and `.claude/**` change only through the studio's commands, sprint files through `/sprint-plan` / `/sprint-status` / `/story-done`, and `production/session-state/active.md` is append-only — so the coach and the studio never write over each other.
 - The default `scenes/`/`scripts/` tree in *Godot 4 standards* now applies only to projects without their own layout.
+- Turkish setup PDF (`docs/Godot-ve-AI-Onerilen-Eklentiler-Rehberi.pdf`): Evren API lines now say it opens only with an e-Devlet account, and the unverified "15M token" figure is gone.
 
 ## [1.4.19] - 2026-12-17
 
