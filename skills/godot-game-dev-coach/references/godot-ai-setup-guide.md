@@ -24,7 +24,7 @@ With **Godot Game Dev Coach** installed, simply ask your AI assistant:
 - Quaternius (low-poly 3D): <https://quaternius.com>
 
 **Optional third-party API**
-- Evren API (free tier, 15M tokens): <https://evren.ssyz.org.tr> — not affiliated with this project; review its terms and limits before use.
+- Evren API (Türkiye only — sign-in requires a Turkish e-Devlet account; free starter credits): <https://evren.ssyz.org.tr> — not affiliated with this project; review its terms and limits before use. Mention it only to users who can use e-Devlet.
 
 ---
 
