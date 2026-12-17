@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [1.4.22] - 2026-12-17
+
+### Changed
+- Studio mode now tells two cases apart before choosing a folder tree. **Studio added to an existing game** (signs: `docs/adoption-plan-*.md`, an `engine.code_root` pointing at an existing folder such as `scripts`, or a full `scenes/`/`scripts/` tree with no `src/`): the game keeps its own tree — new scenes go where its scenes live, scripts in the code root, tests in the test root — no `src/` or system subfolders unless asked, the project's own `CLAUDE.md` and design sources (and `handoff.md`) come first, and the brief is updated from them after asking; `.gdignore` in the studio's `design/` and `production/` is allowed. **Project created from the template**: the studio's tree wins, as before. Agents, commands, file ownership and approval rules apply in both cases.
+- The studio description now covers copying the template into an existing game and running `/adopt`; the "who writes what" table, the Antigravity section and the *Godot 4 standards* tree note follow the same rule.
+
 ## [1.4.21] - 2026-12-17
 
 ### Added
