@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [1.4.19] - 2026-12-17
+
+### Changed
+- Evren API note (README, setup guide): marked **Türkiye only** — sign-in requires a Turkish e-Devlet account; replaced the unverified "15M tokens" figure with "free starter credits", which the site states.
+- README: version badge and latest-release line now match the release; Security & Trust covers the section 7 pipeline (MCP for Blender addon, Claude Code Game Studios hooks, ACE-Step downloads); new suggested prompt for Studio mode (also in `plugin.json`).
+
 ## [1.4.18] - 2026-12-17
 
 ### Added

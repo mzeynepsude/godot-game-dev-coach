@@ -1,6 +1,6 @@
 # Godot Game Dev Coach
 
-[![Version](https://img.shields.io/badge/version-1.4.17-blue)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.4.19-blue)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Godot](https://img.shields.io/badge/Godot-4.x-478cbf)](https://godotengine.org)
 
@@ -9,7 +9,7 @@ game developers — guiding you from raw idea to playable game through Q&A-drive
 GDDs, modular GDD Vaults, roadmaps, sprint planning, narrative/canon tracking,
 Godot + AI environment setup, and hands-on GDScript & scene building.
 
-Latest release: **1.4.17** — see [CHANGELOG.md](CHANGELOG.md).
+Latest release: **1.4.19** — see [CHANGELOG.md](CHANGELOG.md).
 
 **What it helps with:** building a GDD question by question, turning it into a
 roadmap and sprint plan, then building the game in Godot 4 with someone who
@@ -84,7 +84,7 @@ a new release.
 - **Godot 4:** [official](https://godotengine.org/download/) · [Steam](https://store.steampowered.com/app/404790/Godot_Engine/) · [Epic](https://store.epicgames.com/p/godot-engine)
 - **Antigravity IDE:** <https://antigravity.google/>
 - **Free 2D/3D assets:** [Kenney](https://kenney.nl/assets) · [Poly Pizza](https://poly.pizza) · [Quaternius](https://quaternius.com)
-- **Optional third-party API:** [Evren API](https://evren.ssyz.org.tr) (free tier, 15M tokens) — not affiliated with this project; review its terms.
+- **Optional third-party API (Türkiye only):** [Evren API](https://evren.ssyz.org.tr) — sign-in only with a Turkish **e-Devlet** account (Turkish citizens and holders of a Turkish ID number); new accounts get free starter credits. Not affiliated with this project; review its terms and limits.
 
 ## What It Does
 
@@ -124,6 +124,7 @@ New to game production? The coach teaches and applies two standard studio priori
 - *"Set up my Godot 4 + AI tools, MCP server, and recommended skills"*
 - *"Ask me questions to design a Godot 4 game, GDD, and sprint roadmap"*
 - *"Help me build my first playable Godot 4 prototype step by step"*
+- *"Set up Claude Code Game Studios for my 3D Godot game and be my game director"*
 
 ## Security & Trust
 
@@ -141,6 +142,11 @@ binaries.
   other repositories. These are **not** part of this project and are not audited
   here. Review each package and repository before installing, and prefer a
   version you can inspect. Global npm installs may run package scripts.
+  The optional pipeline in setup guide section 7 adds more: the MCP for Blender
+  addon (it runs Python sent by the assistant inside Blender, on `localhost`
+  only), Claude Code Game Studios (its hooks run on every tool call in that
+  project folder), and ACE-Step (several GB of model downloads). The coach names
+  each one and asks before installing.
 - **Settings changes.** The guide may edit your IDE `settings.json` (LSP port
   `6005`) and MCP configuration; the coach asks before making changes.
 - **Updates.** Only update from this repository URL. The coach shares the update command on request and never runs updates without confirmation.
