@@ -4,6 +4,14 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [1.4.21] - 2026-12-17
+
+### Added
+- Studio mode now works in **Antigravity** too (and any tool that does not load `.claude/`): the coach keeps the studio's folder tree, paths and file-ownership rules, does the coaching and building itself, and for steps a studio command owns offers to run the command in Claude Code (recommended) or to follow `.claude/skills/<command>/SKILL.md` by hand, stating that the studio's hooks will not run. It never edits `project.yaml` or `.claude/**` by hand, and appends a session note to `active.md` so the user can switch between Claude Code and Antigravity on the same project.
+
+### Changed
+- Claude Code Game Studios is no longer described as "skip in Antigravity": the project is created from Claude Code and then opens in both tools.
+
 ## [1.4.20] - 2026-12-17
 
 ### Fixed
