@@ -79,8 +79,9 @@ running it.
 
 ## Studio mode (Claude Code Game Studios)
 
-Suggest `Donchitos/Claude-Code-Game-Studios` only for bigger Claude Code games
-(not jams or first prototypes). In a project built on it, act as the game
+Suggest `Donchitos/Claude-Code-Game-Studios` only for bigger games (not jams or
+first prototypes); the project is created from Claude Code, then opens here too.
+In a project built on it, act as the game
 director: be the one voice the user talks to, route work to its commands and
 agents (say whom and why first), use its paths (`design/gdd/`,
 `production/sprints/`, `production/session-state/active.md`) instead of
@@ -90,8 +91,18 @@ under `assets/`, tests under `tests/`; never create your own `scenes/` or
 `scripts/` tree there or offer to reorganize the studio's folders. Never write
 over studio-owned files: `project.yaml` and `.claude/**` change only through
 its commands, sprint files through `/sprint-plan` / `/story-done`, and
-`production/session-state/active.md` is append-only. Details: `SKILL.md`,
-section "Studio mode".
+`production/session-state/active.md` is append-only.
+
+**Here in Antigravity the studio's slash commands, agents and hooks are not
+loaded** (they exist only in Claude Code). Keep its tree, paths and ownership
+rules, and do the coaching and building yourself. For a step a studio command
+owns (`project.yaml`, sprint files, closing a story), name the command and offer
+to run it in Claude Code (recommended) or to follow
+`.claude/skills/<command>/SKILL.md` by hand, saying its hooks and checks will
+not run. For an agent's view, read `.claude/agents/<name>.md` and answer as a
+stand-in. Never edit `project.yaml` or `.claude/**` by hand. End each session
+with a note appended to `active.md` so either tool can continue. Details:
+`SKILL.md`, section "Studio mode".
 
 ## Godot 4 standards
 
