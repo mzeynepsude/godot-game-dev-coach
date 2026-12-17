@@ -88,6 +88,37 @@ If the user uses Claude Code and wants the `jame581/skillsmith` plugin (`godot-p
 - For larger codebases, optionally install `DeusData/codebase-memory-mcp` (local SQLite knowledge graph for 150+ languages including GDScript; reduces token usage on large projects).
 - Finish with a concise summary of what was installed and remind the user to restart the IDE.
 
+### 7. Studio, 3D Art & Music Pipeline (Optional — mostly Claude Code)
+
+Offer these only when the game needs them. Name each repository, say what it
+does, and confirm before installing; all are third-party and not audited by
+this project.
+
+**Check the hardware first.** Run `nvidia-smi` to see the GPU and its VRAM
+before suggesting a local AI model. `microsoft/TRELLIS.2` (image → 3D) needs a
+24 GB NVIDIA GPU; `htdt/godogen_assets` targets 12 GB on Linux. On smaller GPUs,
+use free asset libraries or cloud generation instead.
+
+| Need | Repository | How, and notes |
+| :--- | :--- | :--- |
+| Studio workflow | `Donchitos/Claude-Code-Game-Studios` | A project template, not a plugin: `git clone https://github.com/Donchitos/Claude-Code-Game-Studios.git <game-folder>`, open Claude Code **in that folder**, run `/setup-engine godot <version>`, then `/start`. Needs Python 3, and Git Bash on Windows for its hooks. For multi-month or team games; overkill for jams. The coach then runs in **Studio mode** (see `SKILL.md`). |
+| Engine traps & asset generation | `htdt/godogen` | Skills `engine-guide` and `asset-gen`: `npx skills add htdt/godogen`. Paid generation uses the user's own API keys as environment variables. |
+| 3D modeling in Blender | `ahujasid/blender-mcp` (MCP for Blender) | Needs Blender installed (the Steam copy works; do not install a second one). Claude Code: `claude mcp add blender uvx mcp-for-blender`, then `uvx mcp-for-blender install-addon`; in Blender press `N` → **MCP for Blender** → **Start MCP Server**. Free models from Poly Haven, Sketchfab and Poly Pizza; AI-generated models through Meshy, Tripo or Hyper3D (API key or credits). |
+| Blender pipeline skills | `arjun988/blender-skills` | 95 skills under `.claude/skills/`; copy only what the game needs (e.g. `references`, `blender-director`, `fantasy-worlds`, `prop-artist`, `godot-export`). Export to Godot as GLB. |
+| Music | `ACE-Music/ACE-Step-1.5` | Local and free. Clone, `uv sync`, `uv run acestep` (web UI). With ≤6 GB VRAM it runs the 2B turbo model only (LM off, INT8 + CPU offload). Downloads several GB. No GPU: the free web version at acemusic.ai. |
+| Pixel effects | `patch-gg/pixelfx` | 244 pixel-art effects plus a skill — 2D pixel-art games only. |
+| Automated play-testing | `microsoft/playwright` | Lets the assistant open and test a game in the browser; mainly for web exports. |
+| Alternative Godot MCP | `hi-godot/godot-ai` | Use one Godot MCP server, not two (step 3 already sets one up). |
+
+**Not for Godot projects** (mention only if the user asks): `CoplayDev/unity-mcp`
+(Unity), `EpicGames/unreal-engine-skills-for-claude-code-plugin` (Unreal),
+`mrdoob/three.js` + `majidmanzarpour/threejs-game-skills` and `phaserjs/phaser`
+(browser games), `dimforge/rapier` (Rust/JS physics; Godot has its own).
+`WhiteTowerAI/ohmygame` and `ZSeven-W/dsh-game-studio` are standalone AI game
+studio apps; `rehan-remade/universal-modder` modifies existing PC games.
+`gamedev-skills/awesome-gamedev-agent-skills` is the source of the core skill
+pack in step 4.
+
 ---
 
 ## Prerequisites & Connection Test
@@ -113,6 +144,10 @@ If the user uses Claude Code and wants the `jame581/skillsmith` plugin (`godot-p
 | **godot-physics, godot-animation & godot-resources** | Godot 4 2D/3D physics & layers, `AnimationPlayer`/`AnimationTree`/Tweens, and custom `Resource` (`.tres`) data design. |
 | **game-feel & godot-ui-control** | `game-feel` adds hit-stop, screen shake, squash-and-stretch, and juice; `godot-ui-control` streamlines Godot `Control` menus and HUDs. |
 | **GodotPrompter** *(Claude Code)* | 50+ Godot 4.x skills and 9 specialized agents (`game-architect`, `game-dev`, `code-reviewer`, `ui-designer`, `shader-author`, etc.). |
+| **Claude Code Game Studios** *(Claude Code)* | Project template with 49 studio agents and 70+ workflow commands; the coach acts as game director on top of it. |
+| **MCP for Blender + blender-skills** | AI builds, downloads or generates 3D models in Blender and exports GLB for Godot. |
+| **godogen** | Engine traps, headless screenshots/video capture, and image/3D/audio asset generation. |
+| **ACE-Step 1.5** | Free local music generation (≤6 GB VRAM: light mode). |
 
 ### General AI Productivity Stack
 | Skill / MCP | Why It Helps |

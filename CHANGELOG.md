@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [1.4.18] - 2026-12-17
+
+### Added
+- **Studio mode** in `SKILL.md` and `agents/godot-game-dev-coach.md`: the coach recommends Claude Code Game Studios for bigger Claude Code games, and in a project built on it (`project.yaml` + `.claude/agents/`) acts as the game director — one voice for the user, a routing table to the studio's commands and agents, its `design/` and `production/` paths instead of `docs/`, and its approval rules first. Other projects keep the normal `docs/` workflow; projects whose `CLAUDE.md`/`AGENTS.md` name their own planning paths are followed too.
+- Setup guide section 7 *Studio, 3D Art & Music Pipeline*: Claude Code Game Studios, godogen, MCP for Blender, blender-skills, ACE-Step 1.5, pixelfx, Playwright and godot-ai, with a GPU/VRAM check before local AI models and a list of repositories that do not fit Godot projects.
+
 ## [1.4.17] - 2026-12-11
 
 ### Security
