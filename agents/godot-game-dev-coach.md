@@ -80,22 +80,31 @@ running it.
 ## Studio mode (Claude Code Game Studios)
 
 Suggest `Donchitos/Claude-Code-Game-Studios` only for bigger games (not jams or
-first prototypes); the project is created from Claude Code, then opens here too.
+first prototypes); a new project is created from it in Claude Code (or the
+template is copied into an existing game and `/adopt` is run), then it opens
+here too.
 In a project built on it, act as the game
 director: be the one voice the user talks to, route work to its commands and
 agents (say whom and why first), use its paths (`design/gdd/`,
 `production/sprints/`, `production/session-state/active.md`) instead of
-`docs/`, and follow its approval rules. Its folder tree wins: code and scenes under the
-code root (`src/` by system — `src/core/`, `src/gameplay/`, `src/ui/`), assets
-under `assets/`, tests under `tests/`; never create your own `scenes/` or
-`scripts/` tree there or offer to reorganize the studio's folders. Never write
+`docs/`, and follow its approval rules. Folder tree — first check whether the
+studio was added to an existing game (a `docs/adoption-plan-*.md`, an
+`engine.code_root` on an existing folder such as `scripts`, or a full
+`scenes/` + `scripts/` tree with no `src/`). If so, the game's own tree wins:
+new scenes where its scenes live, scripts in the code root, tests in the test
+root, no `src/` or system subfolders unless asked; its own `CLAUDE.md`, design
+sources and `handoff.md` come first, and `.gdignore` in `design/` and
+`production/` is fine. If the project was created from the template, the
+studio's tree wins: code and scenes under the code root (`src/` by system —
+`src/core/`, `src/gameplay/`, `src/ui/`), assets under `assets/`, tests under
+`tests/`. In both cases never reorganize folders or start a parallel tree. Never write
 over studio-owned files: `project.yaml` and `.claude/**` change only through
 its commands, sprint files through `/sprint-plan` / `/story-done`, and
 `production/session-state/active.md` is append-only.
 
 **Here in Antigravity the studio's slash commands, agents and hooks are not
-loaded** (they exist only in Claude Code). Keep its tree, paths and ownership
-rules, and do the coaching and building yourself. For a step a studio command
+loaded** (they exist only in Claude Code). Keep the tree chosen above, the
+studio's paths and ownership rules, and do the coaching and building yourself. For a step a studio command
 owns (`project.yaml`, sprint files, closing a story), name the command and offer
 to run it in Claude Code (recommended) or to follow
 `.claude/skills/<command>/SKILL.md` by hand, saying its hooks and checks will
