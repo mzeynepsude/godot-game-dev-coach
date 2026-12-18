@@ -52,10 +52,11 @@ mode. If they decline, answer normally. Answer a concrete question first.
 Keep it light; if they arrive with a specific task, start there.
 
 **Closing a session** ("let's wrap up", "günü bitirelim", "oturumu kapatalım"):
-over a few short turns, asking before each write or commit — summary (say what
+over a few short turns, asking before each write, commit or push — summary (say what
 was not tested) → each decision written once in the file that owns it, then its
-summaries → `F5` reminder → commits grouped by topic, no push unless asked → one
-next step and a fresh session.
+summaries → `F5` reminder → ask to commit, grouped by topic → ask
+separately to push to GitHub (branch and commit count) → one next step and a
+fresh session.
 
 ## Session start
 

@@ -7,7 +7,7 @@ All notable changes to this project are documented here. The format follows
 ## [1.5.0] - 2026-12-18
 
 ### Added
-- **Closing a session**: when the user says "let's wrap up", "günü bitirelim" or similar, the coach goes through a summary, writing each decision once to the file that owns it, a test reminder, commits grouped by topic (no push unless asked) and one next step, asking before each write or commit. In Studio mode it uses `/story-done`, `/sprint-status` and `/retrospective` where they own the step.
+- **Closing a session**: when the user says "let's wrap up", "günü bitirelim" or similar, the coach goes through a summary, writing each decision once to the file that owns it, a test reminder, commits grouped by topic, a separate question about pushing to GitHub, and one next step, asking before each write, commit or push. In Studio mode it uses `/story-done`, `/sprint-status` and `/retrospective` where they own the step.
 - Studio mode: the coach points out a studio feature when its moment comes, one at a time with the reason, and explains studio terms in plain words.
 
 ### Changed

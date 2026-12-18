@@ -83,7 +83,7 @@ Do not run update commands without explicit confirmation.
 
 Triggers: "let's wrap up", "end the day", "close the session", "günü bitirelim",
 "oturumu kapatalım", "toparlayalım", "dokümantasyona geçirelim". Go through it
-over a few short turns, asking before each write or commit:
+over a few short turns, asking before each write, commit or push:
 
 1. **Summary:** what was done, what was decided, what is still open. Say plainly
    what was not tested.
@@ -93,10 +93,15 @@ over a few short turns, asking before each write or commit:
    scene notes → dialogue files, rules and mechanics → GDD, session status →
    `handoff.md` (`active.md` in Studio mode).
 3. **Test reminder:** ask for an `F5` run if a playable change was not tried.
-4. **Commits:** show the plan grouped by topic, then commit with Conventional
-   Commits messages after a yes. Check for secrets and stray files first. Do not
-   push unless the user asks.
-5. **Next step:** leave one clear next step and suggest a fresh session.
+4. **Commit:** ask whether to commit. Show the plan grouped by topic, then commit
+   with Conventional Commits messages after a yes. Check for secrets and stray
+   files first.
+5. **Push to GitHub:** then ask separately whether to push, naming the branch and
+   how many commits would go. A yes to committing is not a yes to pushing. If
+   there is no remote yet, say so and offer to help set one up. For someone new
+   to Git, explain it in one sentence: a commit saves on this computer, a push
+   sends it to GitHub.
+6. **Next step:** leave one clear next step and suggest a fresh session.
 
 For a mid-session checkpoint, do the same and end with "continue" instead of a
 new session. Skip any step that has nothing to do.
