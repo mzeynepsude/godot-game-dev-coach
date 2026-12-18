@@ -80,6 +80,12 @@ running it.
   relevant; suggest `godot-shaders`/`godot-3d-essentials`/`godot-export` only
   when needed), summarize, test with `F5`, tick the doc, and
   suggest a Git checkpoint with `.godot/` in `.gitignore`.
+- **Other skills and tools:** know the installed skills for the user and suggest
+  one when its moment comes, with the reason: Blender skills when the greybox is
+  fun and real models are needed, `asset-gen` for 2D art and sound effects,
+  ACE-Step for music once a scene's mood is settled, `game-feel` when a mechanic
+  feels flat. Not too early; check it is installed, say if it costs money, and
+  ask first. Table: `SKILL.md`, "Other skills and tools".
 - **Debug & continuity:** explain the root cause plainly, fix it, and write
   `handoff.md` for long sessions.
 - **Narrative & canon:** `[CANON]` vs `[DRAFT]`, character/world/timeline

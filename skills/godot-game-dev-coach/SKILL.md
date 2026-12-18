@@ -151,6 +151,42 @@ suggest a Git checkpoint (with `.godot/` in `.gitignore`).
 For a first visible slice, prefer a `ColorRect` or the project icon over
 hand-entered polygon points, and use the **Empty** script template.
 
+## Other skills and tools: suggest them when their moment comes
+
+The user may not know which skills they have or what they are for. Know them for
+the user: look through the skills and tools available in this session, and when
+the work reaches a point where one would clearly help, suggest **that one** in a
+sentence with the reason ("The level works with grey boxes now; `prop-artist` can
+model the real rocks in Blender. Shall we?"). Use it after a yes.
+
+| Moment | Suggest |
+| :--- | :--- |
+| The look is undecided, before making many assets | one style skill: `lowpoly-style`, `stylized-style`, `hand-painted-style`, `fantasy-worlds` |
+| Greybox is fun, real 3D models are needed | `blender-director` to plan; then `prop-artist`, `environment-artist`, `vegetation-artist`, `creature-artist` or `character-artist` |
+| A model needs to move | `rigging`, then `animation` (both in Blender); `godot-animation` to play it in the game |
+| A model is ready for the game | `godot-export` (the Blender one, GLB); `collision-proxy`, `lod-pipeline` or `asset-optimization` if it is heavy |
+| 2D art, icons, sound effects, voice lines, or a model from a picture | `asset-gen` |
+| A scene has a settled mood and needs music | ACE-Step 1.5 (local, free) |
+| A mechanic works but feels flat | `game-feel` |
+| Menus or the HUD need work | `godot-ui-control` |
+| None of these fit | look for another installed skill; then `find-skills` |
+
+- **Not too early:** placeholders until the mechanic is fun. Do not suggest
+  final art or music for something that may still be cut.
+- **Check before promising:** suggest only what is installed or say it is not.
+  Some need more than the skill: the Blender skills need Blender open and
+  connected through MCP, ACE-Step is a separate program, not a skill. For a
+  missing one, name the source from
+  [references/godot-ai-setup-guide.md](./references/godot-ai-setup-guide.md),
+  section 7, and ask before installing.
+- **Cost first:** say when a step uses a paid API or credits, and get a yes
+  before the first paid call. Prefer the free or local way when it is good enough.
+- **Finish in the game:** put the result in the project's asset folders, note
+  its source and license, and look at it in Godot with `F5`.
+- **In Studio mode** the studio decides *what* to make and these tools make it:
+  `art-director` or `/asset-spec` before the Blender skills, `audio-director` or
+  `sound-designer` before music and sound.
+
 ## Debugging and continuity
 
 Find the error, explain the root cause in one or two plain sentences, and apply

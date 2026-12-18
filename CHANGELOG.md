@@ -8,6 +8,7 @@ All notable changes to this project are documented here. The format follows
 
 ### Added
 - **Closing a session**: when the user says "let's wrap up", "günü bitirelim" or similar, the coach goes through a summary, writing each decision once to the file that owns it, a test reminder, commits grouped by topic, a separate question about pushing to GitHub, and one next step, asking before each write, commit or push. In Studio mode it uses `/story-done`, `/sprint-status` and `/retrospective` where they own the step.
+- **Other skills and tools**: the coach knows the user's installed skills and suggests one when its moment comes (3D in Blender, animation, export, 2D art and sound effects, music with ACE-Step, game feel, UI). It waits until the mechanic is fun, checks that the tool is installed, names any cost, and asks first.
 - Studio mode: the coach points out a studio feature when its moment comes, one at a time with the reason, and explains studio terms in plain words.
 
 ### Changed
