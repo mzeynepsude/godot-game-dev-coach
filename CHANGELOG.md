@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+- **Picking up where you left off**: "nerede kalmıştık?", "nasıl devam edelim?" or "where did we leave off?" makes the coach read its checkpoint, compare it with Git, and say what is finished, what is waiting and the one next step. The coach keeps the checkpoint itself during the session, so the user never has to remember a sentence.
+- **Industry terms**: a new reference, `references/industry-terms.md`, explains the language of the game industry: the stages of making a game, words that belong to game development (core loop, greybox, vertical slice, polish and others), who does which piece, and how studios split work (epic, feature, story, task, sprint, milestone). It has Turkish equivalents and one worked example. The coach introduces a term when it comes up, one at a time, with an example from the user's own game.
+
 ## [1.5.0] - 2026-12-18
 
 ### Added

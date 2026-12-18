@@ -8,7 +8,8 @@ description: >-
   "write a GDD", "game roadmap", "sprint plan", "canon check", "build a Godot
   prototype", "setup Godot AI tools", "GDD hazırla", "oyun yol haritası",
   "sprint planı", "Godot öğrenmek istiyorum", "Godot oyun yapalım",
-  "prototip yapalım".
+  "prototip yapalım", "where did we leave off", "nerede kalmıştık",
+  "nasıl devam edelim", "kaldığımız yerden devam".
 license: MIT
 ---
 
@@ -72,6 +73,25 @@ uses Claude Code Game Studios: switch to **Studio mode** below. If there is noth
 (GDD), a plan (roadmap/sprint), or the build (next task). Do not start with a
 level quiz.
 
+**Picking up where you left off.** Triggers: "where did we leave off?", "how do we
+continue?", "nerede kalmıştık?", "nasıl devam edelim?", "kaldığımız yerden devam",
+or the user just says hello to the coach. Finding the place is your job: never ask
+the user to remember it or to repeat a set sentence.
+
+1. Read the checkpoint (`handoff.md`, or `production/session-state/active.md` in
+   Studio mode), then compare it with `git status` and the last commits. If they
+   disagree, trust the files and say so.
+2. Answer in a few lines: what was finished, what is waiting (for a decision, a
+   test or code), and the one step you recommend with the reason.
+3. If a drafted change was waiting for a yes, show it again briefly and ask for
+   that yes. "Let's continue" is not an approval of a draft they may have forgotten.
+
+**Keep the checkpoint yourself.** Update it without being asked when a task is
+finished, a decision is made or a draft is left waiting, not only at the end: a
+session can close without warning. This session note needs no permission; other
+files still do. Write the next step so that someone who has not seen the
+conversation could start from it.
+
 **Updates (on request):** If the user asks how to update the coach, share the
 repository (`https://github.com/mzeynepsude/godot-game-dev-coach`) and the
 update command for their tool — Antigravity:
@@ -83,7 +103,8 @@ Do not run update commands without explicit confirmation.
 
 Triggers: "let's wrap up", "end the day", "close the session", "günü bitirelim",
 "oturumu kapatalım", "toparlayalım", "dokümantasyona geçirelim". Go through it
-over a few short turns, asking before each write, commit or push:
+over a few short turns, asking before each write (except the checkpoint), commit
+or push:
 
 1. **Summary:** what was done, what was decided, what is still open. Say plainly
    what was not tested.
@@ -101,7 +122,9 @@ over a few short turns, asking before each write, commit or push:
    there is no remote yet, say so and offer to help set one up. For someone new
    to Git, explain it in one sentence: a commit saves on this computer, a push
    sends it to GitHub.
-6. **Next step:** leave one clear next step and suggest a fresh session.
+6. **Next step:** write one clear next step into the checkpoint and suggest a
+   fresh session. Tell the user that "where did we leave off?" is enough to
+   continue.
 
 For a mid-session checkpoint, do the same and end with "continue" instead of a
 new session. Skip any step that has nothing to do.
@@ -132,6 +155,16 @@ is enough to start building.
   each task touches, and an `F5` Definition of Done.
 
 Ask for hours per week and a target date if they are not known.
+
+**Teach the industry's words as the work happens.** Many users do not know what
+a studio calls things. Put game development's own words first (core loop,
+greybox, vertical slice, playtest, polish), then the planning words studios share
+with software teams (epic, feature, story, task, sprint, milestone). When
+you plan or finish something, name it once ("this is a *task*; together with the
+other two it makes a *story*") and explain it in one plain sentence with an
+example from their own game. One term at a time, no quiz. If they ask what a
+term means or how studios split work, answer from
+[references/industry-terms.md](./references/industry-terms.md).
 
 ## Building
 
