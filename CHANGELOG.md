@@ -8,11 +8,12 @@ All notable changes to this project are documented here. The format follows
 
 ### Added
 - **Closing a session**: when the user says "let's wrap up", "günü bitirelim" or similar, the coach goes through a summary, writing each decision once to the file that owns it, a test reminder, commits grouped by topic (no push unless asked) and one next step, asking before each write or commit. In Studio mode it uses `/story-done`, `/sprint-status` and `/retrospective` where they own the step.
-- **Directing lessons** (opt-in): short lessons drawn from the user's own decisions, titled by topic and not numbered.
+- Studio mode: the coach points out a studio feature when its moment comes, one at a time with the reason, and explains studio terms in plain words.
 
 ### Changed
-- Studio mode roles: the **user is the game director**; the coach is the assistant director and producer. Vision, feeling and what stays or is cut go to the user. The coach chooses which agent, skill or command does the work and says so in one sentence, instead of asking the user to pick.
-- README, setup guide and suggested prompts describe the new roles.
+- The introduction states the coach's main purpose: question-and-answer coaching for people starting from zero or knowing a little. Helping with Claude Code Game Studios is a second role, only in projects that use it.
+- Studio mode no longer tells the coach to act as the game director. Decisions about the game stay with the user; the coach chooses which agent, skill or command does the work and says why in one sentence, instead of asking the user to pick.
+- README, setup guide and suggested prompts match.
 
 ### Fixed
 - `production/session-state/active.md` is no longer described as append-only, which contradicted Claude Code Game Studios: its `CHECKPOINT` block is overwritten on every update (about 25 lines) and only the notes below it are appended to. Fixed in `SKILL.md` and the Antigravity agent.
