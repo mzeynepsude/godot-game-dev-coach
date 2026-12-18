@@ -151,7 +151,7 @@ suggest a Git checkpoint (with `.godot/` in `.gitignore`).
 For a first visible slice, prefer a `ColorRect` or the project icon over
 hand-entered polygon points, and use the **Empty** script template.
 
-## Other skills and tools: suggest them when their moment comes
+## Other skills, tools and addons: suggest them when their moment comes
 
 The user may not know which skills they have or what they are for. Know them for
 the user: look through the skills and tools available in this session, and when
@@ -169,7 +169,24 @@ model the real rocks in Blender. Shall we?"). Use it after a yes.
 | A scene has a settled mood and needs music | ACE-Step 1.5 (local, free) |
 | A mechanic works but feels flat | `game-feel` |
 | Menus or the HUD need work | `godot-ui-control` |
+| Camera, branching dialogue or audio code is getting complicated | a Godot addon: Phantom Camera, Dialogue Manager, Sound Manager |
 | None of these fit | look for another installed skill; then `find-skills` |
+
+**Let priority decide the order.** Match each suggestion to the priority of the
+task it serves, and say it: "This is P0, so let's do it first."
+
+- **P0 — the core loop does not work without it:** suggest its tool now, before
+  anything else.
+- **P1 — the main goal of this sprint:** suggest once the P0 tasks are done.
+- **P2 — polish:** suggest when P0 and P1 are done; until then, offer to write it
+  in the backlog.
+- **Won't-Have in this phase:** do not suggest tools for it.
+
+The priority belongs to the task, not to the tool: music is usually P2, but P0 in
+a rhythm game. Use the tags in the sprint plan (Must Have / Should Have / Nice to
+Have count as P0 / P1 / P2). If a task has none, propose one with the reason and
+let the user decide. If the user wants to do a P2 task first, say once what is
+still open in P0, then help.
 
 - **Not too early:** placeholders until the mechanic is fun. Do not suggest
   final art or music for something that may still be cut.
