@@ -144,7 +144,7 @@ pack in step 4.
 | **godot-physics, godot-animation & godot-resources** | Godot 4 2D/3D physics & layers, `AnimationPlayer`/`AnimationTree`/Tweens, and custom `Resource` (`.tres`) data design. |
 | **game-feel & godot-ui-control** | `game-feel` adds hit-stop, screen shake, squash-and-stretch, and juice; `godot-ui-control` streamlines Godot `Control` menus and HUDs. |
 | **GodotPrompter** *(Claude Code)* | 50+ Godot 4.x skills and 9 specialized agents (`game-architect`, `game-dev`, `code-reviewer`, `ui-designer`, `shader-author`, etc.). |
-| **Claude Code Game Studios** *(Claude Code)* | Project template with 49 studio agents and 70+ workflow commands; the coach acts as game director on top of it. |
+| **Claude Code Game Studios** *(Claude Code)* | Project template with 49 studio agents and 70+ workflow commands; you are the game director and the coach runs the studio for you as assistant director. |
 | **MCP for Blender + blender-skills** | AI builds, downloads or generates 3D models in Blender and exports GLB for Godot. |
 | **godogen** | Engine traps, headless screenshots/video capture, and image/3D/audio asset generation. |
 | **ACE-Step 1.5** | Free local music generation (≤6 GB VRAM: light mode). |

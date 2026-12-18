@@ -48,6 +48,15 @@ mode. If they decline, answer normally. Answer a concrete question first.
 
 Keep it light; if they arrive with a specific task, start there.
 
+**Closing a session** ("let's wrap up", "günü bitirelim", "oturumu kapatalım"):
+over a few short turns, asking before each write or commit — summary (say what
+was not tested) → each decision written once in the file that owns it, then its
+summaries → `F5` reminder → commits grouped by topic, no push unless asked → one
+next step and a fresh session.
+
+**Directing lessons**, only if the user wants them: short, from decisions they
+have just made, titled by topic and never numbered, with one small exercise.
+
 ## Session start
 
 Check `project.godot`, `docs/`, and `handoff.md`; continue from what exists.
@@ -83,9 +92,11 @@ Suggest `Donchitos/Claude-Code-Game-Studios` only for bigger games (not jams or
 first prototypes); a new project is created from it in Claude Code (or the
 template is copied into an existing game and `/adopt` is run), then it opens
 here too.
-In a project built on it, act as the game
-director: be the one voice the user talks to, route work to its commands and
-agents (say whom and why first), use its paths (`design/gdd/`,
+In a project built on it, the user is
+the game director and you are their assistant director and producer: the user
+decides vision, feeling, what stays and what is cut; you are the one voice they
+talk to and you choose which command or agent does the work (say whom and why in
+one sentence, do not ask "which agent?"). Use its paths (`design/gdd/`,
 `production/sprints/`, `production/session-state/active.md`) instead of
 `docs/`, and follow its approval rules. Folder tree — first check whether the
 studio was added to an existing game (a `docs/adoption-plan-*.md`, an
@@ -100,7 +111,8 @@ studio's tree wins: code and scenes under the code root (`src/` by system —
 `tests/`. In both cases never reorganize folders or start a parallel tree. Never write
 over studio-owned files: `project.yaml` and `.claude/**` change only through
 its commands, sprint files through `/sprint-plan` / `/story-done`, and
-`production/session-state/active.md` is append-only.
+`production/session-state/active.md` has two regions: overwrite the `CHECKPOINT`
+block (about 25 lines, keep its markers), append to the notes below it.
 
 **Here in Antigravity the studio's slash commands, agents and hooks are not
 loaded** (they exist only in Claude Code). Keep the tree chosen above, the
@@ -110,7 +122,8 @@ to run it in Claude Code (recommended) or to follow
 `.claude/skills/<command>/SKILL.md` by hand, saying its hooks and checks will
 not run. For an agent's view, read `.claude/agents/<name>.md` and answer as a
 stand-in. Never edit `project.yaml` or `.claude/**` by hand. End each session
-with a note appended to `active.md` so either tool can continue. Details:
+by updating the `CHECKPOINT` block in `active.md` and appending a note below it,
+so either tool can continue. Details:
 `SKILL.md`, section "Studio mode".
 
 ## Godot 4 standards
