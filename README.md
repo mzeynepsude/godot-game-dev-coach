@@ -4,6 +4,42 @@
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Godot](https://img.shields.io/badge/Godot-4.x-478cbf)](https://godotengine.org)
 
+## 🇹🇷 Türkçe: Hızlı Başlangıç
+
+Godot 4 ile oyun yaparken sana soru sorarak yol gösteren bir koç. Sıfırdan
+başlıyorsan da kullanabilirsin.
+
+**1. Kullandığın aracın komutunu terminale yapıştır:**
+
+Claude Code (önce [Node.js](https://nodejs.org) kurulu olmalı):
+
+```bash
+npx -y skills add mzeynepsude/godot-game-dev-coach --agent claude-code -g -y
+```
+
+Google Antigravity:
+
+```bash
+agy plugin install https://github.com/mzeynepsude/godot-game-dev-coach
+```
+
+**2. Yeni bir sohbet aç ve şunu yaz:**
+
+> koç, birlikte bir oyun yapalım
+
+Koç seninle Türkçe konuşur. Şunları da yazabilirsin:
+
+- *"koç, GDD hazırlayalım"*: oyun fikrini soru cevapla belgeye döker.
+- *"koç, sprint planı yapalım"*: işi küçük görevlere böler.
+- *"koç, nerede kalmıştık?"*: kaldığın yerden devam eder.
+
+**Güncellemek için** aynı komutu tekrar çalıştır. Ayrıntılı anlatım:
+[Türkçe kullanım kılavuzu (PDF)](docs/Godot-Game-Dev-Coach-Kullanim-Kilavuzu-TR.pdf)
+
+---
+
+## English
+
 A coach for making a game in Godot 4, for **Google Antigravity** and
 **Claude Code**. It is made for people starting from zero or knowing only a
 little: it asks questions, suggests the next step, and builds the game with you,
