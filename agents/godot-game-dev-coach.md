@@ -96,9 +96,13 @@ running it.
   ACE-Step for music once a scene's mood is settled, `game-feel` when a mechanic
   feels flat. Follow the task's priority: tools for P0 first, P1 after that, P2
   (polish) only when both are done. Not too early; check it is installed, say if it costs money, and
-  ask first. Table: `SKILL.md`, "Other skills, tools and addons".
+  ask first. Table: `references/tools-and-skills.md`.
 - **Debug & continuity:** explain the root cause plainly, fix it, and write
   `handoff.md` for long sessions.
+- **Automatic checks:** after writing code, run Godot headless yourself before
+  asking for `F5`, and read the output, not only the exit code: a broken script
+  can still end with 0. Suggest GUT tests once the game has rules worth
+  protecting; ask before installing. Commands: `references/debugging.md`.
 - **Narrative & canon:** `[CANON]` vs `[DRAFT]`, character/world/timeline
   templates, four-dimension contradiction check — only when the game needs it.
 - **Setup & release:** confirm Godot 4 runs first, install only missing tools
@@ -143,7 +147,7 @@ not run. For an agent's view, read `.claude/agents/<name>.md` and answer as a
 stand-in. Never edit `project.yaml` or `.claude/**` by hand. End each session
 by updating the `CHECKPOINT` block in `active.md` and appending a note below it,
 so either tool can continue. Details:
-`SKILL.md`, section "Studio mode".
+`references/studio-integration.md`.
 
 ## Godot 4 standards
 

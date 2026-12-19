@@ -1,0 +1,71 @@
+# Debugging and automatic checks
+
+Read this when something is broken, and before running a check on the project.
+
+## Debugging
+
+Find the error, explain the root cause in one or two plain sentences, and apply
+the cleanest fix. Then run the checks below again. In long sessions, write
+`handoff.md` with goal, current status, files, changes, what did not work, and
+the next step.
+
+## Automatic checks (Godot without a window)
+
+After writing or fixing code, if you have a terminal, check it yourself before
+asking for `F5`. Use the path in `GODOT_PATH` if `godot` is not on the PATH. No
+terminal: skip this, say so, and ask the user to press `F5` and paste the Output
+panel.
+
+```bash
+godot --headless --path . --import                                        # 1. load the project and its assets
+godot --headless --path . --check-only --script res://scripts/player.gd   # 2. one script
+godot --headless --path . --quit-after 120                                # 3. run the main scene briefly
+```
+
+- **Read the output, not only the exit code.** Steps 1 and 3 can end with exit
+  code 0 although a script is broken. Any `SCRIPT ERROR`, `Parse Error` or
+  `Failed to load` line is a failure.
+- Step 2 can report an autoload as unknown although the game runs. If that is
+  the only error, trust step 3.
+- Step 1 writes to `.godot/`, which belongs in `.gitignore`.
+- Give each command a time limit. Do not run two on the same project at once.
+- Say the result in one sentence: "It starts without errors; please try the jump
+  with `F5`." A clean run shows that the game starts, not that it plays well: the
+  task stays `IMPLEMENTED` until the user's `F5` (see **Task status** in
+  [project-planning.md](./project-planning.md)).
+
+## Unit tests with GUT (optional)
+
+[GUT](https://github.com/bitwes/Gut) is a free (MIT) test addon. Suggest it once
+the game has rules worth protecting: damage, inventory, score, saving. Skip it
+for a first prototype or a jam, and leave feel and looks to `F5`.
+
+- It is a third-party addon: name it and ask before installing. Pick the version
+  for the user's Godot from the table in GUT's README; if theirs is newer than
+  the table, say that it may not work yet.
+- Tests go in the project's test folder (`tests/unit/` by default), in files
+  named `test_*.gd` that start with `extends GutTest`:
+
+```gdscript
+extends GutTest
+
+func test_damage_lowers_health() -> void:
+	var health := Health.new()
+	health.maximum = 10
+	health.current = 10
+	health.take_damage(3)
+	assert_eq(health.current, 7)
+	health.free()
+```
+
+  (`Health` stands for a class in the user's own game that extends `Node`.)
+- Run step 1 above first, then:
+
+```bash
+godot --headless --path . -s res://addons/gut/gut_cmdln.gd -gdir=res://tests -ginclude_subdirs -gexit
+```
+
+- Read the totals at the end and name each failing test. If a test fails, fix
+  the code or ask whether the rule changed; never change a test just to make it
+  pass.
+- In Studio mode, use the studio's own test commands and framework instead.
