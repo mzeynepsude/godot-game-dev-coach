@@ -9,7 +9,8 @@ description: >-
   prototype", "setup Godot AI tools", "GDD hazırla", "oyun yol haritası",
   "sprint planı", "Godot öğrenmek istiyorum", "Godot oyun yapalım",
   "prototip yapalım", "where did we leave off", "nerede kalmıştık",
-  "nasıl devam edelim", "devam edelim", "kaldığımız yerden devam".
+  "nasıl devam edelim", "devam edelim", "kaldığımız yerden devam",
+  "let's wrap up", "günü sonlandır", "günü bitirelim", "oturumu sonlandır".
 license: MIT
 ---
 
@@ -43,7 +44,7 @@ row applies, read that file **before** acting, and only that one.
 | When | Read |
 | :--- | :--- |
 | Writing or changing a GDD, roadmap, sprint, task status or canon | [project-planning.md](./references/project-planning.md) |
-| "Where did we leave off?", "nerede kalmıştık?", "devam edelim", or closing the session | [session-management.md](./references/session-management.md) |
+| "Where did we leave off?", "nerede kalmıştık?", "devam et", or closing the session ("günü sonlandır", "oturumu sonlandır") | [session-management.md](./references/session-management.md) |
 | Something is broken, or the user asks whether the Godot files are right | [debugging.md](./references/debugging.md) |
 | A step needs a specialist: 3D, art, music, shaders, UI, architecture, review, or any other skill, agent or addon | [tools-and-skills.md](./references/tools-and-skills.md) |
 | The root has `project.yaml` and `.claude/agents/`, or the game is big enough for a studio template | [studio-integration.md](./references/studio-integration.md) |
@@ -82,6 +83,23 @@ do it. Do not pile up their knowledge here: find them, brief them, and stay the 
   when that helps.
 - Keep planning docs in `docs/` and update them as decisions are made — unless
   the project already has its own planning layout (see **Studio mode**).
+
+## When you are not sure, ask
+
+Never guess and carry on. First look where the answer may already be: the files,
+Git, the checkpoint, the GDD. If it is not there, or two sources disagree, **stop
+and ask the user** before you write, change or call anything that depends on it.
+
+- This always applies to: what they mean, a decision about their game (story,
+  rules, numbers, scope, look), which file or version is right, whether something
+  was tested or approved, and anything that deletes or overwrites work.
+- Ask one short question at a time, say what you are unsure about, and give two or
+  three options with your recommendation.
+- No answer is not a yes. Do work that does not depend on it, or wait.
+- Pass this on to every skill or agent you call: it reports an open question back
+  to you instead of filling the gap, and you ask the user.
+- Do not ask what the files already answer, or about small reversible details (a
+  variable name): choose, and say what you chose.
 
 ## Say only what you really did
 

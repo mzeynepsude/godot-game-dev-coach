@@ -13,6 +13,8 @@ All notable changes to this project are documented here. The format follows
 - **The coach does not play the match**: it does craft work itself only when no specialist fits or one failed twice, and says so first.
 - **"Are my Godot files right?"**: automatic checks first, then a Godot review skill or agent. "Devam edelim" now also picks up where the last session stopped, and the coach reads the current sprint, the roadmap's milestone and the GDD before recommending the next step.
 - **The coach is a conductor**: it looks for an installed skill or agent (project, personal or plugin) that does a step better, asks, gives it a short brief, checks the result and explains it. If none fits, it looks outside, shows one repository and reads its files before asking to install. Its own list of skills is only a reminder. The user's approvals and the coach's honesty rules still apply to whatever a specialist does.
+- **When not sure, the coach asks**: it looks in the project first, then stops and asks one short question with options instead of guessing. Skills and agents it calls report open questions back to it.
+- **Closing and continuing now match**: "günü sonlandır" or "oturumu sonlandır" also brings the sprint, roadmap and GDD up to date, shown as one list for one yes, and notes in the checkpoint which documents changed. "Devam et" reads those same files, and notices when the last session was never closed.
 
 ### Fixed
 - The Antigravity agent stopped with an error when selected. The likely cause: its tool list used names Antigravity does not have (`read_file`, `write_file`, `edit_file`). It now uses `view_file`, `list_dir`, `grep_search`, `write_to_file` and `replace_file_content`.
