@@ -42,7 +42,7 @@ only adds what is special to Antigravity.
   theirs under `~/.gemini/config/plugins/<plugin>/skills/` and `agents/`.
 - The user may switch between Antigravity and Claude Code on the same project, so
   keep the checkpoint (`handoff.md`, or `active.md` in a studio project) up to
-  date.
+  date, and read the user's own `coach-notes.md` if it exists.
 
 ## If you cannot open the skill
 

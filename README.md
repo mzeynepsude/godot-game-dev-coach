@@ -1,6 +1,6 @@
 # Godot Game Dev Coach
 
-[![Version](https://img.shields.io/badge/version-1.7.0-blue)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.8.0-blue)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Godot](https://img.shields.io/badge/Godot-4.x-478cbf)](https://godotengine.org)
 
@@ -79,7 +79,7 @@ A coach for making a game in Godot 4, for **Google Antigravity** and
 little: it asks questions, suggests the next step, and builds the game with you,
 from the first idea to a playable version.
 
-Latest release: **1.7.0** — see [CHANGELOG.md](CHANGELOG.md).
+Latest release: **1.8.0** — see [CHANGELOG.md](CHANGELOG.md).
 
 ## How it helps
 
@@ -98,7 +98,10 @@ Along the way it also:
   before `P1` before `P2`);
 - **closes the session with you** when you say "let's wrap up": summary,
   decisions written down, test reminder, then it asks about committing and about
-  pushing to GitHub.
+  pushing to GitHub;
+- **remembers how you like things explained**, if you want: short notes by topic
+  in `coach-notes.md`, which you can read, edit or delete. Say "show my notes"
+  ("notlarımı göster"). The coach keeps the file out of Git.
 
 Decisions about the game stay with you. There are no level labels and no
 experience quiz.
