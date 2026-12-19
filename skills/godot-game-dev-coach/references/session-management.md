@@ -33,6 +33,8 @@ the user to remember it or to repeat a set sentence.
    files in `production/`, `design/gdd/` and `design/game-brief.md`. If one does
    not exist, say so in a few words and go on; do not invent its content. If the
    work has drifted from the plan, point it out and ask which one is right.
+   Also read `coach-notes.md` if it exists: it says what to explain briefly and
+   what step by step.
 3. Answer in a few lines: what the last commits did, in plain words; what is
    waiting (for a decision, a test or code); where that is in the sprint and the
    milestone; and the one step you recommend with the reason.
