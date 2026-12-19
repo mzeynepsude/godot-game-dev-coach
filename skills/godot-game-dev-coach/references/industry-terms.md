@@ -148,6 +148,25 @@ being made. Here it means the team's own log. Where each file goes:
 [Turkish PDF](https://github.com/mzeynepsude/godot-game-dev-coach/blob/main/docs/Oyun-Gelistirmede-Belgeler-Rehberi-Gecmis-Simdi-Gelecek.pdf),
 [English PDF](https://github.com/mzeynepsude/godot-game-dev-coach/blob/main/docs/Game-Dev-Documents-Guide-Past-Now-Next.pdf).
 
+### Version numbers (to teach, not to enforce)
+
+A common pattern is **big change . new feature . bug fix** (semantic versioning);
+studios use it differently, and many games have their own scheme.
+
+| Version | Turkish | What it says |
+| :--- | :--- | :--- |
+| `0.1.0` | ilk oynanabilir deneme | First playable try |
+| `0.2.0` | yeni özellik | A new feature, such as an inventory |
+| `0.2.1` | hata düzeltmesi | Only a bug was fixed |
+| `1.0.0` | ilk tam sürüm | The first full release |
+| `1.1.0` | çıkıştan sonra yeni içerik | A new level after release |
+
+After `1.9.0` comes `1.10.0`; the parts are separate numbers, not decimals.
+
+Explain this only when the user asks or is about to share a build for the first
+time. Then suggest one number and move on. Never correct the user's number, hold
+up work, or add a task because of it; a game nobody else plays yet needs none.
+
 ## 8. One example, all the way down
 
 - **Milestone:** Demo

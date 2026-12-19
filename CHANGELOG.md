@@ -10,6 +10,7 @@ All notable changes to this project are documented here. The format follows
 
 ### Added
 - **Your own notes for the coach** (`coach-notes.md`): short notes by topic on what to keep short and what to explain step by step, so that the coach does not treat you as a newcomer in things you know. You see every line, can edit the file yourself or say "show my notes" ("notlarımı göster"), and the coach shows old → new and asks before a change it suggests. No level labels or judgements; the file stays out of Git.
+- A short explanation of version numbers in the document guides (PDF) and the industry terms, for teaching only: the coach explains it when asked or at the first shared build, and never holds up work over a number.
 
 ## [1.7.0] - 2026-12-19
 
