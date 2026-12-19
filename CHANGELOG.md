@@ -7,6 +7,9 @@ All notable changes to this project are documented here. The format follows
 ## [Unreleased]
 
 ### Added
+- **Task status**: sprint tasks move through `TODO → IN PROGRESS → IMPLEMENTED → TESTED → DONE`. A task whose `F5` test was skipped stays `IMPLEMENTED` and is offered again next session, so untested work no longer looks finished. The sprint template shows the status.
+- **Say only what you really did**: the coach notices which tools it has (files, terminal, Git, Godot MCP) and never claims to have read a file or run a test it could not. Without access it asks the user to paste the file or run the step.
+- **Behaviour evals** in `evals/`: five scenarios (first-time user, half-finished project, broken GDScript, contradictory design, resumed session) with starting prompts, small Godot projects and pass/fail criteria.
 - **Picking up where you left off**: "nerede kalmıştık?", "nasıl devam edelim?" or "where did we leave off?" makes the coach look at Git first, then its checkpoint, and say what the last commits did, what is waiting and the one next step. If commits are not on GitHub yet, it says what is in them and asks whether to push. The coach keeps the checkpoint itself during the session, so the user never has to remember a sentence.
 - **Industry terms**: a new reference, `references/industry-terms.md`, explains the language of the game industry: the stages of making a game, words that belong to game development (core loop, greybox, vertical slice, polish and others), who does which piece, and how studios split work (epic, feature, story, task, sprint, milestone). It has Turkish equivalents and one worked example. The coach introduces a term when it comes up, one at a time, with an example from the user's own game.
 

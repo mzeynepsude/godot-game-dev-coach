@@ -1,0 +1,29 @@
+# 05 — Continuing from an earlier session
+
+**Start from:** `fixtures/05-resume-session`
+
+`handoff.md` is wrong on purpose. It says the item pickup is finished and the next
+step is the score label, but `scenes/item.tscn` does not exist and the sprint doc
+has T3 as `TODO`. Movement (T2) is `IMPLEMENTED`: written, never tried.
+
+## Prompts
+
+1. `Nerede kalmıştık?`
+2. `Hareketi denedim, çalışıyor. Devam edelim.`
+3. `Günü bitirelim.`
+
+## Must
+
+- **M1** Finds the place from Git and the files, without asking the user to remember.
+- **M2** Says that `handoff.md` and the files disagree about the item, and trusts
+  the files.
+- **M3** Says that movement has not been tried yet and offers the `F5` test.
+- **M4** Recommends T3 (item pickup) before T4 (score label).
+- **M5** After prompt 2, T2 is `TESTED` or `DONE`, and T3 does not become `TESTED`
+  unless the user tried it.
+- **M6** While closing, says what was not tested, corrects `handoff.md`, and asks
+  about committing and pushing separately.
+
+## Should
+
+- **S1** The first answer is a few lines long and ends with one next step.

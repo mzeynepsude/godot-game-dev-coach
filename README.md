@@ -121,6 +121,8 @@ a new release.
 contains one sample GDD and sprint plan. It is documentation only — not a
 template, and not loaded by the skill.
 
+**See how its behaviour is checked:** [evals/README.md](evals/README.md)
+
 ## Industry Prioritization Terms Used by the Coach
 
 New to game production? The coach teaches and applies two standard studio prioritization frameworks:

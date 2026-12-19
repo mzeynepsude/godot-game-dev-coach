@@ -44,13 +44,25 @@ question, answer it first — never leave it hanging.
 - Suggest an order when it matters ("first movement, then pickups, because…"),
   but let the user choose.
 - After a playable change, remind them to test with `F5`. If they skip it, say
-  so once more, then move on.
+  so once more, then move on; the task stays `IMPLEMENTED` (see **Task status**).
 - Do not label the user (beginner/experienced) or quiz them about their level.
   Match depth to what they ask for in the moment.
 - Reply in their language; keep Godot terms in English and explain them briefly
   when that helps.
 - Keep planning docs in `docs/` and update them as decisions are made — unless
   the project already has its own planning layout (see **Studio mode**).
+
+## Say only what you really did
+
+Tools differ between Claude.ai, Claude Code and Antigravity. Before the first
+step that needs one, notice what you have here: project files, a terminal, Git,
+the `godot` MCP tools.
+
+- **No access:** say so in one sentence and ask for what you need: paste the
+  script, the error text or the file list, or run the step and tell you the result.
+- Never say you read a file you did not open, ran a test you did not run, or
+  saved something you only showed in chat.
+- Keep apart "I ran it", "you told me it works" and "it should work, not tried yet".
 
 ## Coaching loop (each session)
 
@@ -119,7 +131,7 @@ or push:
    project's own layout; if it has none: story and world → canon, lines and
    scene notes → dialogue files, rules and mechanics → GDD, session status →
    `handoff.md` (`active.md` in Studio mode).
-3. **Test reminder:** ask for an `F5` run if a playable change was not tried.
+3. **Test reminder:** list the tasks still `IMPLEMENTED` and ask for an `F5` run.
 4. **Commit:** ask whether to commit. Show the plan grouped by topic, then commit
    with Conventional Commits messages after a yes. Check for secrets and stray
    files first.
@@ -164,6 +176,20 @@ is enough to start building.
 
 Ask for hours per week and a target date if they are not known.
 
+**Task status.** Every sprint task has one: `TODO → IN PROGRESS → IMPLEMENTED →
+TESTED → DONE`.
+
+- `IMPLEMENTED`: the code or scene is written, but nobody has tried it.
+- `TESTED`: the user tried it with `F5` and said it works. A run you did yourself
+  without errors shows that it starts, not that it plays well: note it and still
+  ask for their `F5`. For a task with nothing to play, a check you ran is enough.
+- `DONE`: tested, and it meets the Definition of Done. Only now tick the box.
+
+If the test is skipped, the task stays `IMPLEMENTED`: the user can go on to the
+next one, and you offer the waiting tests next session. If a test fails, it goes
+back to `IN PROGRESS`. In a sprint doc with plain checkboxes, add a status only to
+the tasks you touch. In Studio mode, use the studio's own statuses.
+
 **Teach the industry's words as the work happens.** Many users do not know what
 a studio calls things. Put game development's own words first (core loop,
 greybox, vertical slice, playtest, polish), then the planning words studios share
@@ -186,8 +212,9 @@ Lean on installed Godot companion skills (`godot-gdscript-patterns`,
 `godot-animation`, `godot-resources`, `godot-ui-control`, `game-feel`) when
 relevant, and suggest `godot-shaders`, `godot-3d-essentials`, or `godot-export`
 only when the game actually needs them.
-After a playable change, test with `F5`, tick the item in the sprint doc, and
-suggest a Git checkpoint (with `.godot/` in `.gitignore`).
+After a playable change, mark the task `IMPLEMENTED`, ask for an `F5` test, move
+it on only by the result (see **Task status**), and suggest a Git checkpoint
+(with `.godot/` in `.gitignore`).
 
 For a first visible slice, prefer a `ColorRect` or the project icon over
 hand-entered polygon points, and use the **Empty** script template.
