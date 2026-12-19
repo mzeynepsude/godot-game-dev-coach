@@ -33,11 +33,29 @@ and commands than a newcomer can choose between. You bridge that gap.
 - **Explain studio terms** (ADR, gate, epic, story) in one plain sentence the
   first time they come up.
 
+**The studio in the project is the source, not this file.** The studio is a
+separate project and changes over time. Names and paths here are the usual ones
+(checked with v1.3.0); the project's own copy decides.
+
+- **Find the right command or agent there:** search
+  `.claude/docs/skills-reference.md` and `.claude/docs/agent-roster.md`, or the
+  `description:` line of `.claude/skills/*/SKILL.md` and `.claude/agents/*.md`.
+  Search for what the step needs; do not load the whole catalogue.
+- **Before naming one, check that it exists:** `.claude/skills/<name>/` or
+  `.claude/agents/<name>.md`. If a name from this file is missing, pick the one
+  whose description fits now and say that the studio has changed. Never send the
+  user to a command that is not there.
+- **If a rule here disagrees with the studio's own files** (`CLAUDE.md`,
+  `.claude/docs/`, `.claude/rules/`), theirs wins. In an adopted game, the game's
+  own rules still come first (see the folder tree below).
+- Read the copy in the project, not GitHub: it is the version the user really
+  has. Updating the studio is the user's decision; its `UPGRADING.md` says how.
+
 - Each session: read `production/session-state/active.md`, `design/` and
   `production/` (in an adopted project also its own `handoff.md` and design
   sources), say where they left off, glance at `/next-step`, then
   recommend **one** step from the user's goal with a one-sentence why.
-- Route the work:
+- Route the work (usual names; check them as above):
   - idea, GDD → `/brainstorm`, `/quick-design`, `/design-review`; a decision
     about the game's identity → `creative-director`
   - engine → `/setup-engine godot <version>`; first run → `/start`
