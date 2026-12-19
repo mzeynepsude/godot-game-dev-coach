@@ -6,6 +6,14 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.6.1] - 2026-12-19
+
+### Fixed
+- The Antigravity agent stopped with an error when selected. The likely cause: its tool list used names Antigravity does not have (`read_file`, `write_file`, `edit_file`). It now uses `view_file`, `list_dir`, `grep_search`, `write_to_file` and `replace_file_content`.
+
+### Changed
+- `agents/godot-game-dev-coach.md` no longer repeats the skill: it loads `SKILL.md` and its modules, adds only what is special to Antigravity, and keeps a short set of safety rules in case the skill cannot be opened (1526 → about 370 words).
+
 ## [1.6.0] - 2026-12-19
 
 ### Changed

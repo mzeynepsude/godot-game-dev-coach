@@ -1,6 +1,6 @@
 # Godot Game Dev Coach
 
-[![Version](https://img.shields.io/badge/version-1.6.0-blue)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.6.1-blue)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Godot](https://img.shields.io/badge/Godot-4.x-478cbf)](https://godotengine.org)
 
@@ -79,7 +79,7 @@ A coach for making a game in Godot 4, for **Google Antigravity** and
 little: it asks questions, suggests the next step, and builds the game with you,
 from the first idea to a playable version.
 
-Latest release: **1.6.0** — see [CHANGELOG.md](CHANGELOG.md).
+Latest release: **1.6.1** — see [CHANGELOG.md](CHANGELOG.md).
 
 ## How it helps
 
@@ -226,8 +226,8 @@ JSON metadata, images, and PDFs — no install scripts, no postinstall hooks, no
 binaries.
 
 - **Agent permissions (Antigravity).** `agents/godot-game-dev-coach.md` requests
-  `read_file`, `write_file`, `edit_file`, `run_command`, `search_web`, and
-  `send_message`, and runs with `inheritMcp: true`. The coach needs these to build
+  `view_file`, `list_dir`, `grep_search`, `write_to_file`, `replace_file_content`,
+  `run_command`, `search_web`, and `send_message`, and runs with `inheritMcp: true`. The coach needs these to build
   projects and check your Godot setup. Review them before enabling the plugin;
   remove any you do not want to grant.
 - **Third-party tools.** The setup guide installs external software:
