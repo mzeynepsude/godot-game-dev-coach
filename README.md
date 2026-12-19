@@ -38,7 +38,41 @@ Koç seninle Türkçe konuşur. Şunları da yazabilirsin:
 
 ---
 
-## English
+## 🇬🇧 English: Quick Start
+
+A coach that guides you with questions while you make a game in Godot 4. You can
+start from zero.
+
+**1. Paste the command for your tool into a terminal:**
+
+Claude Code (install [Node.js](https://nodejs.org) first):
+
+```bash
+npx -y skills add mzeynepsude/godot-game-dev-coach --agent claude-code -g -y
+```
+
+Google Antigravity:
+
+```bash
+agy plugin install https://github.com/mzeynepsude/godot-game-dev-coach
+```
+
+**2. Open a new chat and type:**
+
+> coach, let's make a game together
+
+You can also type:
+
+- *"coach, let's write a GDD"*: turns your idea into a design document, question by question.
+- *"coach, let's plan a sprint"*: splits the work into small tasks.
+- *"coach, where did we leave off?"*: picks up from your last session.
+
+**To update,** run the same command again. More detail: [Installation](#installation) ·
+[Quick guide (PDF)](docs/Godot-Game-Dev-Coach-Quick-Guide-EN.pdf)
+
+---
+
+## About
 
 A coach for making a game in Godot 4, for **Google Antigravity** and
 **Claude Code**. It is made for people starting from zero or knowing only a

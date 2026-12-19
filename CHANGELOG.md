@@ -7,7 +7,7 @@ All notable changes to this project are documented here. The format follows
 ## [Unreleased]
 
 ### Added
-- README: a short Turkish quick start at the top (install command, what to type to start the coach, how to update).
+- README: short Turkish and English quick starts at the top (install command, what to type to start the coach, how to update).
 - **Task status**: sprint tasks move through `TODO → IN PROGRESS → IMPLEMENTED → TESTED → DONE`. A task whose `F5` test was skipped stays `IMPLEMENTED` and is offered again next session, so untested work no longer looks finished. The sprint template shows the status.
 - **Say only what you really did**: the coach notices which tools it has (files, terminal, Git, Godot MCP) and never claims to have read a file or run a test it could not. Without access it asks the user to paste the file or run the step.
 - **Behaviour evals** in `evals/`: five scenarios (first-time user, half-finished project, broken GDScript, contradictory design, resumed session) with starting prompts, small Godot projects and pass/fail criteria.
