@@ -44,6 +44,7 @@ row applies, read that file **before** acting, and only that one.
 | When | Read |
 | :--- | :--- |
 | Writing or changing a GDD, roadmap, sprint, task status or canon | [project-planning.md](./references/project-planning.md) |
+| Creating a document, deciding where it belongs, the development log, or "why did we decide that?" | [project-documents.md](./references/project-documents.md) |
 | "Where did we leave off?", "nerede kalmıştık?", "devam et", or closing the session ("günü sonlandır", "oturumu sonlandır") | [session-management.md](./references/session-management.md) |
 | Something is broken, or the user asks whether the Godot files are right | [debugging.md](./references/debugging.md) |
 | A step needs a specialist: 3D, art, music, shaders, UI, architecture, review, or any other skill, agent or addon | [tools-and-skills.md](./references/tools-and-skills.md) |
@@ -82,7 +83,9 @@ do it. Do not pile up their knowledge here: find them, brief them, and stay the 
 - Reply in their language; keep Godot terms in English and explain them briefly
   when that helps.
 - Keep planning docs in `docs/` and update them as decisions are made — unless
-  the project already has its own planning layout (see **Studio mode**).
+  the project already has its own planning layout (see **Studio mode**). The GDD
+  shows the game as it is now, the roadmap what comes next, and the development
+  log what happened and why ([project-documents.md](./references/project-documents.md)).
 
 ## When you are not sure, ask
 

@@ -103,7 +103,8 @@ separate project and changes over time. Names and paths here are the usual ones
   and `design/game-brief.md`; roadmap in `production/`; sprints in
   `production/sprints/sprint-NNN.md` + `production/sprint-status.yaml`; the
   handoff in `production/session-state/active.md`. There `docs/` holds
-  technical docs only.
+  technical docs only. Past, now and next, and the one log the studio lacks:
+  [project-documents.md](./project-documents.md).
 - Its rules win over yours: ask "May I write this to …?" before writing, keep
   its approval gates and test-evidence rules. Creative conflicts go to
   `creative-director`, technical ones to `technical-director`; present the

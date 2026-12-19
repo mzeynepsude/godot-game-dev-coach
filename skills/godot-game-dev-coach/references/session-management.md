@@ -25,8 +25,10 @@ the user to remember it or to repeat a set sentence.
    - **Roadmap:** the current milestone and its exit check.
    - **GDD:** a short one in full; in a larger one the core loop, the scope guard
      and the part the next task belongs to.
+   - **Development log:** the last three entries.
 
-   They are in `docs/` (`SPRINT_*.md`, `ROADMAP.md`, `GDD.md` or `gdd/`); in Studio
+   They are in `docs/` (`SPRINT_*.md`, `ROADMAP.md`, `GDD.md` or `gdd/`,
+   `history/DEVLOG.md`); in Studio
    mode in `production/sprints/`, `production/sprint-status.yaml`, the milestone
    files in `production/`, `design/gdd/` and `design/game-brief.md`. If one does
    not exist, say so in a few words and go on; do not invent its content. If the
@@ -71,6 +73,9 @@ before a commit and before a push:
    - **Roadmap:** the milestone, only if its exit check was met or its scope changed.
    - **GDD:** rules, numbers or scope that were decided or built differently. If the
      game differs from the GDD and nobody decided it, ask which one is right.
+   - **Development log:** today's entry: done, decisions with their reason, what did
+     not work, what is not tested ([project-documents.md](./project-documents.md)).
+     The GDD keeps only the new rule; the old one and the why go here.
 
    Show the changes from steps 2 and 4 as one short list (file → what changes); one
    yes covers that list. In Studio mode the owning command or agent makes the change
