@@ -210,6 +210,16 @@ New to game production? The coach teaches and applies two standard studio priori
 
 *Printable 1-page cheat sheets:* [English PDF](docs/Game-Dev-Prioritization-Guide-MoSCoW-P0-P2.pdf) · [Turkish PDF](docs/Oyun-Gelistirme-Onceliklendirme-Rehberi-MoSCoW-P0-P2.pdf)
 
+## Which Document for What: Past, Now, Next
+
+| Time | Document | Question it answers |
+| :--- | :--- | :--- |
+| Past | Devlog, decision log, changelog | What did we do, what did we decide and why, what changed for the player? |
+| Now | GDD, story documents, sprint, session note | What are the rules today, and where did we stop? |
+| Next | Roadmap, backlog | What comes next, and which ideas are parked? |
+
+*Printable 1-page guides:* [English PDF](docs/Game-Dev-Documents-Guide-Past-Now-Next.pdf) · [Türkçe PDF](docs/Oyun-Gelistirmede-Belgeler-Rehberi-Gecmis-Simdi-Gelecek.pdf)
+
 ## Suggested Prompts
 
 - *"Set up my Godot 4 + AI tools, MCP server, and recommended skills"*

@@ -4,6 +4,10 @@ Read this before creating a planning document, deciding where one belongs, or
 writing to the development log. The tree of the game itself (`scenes/`,
 `scripts/`, `assets/`) is in `SKILL.md`; this one is only for documents.
 
+If the user wants this as a page to keep or print, share the
+[Turkish PDF](https://github.com/mzeynepsude/godot-game-dev-coach/blob/main/docs/Oyun-Gelistirmede-Belgeler-Rehberi-Gecmis-Simdi-Gelecek.pdf) or the
+[English PDF](https://github.com/mzeynepsude/godot-game-dev-coach/blob/main/docs/Game-Dev-Documents-Guide-Past-Now-Next.pdf).
+
 ## The document tree
 
 Every document answers one question about one time. If a file starts answering

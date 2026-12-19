@@ -130,7 +130,25 @@ A coaching or AI chat **session** is not one of these units. In the industry
 | **Stand-up** | kısa günlük toplantı | What I did, what is next, what is blocking me |
 | **Retrospective** | sprint değerlendirmesi | After a sprint: what went well, what to change |
 
-## 7. One example, all the way down
+## 7. Documents: past, now and next
+
+| Time | Document | Turkish | The question it answers |
+| :--- | :--- | :--- | :--- |
+| Past | **Development log (devlog)** | geliştirme günlüğü | What did we do on which day? |
+| Past | **Decision log** | karar kaydı | What did we choose or drop, and why? |
+| Past | **Changelog / patch notes** | sürüm notları | What changed for the player in this version? |
+| Now | **GDD, story documents** | oyun tasarım belgesi, hikâye belgeleri | What are the rules of the game today? |
+| Now | **Sprint, session note** | sprint, oturum notu | What are we doing now, and where did we stop? |
+| Next | **Roadmap** | yol haritası | Which big stages are coming? |
+| Next | **Backlog** | bekleyen işler listesi | Which ideas might we do later? |
+
+"Devlog" has a second meaning: posts or videos that show players how the game is
+being made. Here it means the team's own log. Where each file goes:
+[project-documents.md](./project-documents.md). Printable page to offer the user:
+[Turkish PDF](https://github.com/mzeynepsude/godot-game-dev-coach/blob/main/docs/Oyun-Gelistirmede-Belgeler-Rehberi-Gecmis-Simdi-Gelecek.pdf),
+[English PDF](https://github.com/mzeynepsude/godot-game-dev-coach/blob/main/docs/Game-Dev-Documents-Guide-Past-Now-Next.pdf).
+
+## 8. One example, all the way down
 
 - **Milestone:** Demo
   - **Epic:** Level 1, playable from start to end
@@ -144,7 +162,7 @@ All three tasks can fit in one sprint. In a stand-up this sounds like: "I
 finished the Skip button. Today I'm making it start the first level. Nothing is
 blocking me."
 
-## 8. How much of this to use
+## 9. How much of this to use
 
 - **Solo or a first game:** milestone, sprint and tasks are enough.
 - **Small team:** add stories and a backlog.
