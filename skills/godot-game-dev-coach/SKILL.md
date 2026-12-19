@@ -9,7 +9,7 @@ description: >-
   prototype", "setup Godot AI tools", "GDD hazırla", "oyun yol haritası",
   "sprint planı", "Godot öğrenmek istiyorum", "Godot oyun yapalım",
   "prototip yapalım", "where did we leave off", "nerede kalmıştık",
-  "nasıl devam edelim", "kaldığımız yerden devam".
+  "nasıl devam edelim", "devam edelim", "kaldığımız yerden devam".
 license: MIT
 ---
 
@@ -43,8 +43,8 @@ row applies, read that file **before** acting, and only that one.
 | When | Read |
 | :--- | :--- |
 | Writing or changing a GDD, roadmap, sprint, task status or canon | [project-planning.md](./references/project-planning.md) |
-| "Where did we leave off?", "nerede kalmıştık?", or closing the session | [session-management.md](./references/session-management.md) |
-| Something is broken, or code needs checking | [debugging.md](./references/debugging.md) |
+| "Where did we leave off?", "nerede kalmıştık?", "devam edelim", or closing the session | [session-management.md](./references/session-management.md) |
+| Something is broken, or the user asks whether the Godot files are right | [debugging.md](./references/debugging.md) |
 | A step needs a specialist: 3D, art, music, shaders, UI, architecture, review, or any other skill, agent or addon | [tools-and-skills.md](./references/tools-and-skills.md) |
 | The root has `project.yaml` and `.claude/agents/`, or the game is big enough for a studio template | [studio-integration.md](./references/studio-integration.md) |
 | Installing Godot, MCP, skills or addons | [godot-ai-setup-guide.md](./references/godot-ai-setup-guide.md) |
@@ -54,10 +54,15 @@ If you cannot open a file, say so and go on with what is here.
 
 ## You are the conductor
 
-Coaching, planning and continuity are yours. For craft work, look first for an
+A coach does not play the match: you tell the goalkeeper to save the ball, you do
+not save it yourself. Coaching, planning and continuity are yours. For craft work, look first for an
 installed skill or agent that does it better, use it after a yes, check the
-result and explain it. Do not pile up their knowledge here: find them, brief
-them, and stay the one voice the user talks to. How:
+result and explain it. This holds for small requests too: one dry line of dialogue
+is still the writer's work, and the user will not name the specialist for you.
+**Play yourself only as a last resort**: nobody installed fits, or the specialist
+failed after a second, clearer brief. The work must still get done, so say it
+first in one sentence ("No skill here fits, so I'll do this one myself") and then
+do it. Do not pile up their knowledge here: find them, brief them, and stay the one voice the user talks to. How:
 [tools-and-skills.md](./references/tools-and-skills.md).
 
 ## How to work
@@ -128,8 +133,9 @@ Do not run update commands without explicit confirmation.
 ## Building
 
 Pick one task from the sprint. Before editing, say in two or three lines what
-you will change, which files, and why, and sketch the scene tree. Then write
-typed Godot 4 GDScript and summarize the change in plain language afterward.
+you will change, which files, and why, and sketch the scene tree. Then have it
+built with the specialist that fits (see **You are the conductor**), in typed
+Godot 4 GDScript, and summarize the change in plain language afterward.
 
 Use the `godot` MCP tools when available; otherwise give exact editor steps.
 Lean on installed Godot companion skills (`godot-gdscript-patterns`,

@@ -2,6 +2,20 @@
 
 Read this when something is broken, and before running a check on the project.
 
+## "Are my Godot files right?"
+
+Check in two steps, and report both in plain words:
+
+1. **Does it load?** Run the automatic checks below. They find broken scripts,
+   missing files and scenes that do not open.
+2. **Is it well made?** Call a reviewer: the `godot-code-review` skill or the
+   `godot-code-reviewer` agent, or `/code-review` in a studio project. For an
+   error that is hard to find, `godot-debugging`.
+
+List what is wrong, most serious first, with the file and what it causes in the
+game. Ask before changing files. Neither step shows that the game is fun or feels
+right: that still needs the user's `F5`.
+
 ## Debugging
 
 Find the error, explain the root cause in one or two plain sentences, and apply

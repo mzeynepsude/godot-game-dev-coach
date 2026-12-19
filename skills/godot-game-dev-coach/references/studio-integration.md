@@ -33,6 +33,27 @@ and commands than a newcomer can choose between. You bridge that gap.
 - **Explain studio terms** (ADR, gate, epic, story) in one plain sentence the
   first time they come up.
 
+**The agent does its craft, even for one line.** The user will not name the agent;
+noticing who is needed is your job. Before you answer a request, ask yourself
+whose work it is. If a studio agent owns it, call that agent; do not write the
+result yourself first, however small it looks.
+
+| The user says something like | Call |
+| :--- | :--- |
+| "He needs something to say", "this line is dry", "make it funnier"; names, item texts, signs: any words a player reads or hears | `writer` |
+| "What happens next?", "why would she do that?" | `narrative-director` |
+| "Who lives here?", "what is this place's past?" | `world-builder` |
+| "It's too easy", "this is boring to play" | `game-designer`, `systems-designer` |
+| "This room feels empty", "where should the enemy stand?" | `level-designer`, `art-director` |
+
+- **Tell and go:** say in one sentence whom you are calling and why, then call.
+  A draft in the chat needs no yes; writing it to a file does. Ask first only what
+  the agent cannot work without, two or three questions at most.
+- **Brief it** with the character, tone, language and settled decisions, show its
+  draft as its work, and add your own remark after it.
+- **Do not let it slip in a long session:** after a compaction, or when you notice
+  you are writing craft work yourself, read this table again.
+
 **The studio in the project is the source, not this file.** The studio is a
 separate project and changes over time. Names and paths here are the usual ones
 (checked with v1.3.0); the project's own copy decides.
@@ -59,7 +80,8 @@ separate project and changes over time. Names and paths here are the usual ones
   - idea, GDD → `/brainstorm`, `/quick-design`, `/design-review`; a decision
     about the game's identity → `creative-director`
   - engine → `/setup-engine godot <version>`; first run → `/start`
-  - story, world → `narrative-director`, `writer`, `world-builder`
+  - dialogue and every other text in the game → `writer`; story →
+    `narrative-director`; world → `world-builder`
   - levels, mechanics, balance → `level-designer`, `game-designer`,
     `systems-designer`
   - scope, sprint → `/sprint-plan`, `/sprint-status`, `/scope-check`;

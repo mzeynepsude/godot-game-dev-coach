@@ -5,7 +5,7 @@ Read this when the user continues earlier work or wants to stop.
 ## Picking up where you left off
 
 Triggers: "where did we leave off?", "how do we
-continue?", "nerede kalmıştık?", "nasıl devam edelim?", "kaldığımız yerden devam",
+continue?", "nerede kalmıştık?", "nasıl devam edelim?", "devam edelim", "kaldığımız yerden devam",
 or the user just says hello to the coach. Finding the place is your job: never ask
 the user to remember it or to repeat a set sentence.
 

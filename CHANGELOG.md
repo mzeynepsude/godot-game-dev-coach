@@ -9,6 +9,9 @@ All notable changes to this project are documented here. The format follows
 ## [1.7.0] - 2026-12-19
 
 ### Added
+- **Studio agents are called without being named**: a table links what the user says ("this line is dry") to the agent that owns it (`writer`). The coach says whom it calls and why, then calls; only writing to a file needs a yes. Before this, a test showed it rewriting a dry line itself.
+- **The coach does not play the match**: it does craft work itself only when no specialist fits or one failed twice, and says so first.
+- **"Are my Godot files right?"**: automatic checks first, then a Godot review skill or agent. "Devam edelim" now also picks up where the last session stopped.
 - **The coach is a conductor**: it looks for an installed skill or agent (project, personal or plugin) that does a step better, asks, gives it a short brief, checks the result and explains it. If none fits, it looks outside, shows one repository and reads its files before asking to install. Its own list of skills is only a reminder. The user's approvals and the coach's honesty rules still apply to whatever a specialist does.
 
 ### Fixed
