@@ -1,6 +1,6 @@
 # Godot Game Dev Coach
 
-[![Version](https://img.shields.io/badge/version-1.5.0-blue)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.6.0-blue)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Godot](https://img.shields.io/badge/Godot-4.x-478cbf)](https://godotengine.org)
 
@@ -79,7 +79,7 @@ A coach for making a game in Godot 4, for **Google Antigravity** and
 little: it asks questions, suggests the next step, and builds the game with you,
 from the first idea to a playable version.
 
-Latest release: **1.5.0** — see [CHANGELOG.md](CHANGELOG.md).
+Latest release: **1.6.0** — see [CHANGELOG.md](CHANGELOG.md).
 
 ## How it helps
 
@@ -160,7 +160,7 @@ npx -y skills add mzeynepsude/godot-game-dev-coach --agent claude-code -g -y
 
 1. Create a new **Claude Project**.
 2. Paste the contents of `skills/godot-game-dev-coach/SKILL.md` into **Project Instructions**.
-3. Upload the three files under `skills/godot-game-dev-coach/references/`.
+3. Upload all files under `skills/godot-game-dev-coach/references/`.
 
 There is no automatic update path for Claude.ai projects; re-paste the files after
 a new release.
@@ -185,7 +185,8 @@ a new release.
 9. **Studio, 3D Art & Music Pipeline**: The setup guide covers MCP for Blender, blender-skills, godogen and ACE-Step, with GPU/VRAM checks before suggesting local AI models, and notes which popular game-AI repositories do not fit Godot projects.
 10. **Session Closing**: Say "let's wrap up" (or "günü bitirelim") and the coach summarizes the session, writes each decision to the file that owns it, reminds you to test, proposes grouped commits, asks whether to push them to GitHub, and leaves one next step — asking before each write, commit or push.
 11. **Knows Your Other Skills**: Suggests the right installed skill or tool when its moment comes — Blender skills for 3D models, `asset-gen` for 2D art and sound effects, ACE-Step for music, `game-feel` for juice, Godot addons — in priority order (`P0` before `P1` before `P2`), with the reason, after checking that it is installed and whether it costs money.
-12. **Opt-In & Multilingual Coaching**: Introduces itself once on first activation and asks whether you want coaching; if you decline, it answers normally for the rest of the chat. Automatically responds in your language (English, Turkish, and more).
+12. **Automatic Checks**: With a terminal, the coach runs Godot without a window after writing code and reads the output for script errors before asking for your `F5` test. It can suggest unit tests with [GUT](https://github.com/bitwes/Gut) when your game has rules worth protecting ([debugging.md](skills/godot-game-dev-coach/references/debugging.md)).
+13. **Opt-In & Multilingual Coaching**: Introduces itself once on first activation and asks whether you want coaching; if you decline, it answers normally for the rest of the chat. Automatically responds in your language (English, Turkish, and more).
 
 **See what it produces:** [examples/EXAMPLE-OUTPUT.md](examples/EXAMPLE-OUTPUT.md)
 contains one sample GDD and sprint plan. It is documentation only — not a

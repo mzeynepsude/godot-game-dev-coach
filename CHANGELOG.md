@@ -6,7 +6,13 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.6.0] - 2026-12-19
+
+### Changed
+- **Modular skill**: `SKILL.md` is now a short core with a table that says which file to read when. The rest moved, with its wording kept, to `references/`: `project-planning.md`, `session-management.md`, `debugging.md`, `tools-and-skills.md` and `studio-integration.md`. A session loads only what it needs.
+
 ### Added
+- **Automatic checks** in `references/debugging.md`: the coach runs Godot headless (import, single-script check, short run) after writing code and reads the output, because a broken script can still end with exit code 0. Optional unit tests with GUT.
 - README: short Turkish and English quick starts at the top (install command, what to type to start the coach, how to update).
 - **Task status**: sprint tasks move through `TODO → IN PROGRESS → IMPLEMENTED → TESTED → DONE`. A task whose `F5` test was skipped stays `IMPLEMENTED` and is offered again next session, so untested work no longer looks finished. The sprint template shows the status.
 - **Say only what you really did**: the coach notices which tools it has (files, terminal, Git, Godot MCP) and never claims to have read a file or run a test it could not. Without access it asks the user to paste the file or run the step.
