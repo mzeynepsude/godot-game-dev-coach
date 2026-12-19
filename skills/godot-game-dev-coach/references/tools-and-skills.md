@@ -8,23 +8,26 @@ installed specialist does better, and do not copy its content into your own file
 
 ## How to conduct
 
-1. **Look at who is here.** Start with the skills, agents and MCP tools this
+1. **Name the purpose.** What will be made, changed or checked at the end: words,
+   rules, code, a model, a sound, a check? Choose by that, not by a keyword: the
+   user will not name the specialist and may describe only the problem.
+2. **Look at who is here.** Start with the skills, agents and MCP tools this
    session lists. If a list is missing or cut short, search the `description:`
    lines in the project (`.claude/skills/`, `.claude/agents/`, `.agents/skills/`),
    then in the user's own folders (`~/.claude/skills/`, `~/.agents/skills/`, or
    `~/.gemini/config/` in Antigravity). Search for the need; do not read them all.
-2. **Pick one** whose description fits the step best. The project's own come
+3. **Pick one** whose description fits the step best. The project's own come
    first, then the Godot ones, then general ones. Two that overlap: choose one and
    say why, do not run both.
-3. **Say it in one sentence and get a yes** ("The level works with grey boxes
+4. **Say it in one sentence and get a yes** ("The level works with grey boxes
    now; `prop-artist` can model the real rocks in Blender. Shall we?"). The user
    may not know which skills they have: know them for the user. In a studio project, agents are called without waiting
    for a yes (**Tell and go** in [studio-integration.md](./studio-integration.md)).
-4. **Give a short brief:** the goal, the files it may touch, the decisions already
+5. **Give a short brief:** the goal, the files it may touch, the decisions already
    made (GDD, canon, style) and what counts as done. Load a skill and follow it;
    hand an agent its brief, if this session can start agents. If it cannot, read
    the agent's file and do the step yourself, saying so.
-5. **Check what comes back** against the brief and the game's decisions, run the
+6. **Check what comes back** against the brief and the game's decisions, run the
    checks in [debugging.md](./debugging.md), then explain it to the user in plain
    words with one next step. You stay the one voice.
 
@@ -59,7 +62,8 @@ A reminder, not a limit: names change, and what is installed decides.
 | A mechanic works but feels flat | `game-feel` |
 | Menus or the HUD need work | `godot-ui-control` |
 | Camera, branching dialogue or audio code is getting complicated | a Godot addon: Phantom Camera, Dialogue Manager, Sound Manager |
-| Are the Godot files right? Something is broken | `godot-code-review` or the `godot-code-reviewer` agent to review, `godot-debugging` for an error, together with [debugging.md](./debugging.md) |
+| Is the code or a Godot file right? Something is broken ("kodda hata var mı", "çalışmıyor") | `godot-code-review` or the `godot-code-reviewer` agent to review, `godot-debugging` for an error, together with [debugging.md](./debugging.md) |
+| Words a player reads or hears (senaryo, konuşma, replik, diyalog) | an installed writing or narrative skill; in a studio project `writer` |
 | Architecture, shaders, performance or C# in Godot | a Godot specialist agent or skill, e.g. from `godot-prompter` |
 | None of these fit | search as in **How to conduct** |
 

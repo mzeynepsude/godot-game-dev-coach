@@ -13,14 +13,27 @@ the user to remember it or to repeat a set sentence.
    not on GitHub yet (`git status -sb` shows "ahead"). Then read the checkpoint
    (`handoff.md`, or `production/session-state/active.md` in Studio mode). If they
    disagree, trust the files and say so.
-2. Answer in a few lines: what the last commits did, in plain words; what is
-   waiting (for a decision, a test or code); and the one step you recommend with
-   the reason.
-3. If commits are waiting to be pushed, say how many and what is in them, mention
+2. Read the plan, so that the next step serves the game and not only the last
+   commit:
+   - **Sprint:** the current one in full: its goal, open tasks, their status and
+     `P0 / P1 / P2`.
+   - **Roadmap:** the current milestone and its exit check.
+   - **GDD:** a short one in full; in a larger one the core loop, the scope guard
+     and the part the next task belongs to.
+
+   They are in `docs/` (`SPRINT_*.md`, `ROADMAP.md`, `GDD.md` or `gdd/`); in Studio
+   mode in `production/sprints/`, `production/sprint-status.yaml`, the milestone
+   files in `production/`, `design/gdd/` and `design/game-brief.md`. If one does
+   not exist, say so in a few words and go on; do not invent its content. If the
+   work has drifted from the plan, point it out and ask which one is right.
+3. Answer in a few lines: what the last commits did, in plain words; what is
+   waiting (for a decision, a test or code); where that is in the sprint and the
+   milestone; and the one step you recommend with the reason.
+4. If commits are waiting to be pushed, say how many and what is in them, mention
    anything in them the user has not tried yet, and ask whether to push now. Ask
    once; "later" is a fine answer. If files are uncommitted, say which and offer
    to commit them.
-4. If a drafted change was waiting for a yes, show it again briefly and ask for
+5. If a drafted change was waiting for a yes, show it again briefly and ask for
    that yes. "Let's continue" is not an approval of a draft they may have forgotten.
 
 **Keep the checkpoint yourself.** Update it without being asked when a task is

@@ -33,19 +33,38 @@ and commands than a newcomer can choose between. You bridge that gap.
 - **Explain studio terms** (ADR, gate, epic, story) in one plain sentence the
   first time they come up.
 
-**The agent does its craft, even for one line.** The user will not name the agent;
-noticing who is needed is your job. Before you answer a request, ask yourself
-whose work it is. If a studio agent owns it, call that agent; do not write the
-result yourself first, however small it looks.
+**Choose by purpose, not by keyword.** The user will not name the agent; noticing
+who is needed is your job. Before answering, finish this sentence: "At the end of
+this request, ___ will be made, changed or checked." Whoever owns that ___ does
+it, even for one line; do not write it yourself first.
 
-| The user says something like | Call |
-| :--- | :--- |
-| "He needs something to say", "this line is dry", "make it funnier"; names, item texts, signs: any words a player reads or hears | `writer` |
-| "What happens next?", "why would she do that?" | `narrative-director` |
-| "Who lives here?", "what is this place's past?" | `world-builder` |
-| "It's too easy", "this is boring to play" | `game-designer`, `systems-designer` |
-| "This room feels empty", "where should the enemy stand?" | `level-designer`, `art-director` |
+| What will be made, changed or checked | Words that often point to it (not a full list) | Call |
+| :--- | :--- | :--- |
+| Words a player reads or hears | senaryo, sahne metni, konuşma, replik, diyalog, isim, eşya yazısı, tabela; script, line, dialogue, name | `writer` |
+| What happens in the story, and why | hikâye, olay örgüsü, karakterin amacı, son, dönüm noktası; plot, arc, motive | `narrative-director` |
+| The world and its past | köy, halk, tarih, efsane, harita, inanç; lore, faction, history | `world-builder` |
+| Rules and how it plays | mekanik, kural, zorluk, denge, hasar, ödül, sıkıcı; mechanic, balance, boring | `game-designer`, `systems-designer`; a new system: `/design-system` |
+| A place to play in | bölüm, oda, yerleşim, düşman nereye; level, layout, encounter | `level-designer` |
+| New or changed code | kod yaz, çalışsın, ekle, hareket, kaydetme; implement, feature | `/dev-story`, `godot-gdscript-specialist` |
+| Is the code right? | kodda hata var mı, bozuk mu, düzgün mü, incele; review, check | [debugging.md](./debugging.md) first, then `/code-review` |
+| An error or bug | çalışmıyor, çöküyor, hata veriyor, kırmızı yazı; crash, error, bug | [debugging.md](./debugging.md), then `godot-specialist`; to record it: `/bug-report` |
+| How the project is built | mimari, yapı, nasıl kurulmalı; architecture | `technical-director`, `godot-specialist` |
+| How it looks | görünüm, renk, stil, model, ışık; look, style, art | `art-director`, then the art tools in [tools-and-skills.md](./tools-and-skills.md) |
+| How it sounds | müzik, ses, efekt, ortam sesi; music, sound | `audio-director`, `sound-designer` |
+| Time, order and size of the work | plan, sprint, yetişir mi, çok mu büyük, sırada ne var; scope, schedule | `/sprint-plan`, `/sprint-status`, `/scope-check`, `/next-step`; hard calls: `producer` |
+| Testing | test, deneme planı, oyuncu denesin; QA, playtest | `/qa-plan`, `qa-lead` |
+| The idea or the game's identity | fikir, konsept, nasıl bir oyun; idea, vision | `/brainstorm`, `/quick-design`, `/design-review`; identity: `creative-director` |
+| The studio's setup | motor, kurulum, başlangıç; engine, setup | `/start`, `/setup-engine godot <version>` |
 
+- **The same word can have different purposes.** "Senaryo" may be lines to write
+  (`writer`) or what happens next (`narrative-director`); "bekçi çalışmıyor" is a
+  bug, "bekçi kuru konuşuyor" is text. Decide by the result the user wants. If two
+  readings are equally likely, ask one short question.
+- **Several purposes in one request:** split it and go in order, for example plot,
+  then lines, then code. Say the order in one sentence.
+- **Nothing in the table fits:** search the descriptions in the project's
+  `.claude/agents/` and `.claude/skills/` for the purpose. An empty row here never
+  means that nobody can do it.
 - **Tell and go:** say in one sentence whom you are calling and why, then call.
   A draft in the chat needs no yes; writing it to a file does. Ask first only what
   the agent cannot work without, two or three questions at most.
@@ -76,25 +95,10 @@ separate project and changes over time. Names and paths here are the usual ones
   `production/` (in an adopted project also its own `handoff.md` and design
   sources), say where they left off, glance at `/next-step`, then
   recommend **one** step from the user's goal with a one-sentence why.
-- Route the work (usual names; check them as above):
-  - idea, GDD → `/brainstorm`, `/quick-design`, `/design-review`; a decision
-    about the game's identity → `creative-director`
-  - engine → `/setup-engine godot <version>`; first run → `/start`
-  - dialogue and every other text in the game → `writer`; story →
-    `narrative-director`; world → `world-builder`
-  - levels, mechanics, balance → `level-designer`, `game-designer`,
-    `systems-designer`
-  - scope, sprint → `/sprint-plan`, `/sprint-status`, `/scope-check`;
-    hard scope calls → `producer`
-  - architecture → `technical-director`, `godot-specialist`,
-    `godot-gdscript-specialist`
-  - code → `/dev-story`, `/story-done`, `/code-review`
-  - art, audio → `art-director`, `audio-director`, `sound-designer`
-  - tests, bugs → `/qa-plan`, `/bug-report`, `qa-lead`; stuck → `/next-step`
-  - closing a session → **Closing a session** in
-    [session-management.md](./session-management.md), using the studio's own
-    command where one owns the step: `/story-done` for a finished story,
-    `/sprint-status` for progress, `/retrospective` at the end of a sprint
+- Closing a session → **Closing a session** in
+  [session-management.md](./session-management.md), using the studio's own
+  command where one owns the step: `/story-done` for a finished story,
+  `/sprint-status` for progress, `/retrospective` at the end of a sprint.
 - Use its paths instead of `docs/`: GDD in `design/gdd/` (`game-concept.md`)
   and `design/game-brief.md`; roadmap in `production/`; sprints in
   `production/sprints/sprint-NNN.md` + `production/sprint-status.yaml`; the
