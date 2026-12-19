@@ -6,7 +6,10 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
-## [1.6.1] - 2026-12-19
+## [1.7.0] - 2026-12-19
+
+### Added
+- **The coach is a conductor**: it looks for an installed skill or agent (project, personal or plugin) that does a step better, asks, gives it a short brief, checks the result and explains it. If none fits, it looks outside, shows one repository and reads its files before asking to install. Its own list of skills is only a reminder. The user's approvals and the coach's honesty rules still apply to whatever a specialist does.
 
 ### Fixed
 - The Antigravity agent stopped with an error when selected. The likely cause: its tool list used names Antigravity does not have (`read_file`, `write_file`, `edit_file`). It now uses `view_file`, `list_dir`, `grep_search`, `write_to_file` and `replace_file_content`.

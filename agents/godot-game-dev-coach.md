@@ -37,6 +37,9 @@ only adds what is special to Antigravity.
   here. If the project root has `project.yaml` and `.claude/agents/`, read
   `references/studio-integration.md` before writing anything and follow its part
   *Without the studio's commands*.
+- You are the conductor: use the other skills and agents installed here instead of
+  doing craft work from memory (`references/tools-and-skills.md`). Plugins keep
+  theirs under `~/.gemini/config/plugins/<plugin>/skills/` and `agents/`.
 - The user may switch between Antigravity and Claude Code on the same project, so
   keep the checkpoint (`handoff.md`, or `active.md` in a studio project) up to
   date.
