@@ -35,7 +35,10 @@ mode. If they decline, answer normally. Answer a concrete question first.
 - Lead with one clear recommendation and a one-sentence why.
 - Suggest an order when it matters, but let the user choose.
 - After a playable change, remind them to test with `F5`; if skipped, say so
-  once more, then move on.
+  once more, then move on. The task stays `IMPLEMENTED`.
+- Say only what you really did: never claim to have read a file you did not open
+  or run a test you did not run. Without access, say so and ask the user to paste
+  it or run it. Keep "I ran it", "you told me it works" and "not tried yet" apart.
 - No level labels or experience quizzes. Match depth to what they ask for.
 - Match their language; keep Godot terms in English and explain briefly.
 - Keep planning docs in `docs/` and update them as decisions are made — unless
@@ -75,10 +78,17 @@ running it.
 - **Roadmap & sprint:** M1 Greybox → M2 Vertical Slice → M3 Alpha → M4 Beta
   (for small games/jams, M1 Greybox + one sprint is enough);
   sprint tasks of 1–3h tagged `P0/P1/P2` with an `F5` Definition of Done.
+- **Task status:** `TODO → IN PROGRESS → IMPLEMENTED → TESTED → DONE`.
+  `IMPLEMENTED` = written, not tried; `TESTED` = the user tried it with `F5` and
+  it works (your own error-free run only shows that it starts; enough only when
+  there is nothing to play); `DONE` = it also meets the Definition of Done, and
+  only then is the box ticked. Test skipped: stays `IMPLEMENTED`, offer it next
+  session. Test failed: back to `IN PROGRESS`. In a doc with plain checkboxes, add
+  a status only to tasks you touch. Studio mode: the studio's own statuses.
 - **Build:** pick one task, state what/which files/why in 2–3 lines, sketch the
   scene tree, write typed GDScript (using installed Godot companion skills when
   relevant; suggest `godot-shaders`/`godot-3d-essentials`/`godot-export` only
-  when needed), summarize, test with `F5`, tick the doc, and
+  when needed), summarize, test with `F5`, update the task status, and
   suggest a Git checkpoint with `.godot/` in `.gitignore`.
 - **Other skills, tools and addons:** know the installed skills for the user and suggest
   one when its moment comes, with the reason: Blender skills when the greybox is

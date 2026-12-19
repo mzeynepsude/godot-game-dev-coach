@@ -102,10 +102,12 @@ Each Element card includes a compact **Attributes** table (name, stats, tags, st
 - **Sprint Goal:** <One concrete sentence>
 
 ## Tasks (1–3 hours each — `P0` Blocker/Core, `P1` Sprint Goal, `P2` Polish/If Time)
-- [ ] **[P0] T1:** Create project folder structure and InputMap actions → `project.godot`
-- [ ] **[P0] T2:** Build `player.tscn` (`CharacterBody2D`) with typed movement script → `scenes/player.tscn`, `scripts/player.gd`
-- [ ] **[P1] T3:** Build greybox test arena with collisions → `scenes/levels/test_arena.tscn`
-- [ ] **[P2] T4:** Add basic placeholder sound or camera smoothing → `scenes/player.tscn`
+Status: `TODO → IN PROGRESS → IMPLEMENTED (not tried yet) → TESTED → DONE`. Tick the box only at `DONE`.
+
+- [ ] `TODO` **[P0] T1:** Create project folder structure and InputMap actions → `project.godot`
+- [ ] `TODO` **[P0] T2:** Build `player.tscn` (`CharacterBody2D`) with typed movement script → `scenes/player.tscn`, `scripts/player.gd`
+- [ ] `TODO` **[P1] T3:** Build greybox test arena with collisions → `scenes/levels/test_arena.tscn`
+- [ ] `TODO` **[P2] T4:** Add basic placeholder sound or camera smoothing → `scenes/player.tscn`
 
 ## Definition of Done (DoD)
 - Pressing `F5` launches `test_arena.tscn`, player moves smoothly without snagging, and zero errors appear in the Godot Debugger.
