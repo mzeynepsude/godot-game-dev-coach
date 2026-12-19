@@ -1,6 +1,6 @@
 # Godot Game Dev Coach
 
-[![Version](https://img.shields.io/badge/version-1.6.0-blue)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.7.0-blue)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Godot](https://img.shields.io/badge/Godot-4.x-478cbf)](https://godotengine.org)
 
@@ -79,7 +79,7 @@ A coach for making a game in Godot 4, for **Google Antigravity** and
 little: it asks questions, suggests the next step, and builds the game with you,
 from the first idea to a playable version.
 
-Latest release: **1.6.0** — see [CHANGELOG.md](CHANGELOG.md).
+Latest release: **1.7.0** — see [CHANGELOG.md](CHANGELOG.md).
 
 ## How it helps
 
@@ -177,14 +177,14 @@ a new release.
 1. **Collaborative Coaching & Project Discipline**: Inspects existing workspace files first (`project.godot`, `docs/`, `handoff.md`), adapts depth to what you ask for, follows **Godot 4** standards (typed GDScript, *Call Down / Signal Up*, `snake_case` files & `docs/.gdignore`, named `InputMap`/Physics Layers), keeps a tidy folder tree (`scenes/`, `scripts/`, `assets/`, `resources/`, `docs/`) and suggests one when the project has none, shares a short *what & why* mini-plan before editing, leads with 1 clear recommendation, suggests `F5` checks, and keeps a calm, objective mentor tone.
 2. **Q&A-Driven GDD & Modular GDD Vault (`docs/GDD.md` or `docs/gdd/`)**: Asks focused questions first to clarify your genre, hook, core loop, and MVP scope using bundled templates ([gdd-and-sprint-templates.md](skills/godot-game-dev-coach/references/gdd-and-sprint-templates.md)). Supports both single-file GDDs for game jams and modular **Elements → Categories → Attributes** GDD Vaults that map cleanly to Godot 4 `Resource` data models.
 3. **Roadmap & Sprint Planning (`docs/ROADMAP.md` & `docs/SPRINT_01.md`)**: Breaks your game into realistic milestones (Greybox → Vertical Slice → Alpha → Beta) and 1–2 week sprints with 1–3h tasks and playable `F5` Definition of Done checks.
-4. **Narrative & Strict Canon Auditing (`docs/CANON.md` & `docs/canon/`)**: Tags settled lore (`[CANON]`) vs. proposals (`[DRAFT]`), provides Character Sheet, World Rule, and Master Timeline templates ([canon-templates.md](skills/godot-game-dev-coach/references/canon-templates.md)), and runs 4-dimension contradiction audits (Timeline & Geography, Character Continuity, World Rules, Terminology & Naming) with `❌ / ⚠️ / ✅` reports.
+4. **Narrative & Strict Canon Auditing (`docs/CANON.md` & `docs/canon/`)**: Tags settled lore (`[CANON]`) vs. proposals (`[DRAFT]`), provides Character Sheet, World Rule, and Master Timeline templates ([canon-templates.md](skills/godot-game-dev-coach/references/canon-templates.md)), and runs 4-dimension contradiction audits (Timeline & Geography, Character Continuity, World Rules, Terminology & Naming) with `❌ / ⚠️ / ✅` reports. Documents follow a *past / now / next* tree: the GDD shows today's rules, the roadmap what comes next, and a development log (`docs/history/DEVLOG.md`) what was done, decided and dropped, and why.
 5. **Hands-On Godot 4 Building**: Helps you design scene trees, write statically typed GDScript, wire signals, debug errors with clear root-cause explanations, and build your prototype step by step alongside installed Godot companion skills.
 6. **Bundled Godot + AI Setup Guide**: Includes a Markdown reference ([godot-ai-setup-guide.md](skills/godot-game-dev-coach/references/godot-ai-setup-guide.md)) and printable 2-page PDFs in English ([Godot-and-AI-Recommended-Plugins-Guide.pdf](docs/Godot-and-AI-Recommended-Plugins-Guide.pdf)) and Turkish ([Godot-ve-AI-Onerilen-Eklentiler-Rehberi.pdf](docs/Godot-ve-AI-Onerilen-Eklentiler-Rehberi.pdf)) for setting up `godot-tools` (port `6005`), Godot MCP, recommended skills, Godot AssetLib addons (**Phantom Camera**, **Dialogue Manager**, **Sound Manager**), and the `handoff.md` + `/clear` context-saving workflow.
 7. **Lightweight Playtest & First Release Checklist**: Simple 4-step guide (2–3 player playtest, basic sanity polish, Godot 4 export test, minimal itch.io share page) when your playable build is ready to share — no heavy marketing bloat.
 8. **Studio Mode for Claude Code Game Studios**: Recommends [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) for bigger games. When a project is built on it (`project.yaml` + `.claude/agents/`), the coach keeps coaching and also helps you use the studio well: you say what you want, it picks which of the 49 agents and the commands does the work and why, and it points out a studio feature when its moment comes. Decisions about the game stay with you. It uses the studio's `design/` and `production/` paths. Folder tree: in a project created from the studio template it follows the studio's tree (no parallel `scenes/`/`scripts/` tree); when the studio was added to an existing game (`/adopt`), the game keeps its own tree and its own rules come first, never writing over studio-owned files, and following its approval rules. Works in **both Claude Code and Antigravity** on the same project: in Antigravity, where the studio's commands are not loaded, the coach keeps the same rules and hands command-owned steps to Claude Code. Other projects keep the normal `docs/` workflow.
 9. **Studio, 3D Art & Music Pipeline**: The setup guide covers MCP for Blender, blender-skills, godogen and ACE-Step, with GPU/VRAM checks before suggesting local AI models, and notes which popular game-AI repositories do not fit Godot projects.
-10. **Session Closing**: Say "let's wrap up" (or "günü bitirelim") and the coach summarizes the session, writes each decision to the file that owns it, reminds you to test, proposes grouped commits, asks whether to push them to GitHub, and leaves one next step — asking before each write, commit or push.
-11. **Knows Your Other Skills**: Suggests the right installed skill or tool when its moment comes — Blender skills for 3D models, `asset-gen` for 2D art and sound effects, ACE-Step for music, `game-feel` for juice, Godot addons — in priority order (`P0` before `P1` before `P2`), with the reason, after checking that it is installed and whether it costs money.
+10. **Session Closing**: Say "let's wrap up" (or "günü bitirelim") and the coach summarizes the session, writes each decision to the file that owns it, reminds you to test, brings the sprint, roadmap and GDD up to date, proposes grouped commits, asks whether to push them to GitHub, and leaves one next step — asking before it writes documents, commits or pushes. Next time "devam et" is enough to continue.
+11. **Conducts Your Other Skills and Agents**: Like a conductor, it finds the specialists you already have (project, personal and plugin skills or agents), briefs one, checks the result and explains it, instead of keeping all that knowledge itself. If none fits, it shows one outside repository and asks before installing. Suggests the right installed skill or tool when its moment comes — Blender skills for 3D models, `asset-gen` for 2D art and sound effects, ACE-Step for music, `game-feel` for juice, Godot addons — in priority order (`P0` before `P1` before `P2`), with the reason, after checking that it is installed and whether it costs money.
 12. **Automatic Checks**: With a terminal, the coach runs Godot without a window after writing code and reads the output for script errors before asking for your `F5` test. It can suggest unit tests with [GUT](https://github.com/bitwes/Gut) when your game has rules worth protecting ([debugging.md](skills/godot-game-dev-coach/references/debugging.md)).
 13. **Opt-In & Multilingual Coaching**: Introduces itself once on first activation and asks whether you want coaching; if you decline, it answers normally for the rest of the chat. Automatically responds in your language (English, Turkish, and more).
 
@@ -210,6 +210,16 @@ New to game production? The coach teaches and applies two standard studio priori
 
 *Printable 1-page cheat sheets:* [English PDF](docs/Game-Dev-Prioritization-Guide-MoSCoW-P0-P2.pdf) · [Turkish PDF](docs/Oyun-Gelistirme-Onceliklendirme-Rehberi-MoSCoW-P0-P2.pdf)
 
+## Which Document for What: Past, Now, Next
+
+| Time | Document | Question it answers |
+| :--- | :--- | :--- |
+| Past | Devlog, decision log, changelog | What did we do, what did we decide and why, what changed for the player? |
+| Now | GDD, story documents, sprint, session note | What are the rules today, and where did we stop? |
+| Next | Roadmap, backlog | What comes next, and which ideas are parked? |
+
+*Printable 1-page guides:* [English PDF](docs/Game-Dev-Documents-Guide-Past-Now-Next.pdf) · [Türkçe PDF](docs/Oyun-Gelistirmede-Belgeler-Rehberi-Gecmis-Simdi-Gelecek.pdf)
+
 ## Suggested Prompts
 
 - *"Set up my Godot 4 + AI tools, MCP server, and recommended skills"*
@@ -226,8 +236,8 @@ JSON metadata, images, and PDFs — no install scripts, no postinstall hooks, no
 binaries.
 
 - **Agent permissions (Antigravity).** `agents/godot-game-dev-coach.md` requests
-  `read_file`, `write_file`, `edit_file`, `run_command`, `search_web`, and
-  `send_message`, and runs with `inheritMcp: true`. The coach needs these to build
+  `view_file`, `list_dir`, `grep_search`, `write_to_file`, `replace_file_content`,
+  `run_command`, `search_web`, and `send_message`, and runs with `inheritMcp: true`. The coach needs these to build
   projects and check your Godot setup. Review them before enabling the plugin;
   remove any you do not want to grant.
 - **Third-party tools.** The setup guide installs external software:

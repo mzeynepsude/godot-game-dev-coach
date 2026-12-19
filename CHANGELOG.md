@@ -6,6 +6,25 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.7.0] - 2026-12-19
+
+### Added
+- **Studio agents are called without being named**: the coach chooses by purpose (what will be made, changed or checked), with Turkish and English words only as hints: lines and dialogue go to `writer`, "kodda hata var mı" goes to the checks and a code review. If nothing fits, it searches the agents' descriptions. The coach says whom it calls and why, then calls; only writing to a file needs a yes. Before this, a test showed it rewriting a dry line itself.
+- **The coach does not play the match**: it does craft work itself only when no specialist fits or one failed twice, and says so first.
+- **"Are my Godot files right?"**: automatic checks first, then a Godot review skill or agent. "Devam edelim" now also picks up where the last session stopped, and the coach reads the current sprint, the roadmap's milestone and the GDD before recommending the next step.
+- **The coach is a conductor**: it looks for an installed skill or agent (project, personal or plugin) that does a step better, asks, gives it a short brief, checks the result and explains it. If none fits, it looks outside, shows one repository and reads its files before asking to install. Its own list of skills is only a reminder. The user's approvals and the coach's honesty rules still apply to whatever a specialist does.
+- **Document tree and development log** (`references/project-documents.md`): documents are sorted by past, now and next. A new `docs/history/DEVLOG.md` keeps what was done, decided and dropped, with the reason, while the GDD shows only today's rules. "Günü sonlandır" adds the day's entry, "devam et" reads the last three, and an old idea that comes back is looked up there. In a Claude Code Game Studios project the log is `production/devlog.md`, after asking.
+- One-page PDF guides to game documents (past, now, next) in Turkish and English, and the same terms in `references/industry-terms.md`.
+- **When not sure, the coach asks**: it looks in the project first, then stops and asks one short question with options instead of guessing. Skills and agents it calls report open questions back to it.
+- **Closing and continuing now match**: "günü sonlandır" or "oturumu sonlandır" also brings the sprint, roadmap and GDD up to date, shown as one list for one yes, and notes in the checkpoint which documents changed. "Devam et" reads those same files, and notices when the last session was never closed.
+
+### Fixed
+- The Antigravity agent stopped with an error when selected. The likely cause: its tool list used names Antigravity does not have (`read_file`, `write_file`, `edit_file`). It now uses `view_file`, `list_dir`, `grep_search`, `write_to_file` and `replace_file_content`.
+
+### Changed
+- **Studio mode reads the studio itself**: the coach looks up commands and agents in the project's own Claude Code Game Studios copy (`.claude/docs/skills-reference.md`, `agent-roster.md` and each `description:` line) and checks that a name exists before suggesting it. The list in the coach is only a reminder, so a studio update no longer leaves the coach pointing at commands that are gone.
+- `agents/godot-game-dev-coach.md` no longer repeats the skill: it loads `SKILL.md` and its modules, adds only what is special to Antigravity, and keeps a short set of safety rules in case the skill cannot be opened (1526 → about 370 words).
+
 ## [1.6.0] - 2026-12-19
 
 ### Changed
