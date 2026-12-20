@@ -118,19 +118,9 @@ Each target installs a different subset. Pick the one you use:
 
 | Target | Installs | Not included |
 | :--- | :--- | :--- |
-| **Google Antigravity** | Full plugin: `plugin.json`, agent, skill, references | — |
 | **Claude Code** | Skill + references (`skills/godot-game-dev-coach/`) | Antigravity agent and `plugin.json` |
+| **Google Antigravity** | Full plugin: `plugin.json`, agent, skill, references | — |
 | **Claude.ai (web/desktop)** | Project instructions + reference files | Agent layer, automatic updates |
-
-### Google Antigravity (Full Plugin)
-
-Install with the Antigravity CLI (`agy`):
-
-```bash
-agy plugin install https://github.com/mzeynepsude/godot-game-dev-coach
-```
-
-**Update:** run the same command again. Antigravity replaces the installed copy.
 
 ### Claude Code (Skill + References)
 
@@ -158,6 +148,16 @@ npx -y skills add mzeynepsude/godot-game-dev-coach --agent claude-code -g -y
 Remove-Item -Recurse -Force "$env:USERPROFILE\.claude\skills\godot-game-dev-coach"
 npx -y skills add mzeynepsude/godot-game-dev-coach --agent claude-code -g -y
 ```
+
+### Google Antigravity (Full Plugin)
+
+Install with the Antigravity CLI (`agy`):
+
+```bash
+agy plugin install https://github.com/mzeynepsude/godot-game-dev-coach
+```
+
+**Update:** run the same command again. Antigravity replaces the installed copy.
 
 ### Claude.ai (Web / Desktop)
 
