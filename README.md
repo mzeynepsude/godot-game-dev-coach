@@ -261,6 +261,7 @@ binaries.
 
 ## Credits & Inspiration
 
+- **Built with:** [Google Antigravity](https://antigravity.google/) and **Claude Code**.
 - **Modular GDD Vault** structure inspired by [GameScrye](https://gamescrye.com) — a collaborative game design workspace for indie developers.
 - **Canon Contradiction Auditing & Templates** adapted from the **Worldbuilding & Canon** skill workflow (`[CANON]` vs. `[DRAFT]` tagging, 4-dimension contradiction audit, and character/rule/timeline templates).
 - **Godot + AI Curated Setup Guide** adapted from the **OGK (Erciyes University Game Development Club / Godot 4 + AI Training)** setup handbook.
