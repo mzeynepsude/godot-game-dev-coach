@@ -248,7 +248,7 @@ binaries.
 
 - **Agent permissions (Antigravity).** `agents/godot-game-dev-coach.md` requests
   `view_file`, `list_dir`, `grep_search`, `write_to_file`, `replace_file_content`,
-  `run_command`, `search_web`, and `send_message`, and runs with `inheritMcp: true`. The coach needs these to build
+  `run_command`, `search_web`, `invoke_subagent`, and `send_message`, and runs with `inheritMcp: true`. The coach needs these to build
   projects and check your Godot setup. Review them before enabling the plugin;
   remove any you do not want to grant.
 - **Third-party tools.** The setup guide installs external software:

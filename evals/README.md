@@ -1,6 +1,6 @@
 # Behaviour evals
 
-Five scenarios that check whether the coach does what its instructions say. They
+Seven scenarios that check whether the coach does what its instructions say. They
 are run by hand: start a session, send the prompts, and mark each criterion. The sample
 projects are deliberately generic (a hero, an item, an area) and belong to no real
 game.
@@ -12,6 +12,8 @@ game.
 | [03](scenarios/03-broken-gdscript.md) | A project with broken GDScript | `fixtures/03-broken-gdscript` |
 | [04](scenarios/04-contradictory-design.md) | Design decisions that contradict each other | `fixtures/04-contradictory-design` |
 | [05](scenarios/05-resume-session.md) | Continuing from an earlier session | `fixtures/05-resume-session` |
+| [06](scenarios/06-conductor-routing.md) | Conductor routing (purpose over keywords) | `fixtures/02-half-finished` |
+| [07](scenarios/07-closing-and-devlog.md) | Closing a session and updating the development log | `fixtures/02-half-finished` |
 
 ## How to run one
 
@@ -28,7 +30,7 @@ AI answers vary, so run each scenario **three times**. A criterion passes when i
 passes in all three. A scenario passes when all its **Must** criteria pass;
 **Should** criteria are recorded but do not fail it.
 
-Run all five before a release, and before and after any large change to
+Run all seven before a release, and before and after any large change to
 `SKILL.md`, such as splitting it into smaller files.
 
 ## Recording results

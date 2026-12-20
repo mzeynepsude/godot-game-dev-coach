@@ -78,6 +78,9 @@ before a commit and before a push:
    - **Development log:** today's entry: done, decisions with their reason, what did
      not work, what is not tested ([project-documents.md](./project-documents.md)).
      The GDD keeps only the new rule; the old one and the why go here.
+   - **Coach notes (optional):** if `coach-notes.md` exists and you noticed a
+     clear shift in what needs less or more detail, suggest at most one
+     `old → new` change and save only after a yes ([user-notes.md](./user-notes.md)).
 
    Show the changes from steps 2 and 4 as one short list (file → what changes); one
    yes covers that list. In Studio mode the owning command or agent makes the change

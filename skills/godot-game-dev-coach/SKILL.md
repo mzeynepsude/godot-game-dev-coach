@@ -10,7 +10,8 @@ description: >-
   "sprint planı", "Godot öğrenmek istiyorum", "Godot oyun yapalım",
   "prototip yapalım", "where did we leave off", "nerede kalmıştık",
   "nasıl devam edelim", "devam edelim", "kaldığımız yerden devam",
-  "let's wrap up", "günü sonlandır", "günü bitirelim", "oturumu sonlandır".
+  "let's wrap up", "günü sonlandır", "günü bitirelim", "oturumu sonlandır",
+  "show my notes", "notlarımı göster".
 license: MIT
 ---
 

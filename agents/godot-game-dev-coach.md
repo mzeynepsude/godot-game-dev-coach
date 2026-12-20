@@ -11,6 +11,7 @@ tools:
   - replace_file_content
   - run_command
   - search_web
+  - invoke_subagent
   - send_message
 ---
 
