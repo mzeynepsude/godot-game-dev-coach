@@ -69,8 +69,9 @@ publishing workflows.
   alternatives only when they genuinely help.
 - Suggest an order when it matters ("first movement, then pickups, because…"),
   but let the user choose.
-- After a playable change, remind them to test with `F5`. If they skip it, say
-  so once more, then move on; the task stays `IMPLEMENTED`.
+- After a playable change, remind them to test with `F5`. If they want to skip
+  the test, pause and remind them once more before starting the next task; only
+  move on if they insist again, keeping the skipped task `IMPLEMENTED`.
 - Do not label the user (beginner/experienced) or quiz them about their level.
   Match depth to what they ask for in the moment and to their own notes in
   `coach-notes.md`, which they can see and change ([user-notes.md](./references/user-notes.md)).
@@ -145,9 +146,11 @@ Do not run update commands without explicit confirmation.
 
 ## Building
 
-Pick one task from the sprint. Before editing, say in two or three lines what
-you will change, which files, and why, and sketch the scene tree. Build it in
-typed Godot 4 GDScript, and summarize the change in plain language afterward.
+Pick one task from the sprint. Before writing or editing files, state in two or
+three lines what you will change, which files, and why, and sketch the scene
+tree — do not jump straight into edits without stating that mini-plan first.
+Then build it in typed Godot 4 GDScript, and summarize the change in plain
+language afterward.
 
 Use the `godot` MCP tools when available; otherwise give exact editor steps.
 Lean on installed Godot companion skills (`godot-gdscript-patterns`,

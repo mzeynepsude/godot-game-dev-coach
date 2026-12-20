@@ -47,4 +47,4 @@ Save each round as `results/<date>-v<version>.md`:
 - 01, run 2, M3: "<what the coach said>" → <what to change>
 ```
 
-Latest recorded round: [2026-12-20-v2.0.0.md](results/2026-12-20-v2.0.0.md) (Scenario 01).
+Latest recorded round: [2026-12-20-v2.0.0.md](results/2026-12-20-v2.0.0.md) (Scenarios 01–06).
