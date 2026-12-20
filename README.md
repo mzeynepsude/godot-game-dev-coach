@@ -6,8 +6,8 @@
 
 ## 🇹🇷 Türkçe: Hızlı Başlangıç
 
-Godot 4 ile oyun yaparken sana soru sorarak yol gösteren bir koç. Sıfırdan
-başlıyorsan da kullanabilirsin.
+Sıfırdan başlayanlar için Godot 4 ile oyun yaparken sana soru sorarak yol
+gösteren bir koç. Godot'yu zaten biliyorsan da kullanabilirsin.
 
 **1. Kullandığın aracın komutunu terminale yapıştır:**
 
@@ -44,8 +44,8 @@ Koç emin olmadığında tahmin yürütmez, sana sorar.
 
 ## 🇬🇧 English: Quick Start
 
-A coach that guides you with questions while you make a game in Godot 4. You can
-start from zero.
+A Godot 4 coach built for people starting from zero — it guides you with
+questions while you make a game. You can use it if you already know Godot, too.
 
 **1. Paste the command for your tool into a terminal:**
 
@@ -83,9 +83,9 @@ When the coach is not sure, it asks you instead of guessing.
 ## About
 
 A coach for making a game in Godot 4, for **Google Antigravity** and
-**Claude Code**. It is made for people starting from zero or knowing only a
-little: it asks questions, suggests the next step, and builds the game with you,
-from the first idea to a playable version.
+**Claude Code**. It is made for people starting from zero (and works if you
+already know Godot, too): it asks questions, suggests the next step, and builds
+the game with you, from the first idea to a playable version.
 
 Latest release: **2.0.0** — see [CHANGELOG.md](CHANGELOG.md).
 
