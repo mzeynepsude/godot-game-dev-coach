@@ -233,7 +233,7 @@ First-time users only need this core coach. If you later want to scale up to a
 larger studio workflow or deeper publishing tools, optional add-ons live in
 their own repositories so they never clutter a first install:
 
-- **Studio Add-on (`godot-game-dev-coach-studio`)** — Claude Code Game Studios
+- **Studio Add-on ([godot-game-dev-coach-studio](https://github.com/mzeynepsude/godot-game-dev-coach-studio))** — Claude Code Game Studios
   (CCGS) integration, conductor orchestration across specialist skills/agents,
   and 3D/Blender/music pipelines for multi-month projects.
 - **Launch & Marketing Add-on** *(planned)* — game positioning, playtesting, and
