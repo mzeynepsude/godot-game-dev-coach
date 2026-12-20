@@ -6,6 +6,22 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [2.0.0] - 2026-12-20
+
+### Changed
+- **Core + Add-on (DLC) split:** Slimmed `godot-game-dev-coach` down to the lightweight core coach so first-time users install only what they need to design, plan, build, and test a Godot 4 game.
+- Moved optional studio & multi-agent workflows (`studio-integration.md`, `tools-and-skills.md`, and the 3D/Blender/ACE-Step/CCGS setup section) into a separate optional add-on repository: `godot-game-dev-coach-studio`.
+- Core `SKILL.md` and `agents/godot-game-dev-coach.md` now carry a small loose-coupling bridge: if an optional add-on is installed, the coach uses it automatically; otherwise first-time users never see studio bloat.
+
+### Added
+- `SKILL.md` trigger phrases for `"show my notes"` and `"notlarımı göster"`.
+- Optional `coach-notes.md` update check in session closing (`references/session-management.md`).
+- Closing & development log behaviour eval (`evals/scenarios/06-closing-and-devlog.md`).
+
+### Fixed
+- `plugin.json` trimmed to 3 `suggestedPrompts` (matching Antigravity's 3-item card limit).
+- Added `invoke_subagent` to `agents/godot-game-dev-coach.md` tools and documented it in `README.md`.
+
 ## [1.8.0] - 2026-12-19
 
 ### Added

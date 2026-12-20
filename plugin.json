@@ -3,7 +3,7 @@
   "displayName": "Godot Game Dev Coach",
   "logo": "assets/coach-logo.png",
   "description": "Interactive Godot 4 game development coach: Q&A-driven GDDs & modular GDD Vaults, roadmaps, sprint planning, narrative/canon tracking, Godot + AI setup guide, and hands-on GDScript & scene building.",
-  "version": "1.8.0",
+  "version": "2.0.0",
   "license": "MIT",
   "keywords": [
     "godot",
@@ -23,7 +23,6 @@
   "suggestedPrompts": [
     "Set up my Godot 4 + AI tools, MCP server, and recommended skills",
     "Ask me questions to design a Godot 4 game, GDD, and sprint roadmap",
-    "Help me build my first playable Godot 4 prototype step by step",
-    "Set up Claude Code Game Studios for my 3D Godot game and coach me through using it"
+    "Help me build my first playable Godot 4 prototype step by step"
   ]
 }
