@@ -81,17 +81,9 @@ Newest entry on top, one per working day, a few lines, in the user's language:
 Player-facing release notes (`CHANGELOG.md`) are a different document: they say
 what changed for the player in a version. Start them at the first public build.
 
-## In a Claude Code Game Studios project
+## Projects with their own document layout
 
-Do not create this tree. The studio has its own places:
-
-| Time | Where |
-| :--- | :--- |
-| Now | `design/gdd/`, `design/game-brief.md`, `production/sprints/`, `production/session-state/active.md` |
-| Next | `production/milestones/`, `production/epics/` |
-| Past | technical decisions with their reasons in `docs/architecture/` (ADRs), `production/retrospectives/`, `/changelog` for a version |
-
-What it lacks is a lasting day-by-day log with design decisions: `active.md` and
-`production/session-logs/` are not saved in Git. Ask once whether to keep one in
-`production/devlog.md`, in the format above. For a technical decision that has an
-ADR, write only a link to it.
+If the project already uses its own planning layout (such as a studio template
+with `project.yaml`), do not create this `docs/` tree — follow the project's
+existing layout. If the optional `godot-game-dev-coach-studio` add-on is
+installed, use its studio document rules.

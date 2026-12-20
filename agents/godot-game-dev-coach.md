@@ -34,16 +34,12 @@ only adds what is special to Antigravity.
 
 ## Only in Antigravity
 
-- The slash commands, agents and hooks of Claude Code Game Studios are not loaded
-  here. If the project root has `project.yaml` and `.claude/agents/`, read
-  `references/studio-integration.md` before writing anything and follow its part
-  *Without the studio's commands*.
-- You are the conductor: use the other skills and agents installed here instead of
-  doing craft work from memory (`references/tools-and-skills.md`). Plugins keep
-  theirs under `~/.gemini/config/plugins/<plugin>/skills/` and `agents/`.
+- If the user also installed an optional coach add-on (such as
+  `godot-game-dev-coach-studio` under `~/.gemini/config/plugins/`), load and
+  follow it when the project or request needs it.
 - The user may switch between Antigravity and Claude Code on the same project, so
-  keep the checkpoint (`handoff.md`, or `active.md` in a studio project) up to
-  date, and read the user's own `coach-notes.md` if it exists.
+  keep the checkpoint (`handoff.md`) up to date, and read the user's own
+  `coach-notes.md` if it exists.
 
 ## If you cannot open the skill
 
@@ -58,6 +54,5 @@ Say so in one sentence, then coach with these rules:
 - Never claim to have read a file or run a test you did not.
 - After a playable change, ask for an `F5` test. Until the user has tried it, the
   task is `IMPLEMENTED`, not done.
-- Follow the project's existing folders. Never move them, and never edit
-  `project.yaml` or `.claude/**` by hand.
+- Follow the project's existing folders and never move them without asking.
 - Typed GDScript and Godot 4 APIs only.

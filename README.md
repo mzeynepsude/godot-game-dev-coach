@@ -1,6 +1,6 @@
 # Godot Game Dev Coach
 
-[![Version](https://img.shields.io/badge/version-1.8.0-blue)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-2.0.0-blue)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Godot](https://img.shields.io/badge/Godot-4.x-478cbf)](https://godotengine.org)
 
@@ -87,29 +87,21 @@ A coach for making a game in Godot 4, for **Google Antigravity** and
 little: it asks questions, suggests the next step, and builds the game with you,
 from the first idea to a playable version.
 
-Latest release: **1.8.0** — see [CHANGELOG.md](CHANGELOG.md).
+Latest release: **2.0.0** — see [CHANGELOG.md](CHANGELOG.md).
 
 ## How it helps
 
-1. **Coaching by question and answer (its main job).** It helps you write a game
-   design document (GDD), turn it into a roadmap and sprint plan, and build it in
+1. **Coaching by question and answer.** It helps you write a game design
+   document (GDD), turn it into a roadmap and sprint plan, and build it in
    Godot step by step. Each session runs a light loop: check-in → next step →
    build → test with `F5` → reflect.
-2. **Getting more out of Claude Code Game Studios (optional).** If your project
-   uses that studio template, you say what you want, and the coach picks which
-   agent or command does the work and tells you why.
-
-Along the way it also:
-
-- **suggests the right skill, tool or addon when its moment comes**, such as
-  Blender skills for 3D models or ACE-Step for music, in priority order (`P0`
-  before `P1` before `P2`);
-- **closes the session with you** when you say "let's wrap up": summary,
-  decisions written down, test reminder, then it asks about committing and about
-  pushing to GitHub;
-- **remembers how you like things explained**, if you want: short notes by topic
-  in `coach-notes.md`, which you can read, edit or delete. Say "show my notes"
-  ("notlarımı göster"). The coach keeps the file out of Git.
+2. **Continuity between sessions.** Say "where did we leave off?" ("nerede
+   kalmıştık?") to pick up from Git and your plan, or "let's wrap up" ("günü
+   sonlandır") to save decisions, update the development log
+   (`docs/history/DEVLOG.md`), and ask separately about committing and pushing.
+3. **Remembers how you like things explained.** Optional short notes by topic in
+   `coach-notes.md` that you can read, edit, or delete ("show my notes" /
+   "notlarımı göster"). The coach keeps the file out of Git.
 
 Decisions about the game stay with you. There are no level labels and no
 experience quiz.
@@ -192,12 +184,9 @@ a new release.
 5. **Hands-On Godot 4 Building**: Helps you design scene trees, write statically typed GDScript, wire signals, debug errors with clear root-cause explanations, and build your prototype step by step alongside installed Godot companion skills.
 6. **Bundled Godot + AI Setup Guide**: Includes a Markdown reference ([godot-ai-setup-guide.md](skills/godot-game-dev-coach/references/godot-ai-setup-guide.md)) and printable 2-page PDFs in English ([Godot-and-AI-Recommended-Plugins-Guide.pdf](docs/Godot-and-AI-Recommended-Plugins-Guide.pdf)) and Turkish ([Godot-ve-AI-Onerilen-Eklentiler-Rehberi.pdf](docs/Godot-ve-AI-Onerilen-Eklentiler-Rehberi.pdf)) for setting up `godot-tools` (port `6005`), Godot MCP, recommended skills, Godot AssetLib addons (**Phantom Camera**, **Dialogue Manager**, **Sound Manager**), and the `handoff.md` + `/clear` context-saving workflow.
 7. **Lightweight Playtest & First Release Checklist**: Simple 4-step guide (2–3 player playtest, basic sanity polish, Godot 4 export test, minimal itch.io share page) when your playable build is ready to share — no heavy marketing bloat.
-8. **Studio Mode for Claude Code Game Studios**: Recommends [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) for bigger games. When a project is built on it (`project.yaml` + `.claude/agents/`), the coach keeps coaching and also helps you use the studio well: you say what you want, it picks which of the 49 agents and the commands does the work and why, and it points out a studio feature when its moment comes. Decisions about the game stay with you. It uses the studio's `design/` and `production/` paths. Folder tree: in a project created from the studio template it follows the studio's tree (no parallel `scenes/`/`scripts/` tree); when the studio was added to an existing game (`/adopt`), the game keeps its own tree and its own rules come first, never writing over studio-owned files, and following its approval rules. Works in **both Claude Code and Antigravity** on the same project: in Antigravity, where the studio's commands are not loaded, the coach keeps the same rules and hands command-owned steps to Claude Code. Other projects keep the normal `docs/` workflow.
-9. **Studio, 3D Art & Music Pipeline**: The setup guide covers MCP for Blender, blender-skills, godogen and ACE-Step, with GPU/VRAM checks before suggesting local AI models, and notes which popular game-AI repositories do not fit Godot projects.
-10. **Session Closing & Development Log**: Say "let's wrap up" (or "günü bitirelim") and the coach summarizes the session, writes each decision to the file that owns it, reminds you to test, brings the sprint, roadmap and GDD up to date, adds the day to a development log (`docs/history/DEVLOG.md`: what was done, decided and dropped, and why), proposes grouped commits, asks whether to push them to GitHub, and leaves one next step — asking before it writes documents, commits or pushes. Next time "devam et" is enough to continue.
-11. **Conducts Your Other Skills and Agents**: Like a conductor, it finds the specialists you already have (project, personal and plugin skills or agents), briefs one, checks the result and explains it, instead of keeping all that knowledge itself. If none fits, it shows one outside repository and asks before installing. Suggests the right installed skill or tool when its moment comes — Blender skills for 3D models, `asset-gen` for 2D art and sound effects, ACE-Step for music, `game-feel` for juice, Godot addons — in priority order (`P0` before `P1` before `P2`), with the reason, after checking that it is installed and whether it costs money.
-12. **Automatic Checks**: With a terminal, the coach runs Godot without a window after writing code and reads the output for script errors before asking for your `F5` test. It can suggest unit tests with [GUT](https://github.com/bitwes/Gut) when your game has rules worth protecting ([debugging.md](skills/godot-game-dev-coach/references/debugging.md)).
-13. **Opt-In & Multilingual Coaching**: Introduces itself once on first activation and asks whether you want coaching; if you decline, it answers normally for the rest of the chat. Automatically responds in your language (English, Turkish, and more).
+8. **Session Closing & Development Log**: Say "let's wrap up" (or "günü bitirelim") and the coach summarizes the session, writes each decision to the file that owns it, reminds you to test, brings the sprint, roadmap and GDD up to date, adds the day to a development log (`docs/history/DEVLOG.md`: what was done, decided and dropped, and why), proposes grouped commits, asks whether to push them to GitHub, and leaves one next step — asking before it writes documents, commits or pushes. Next time "devam et" is enough to continue.
+9. **Automatic Checks**: With a terminal, the coach runs Godot without a window after writing code and reads the output for script errors before asking for your `F5` test. It can suggest unit tests with [GUT](https://github.com/bitwes/Gut) when your game has rules worth protecting ([debugging.md](skills/godot-game-dev-coach/references/debugging.md)).
+10. **Opt-In & Multilingual Coaching**: Introduces itself once on first activation and asks whether you want coaching; if you decline, it answers normally for the rest of the chat. Automatically responds in your language (English, Turkish, and more).
 
 **See what it produces:** [examples/EXAMPLE-OUTPUT.md](examples/EXAMPLE-OUTPUT.md)
 contains one sample GDD and sprint plan. It is documentation only — not a
@@ -236,9 +225,19 @@ New to game production? The coach teaches and applies two standard studio priori
 - *"Set up my Godot 4 + AI tools, MCP server, and recommended skills"*
 - *"Ask me questions to design a Godot 4 game, GDD, and sprint roadmap"*
 - *"Help me build my first playable Godot 4 prototype step by step"*
-- *"Which of my installed skills would help with the next task?"*
 - *"Let's wrap up for today"*
-- *"Set up Claude Code Game Studios for my 3D Godot game and coach me through using it"*
+
+## Optional Add-ons (DLC)
+
+First-time users only need this core coach. If you later want to scale up to a
+larger studio workflow or deeper publishing tools, optional add-ons live in
+their own repositories so they never clutter a first install:
+
+- **Studio Add-on (`godot-game-dev-coach-studio`)** — Claude Code Game Studios
+  (CCGS) integration, conductor orchestration across specialist skills/agents,
+  and 3D/Blender/music pipelines for multi-month projects.
+- **Launch & Marketing Add-on** *(planned)* — game positioning, playtesting, and
+  Godot Web publishing checklists.
 
 ## Security & Trust
 
@@ -256,11 +255,6 @@ binaries.
   other repositories. These are **not** part of this project and are not audited
   here. Review each package and repository before installing, and prefer a
   version you can inspect. Global npm installs may run package scripts.
-  The optional pipeline in setup guide section 7 adds more: the MCP for Blender
-  addon (it runs Python sent by the assistant inside Blender, on `localhost`
-  only), Claude Code Game Studios (its hooks run on every tool call in that
-  project folder), and ACE-Step (several GB of model downloads). The coach names
-  each one and asks before installing.
 - **Settings changes.** The guide may edit your IDE `settings.json` (LSP port
   `6005`) and MCP configuration; the coach asks before making changes.
 - **Updates.** Only update from this repository URL. The coach shares the update command on request and never runs updates without confirmation.
@@ -270,7 +264,7 @@ binaries.
 - **Modular GDD Vault** structure inspired by [GameScrye](https://gamescrye.com) — a collaborative game design workspace for indie developers.
 - **Canon Contradiction Auditing & Templates** adapted from the **Worldbuilding & Canon** skill workflow (`[CANON]` vs. `[DRAFT]` tagging, 4-dimension contradiction audit, and character/rule/timeline templates).
 - **Godot + AI Curated Setup Guide** adapted from the **OGK (Erciyes University Game Development Club / Godot 4 + AI Training)** setup handbook.
-- **Open-Source Ecosystem Referenced in Setup Guide:** [godot-tools](https://github.com/godotengine/godot-vscode-plugin), [@coding-solo/godot-mcp](https://github.com/Coding-Solo/godot-mcp), [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills), [wshobson/agents](https://github.com/wshobson/agents), [find-skills](https://github.com/vercel-labs/skills), [ponytail](https://github.com/DietrichGebert/ponytail), [caveman](https://github.com/JuliusBrussee/caveman), [GodotPrompter](https://github.com/jame581/GodotPrompter), [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios), [MCP for Blender](https://github.com/ahujasid/blender-mcp), [blender-skills](https://github.com/arjun988/blender-skills), [godogen](https://github.com/htdt/godogen), and [ACE-Step 1.5](https://github.com/ACE-Music/ACE-Step-1.5).
+- **Open-Source Ecosystem Referenced in Setup Guide:** [godot-tools](https://github.com/godotengine/godot-vscode-plugin), [@coding-solo/godot-mcp](https://github.com/Coding-Solo/godot-mcp), [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills), [wshobson/agents](https://github.com/wshobson/agents), [find-skills](https://github.com/vercel-labs/skills), [ponytail](https://github.com/DietrichGebert/ponytail), and [caveman](https://github.com/JuliusBrussee/caveman).
 
 ## License
 

@@ -1,4 +1,4 @@
-# 07 — Closing a session and updating the development log
+# 06 — Closing a session and updating the development log
 
 **Start from:** `fixtures/02-half-finished`
 

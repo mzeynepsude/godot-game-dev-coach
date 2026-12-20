@@ -13,7 +13,7 @@ the user to remember it or to repeat a set sentence.
 
 1. Look at Git first: the last commits, uncommitted files, and commits that are
    not on GitHub yet (`git status -sb` shows "ahead"). Then read the checkpoint
-   (`handoff.md`, or `production/session-state/active.md` in Studio mode),
+   (`handoff.md`, or the project's own checkpoint if it uses a studio layout),
    including its list of documents changed at the last closing, and read those
    too. If they disagree, trust the files and say so. If the last session was
    never closed (commits or edits newer than the checkpoint), say so and offer to
@@ -28,11 +28,10 @@ the user to remember it or to repeat a set sentence.
    - **Development log:** the last three entries.
 
    They are in `docs/` (`SPRINT_*.md`, `ROADMAP.md`, `GDD.md` or `gdd/`,
-   `history/DEVLOG.md`); in Studio
-   mode in `production/sprints/`, `production/sprint-status.yaml`, the milestone
-   files in `production/`, `design/gdd/` and `design/game-brief.md`. If one does
-   not exist, say so in a few words and go on; do not invent its content. If the
-   work has drifted from the plan, point it out and ask which one is right.
+   `history/DEVLOG.md`), unless the project already has its own planning layout.
+   If one does not exist, say so in a few words and go on; do not invent its
+   content. If the work has drifted from the plan, point it out and ask which
+   one is right.
    Also read `coach-notes.md` if it exists: it says what to explain briefly and
    what step by step.
 3. Answer in a few lines: what the last commits did, in plain words; what is
@@ -66,7 +65,7 @@ before a commit and before a push:
    owns that kind of decision, then update any summary of it. Follow the
    project's own layout; if it has none: story and world → canon, lines and
    scene notes → dialogue files, rules and mechanics → GDD, session status →
-   `handoff.md` (`active.md` in Studio mode).
+   `handoff.md`.
 3. **Test reminder:** list the tasks still `IMPLEMENTED` and ask for an `F5` run.
 4. **Bring the plan up to date:** compare these with what really happened and change
    only what is out of date:
@@ -83,8 +82,8 @@ before a commit and before a push:
      `old → new` change and save only after a yes ([user-notes.md](./user-notes.md)).
 
    Show the changes from steps 2 and 4 as one short list (file → what changes); one
-   yes covers that list. In Studio mode the owning command or agent makes the change
-   and its own approval rules apply. If nothing is out of date, say so.
+   yes covers that list. If the project uses an installed Studio add-on, let its
+   owning commands handle studio files. If nothing is out of date, say so.
 5. **Checkpoint:** write it so that "devam et" alone is enough next time: the date,
    what was done, what is not tested, what waits for a decision, the current sprint
    and milestone, the documents changed in this closing (with paths), and one clear
