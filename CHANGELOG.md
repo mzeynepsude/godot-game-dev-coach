@@ -7,9 +7,15 @@ All notable changes to this project are documented here. The format follows
 ## [Unreleased]
 
 ### Changed
+- **The devlog now lives in `production/devlog.md` in every project** (was `docs/history/DEVLOG.md`), so it stays in place if a studio template is added later. An existing log is not moved without asking.
 - **The devlog is written at every closing:** it is now its own step in `references/session-management.md`, so the coach adds the day's entry without being asked and starts a log if there is none. Before, it was one line inside "bring the plan up to date" and could be missed.
 
+- **Shorter, plainer replies:** about 150 words, plain words before Godot terms, one question at the end, and "sen" in Turkish. The log is titled "Devlog" in every language.
+
 ### Added
+- **Six must-haves for making a game** (`references/project-documents.md`): core loop, scope, early playable version, testing, tidy project with a backup, finishing. Each names the tool that serves it (GDD, MoSCoW, roadmap, sprint, P0 / P1 / P2, folder tree, Git) and a warning sign.
+- **Training folder** (`docs/egitim/`): all guides in three steps (start, planning, tracking and release), each as Markdown and PDF, with an index page. The old PDFs in `docs/` stay until the next major version so that existing links keep working.
+- Turkish one-page guides to Git and to the `production/` folder.
 - "Oturumu kapat" as a closing phrase.
 - One-page PDF guides in Turkish and English that compare devlog, changelog, patch notes and postmortem, linked from the README and `references/industry-terms.md`.
 

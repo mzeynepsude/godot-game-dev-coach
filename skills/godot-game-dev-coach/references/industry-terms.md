@@ -145,12 +145,12 @@ A coaching or AI chat **session** is not one of these units. In the industry
 "Devlog" has a second meaning: posts or videos that show players how the game is
 being made. Here it means the team's own log. Where each file goes:
 [project-documents.md](./project-documents.md). Printable page to offer the user:
-[Turkish PDF](https://github.com/mzeynepsude/godot-game-dev-coach/blob/main/docs/Oyun-Gelistirmede-Belgeler-Rehberi-Gecmis-Simdi-Gelecek.pdf),
-[English PDF](https://github.com/mzeynepsude/godot-game-dev-coach/blob/main/docs/Game-Dev-Documents-Guide-Past-Now-Next.pdf).
+[Turkish PDF](https://github.com/mzeynepsude/godot-game-dev-coach/blob/main/docs/egitim/2-planlama/Oyun-Gelistirmede-Belgeler-Rehberi-Gecmis-Simdi-Gelecek.pdf),
+[English PDF](https://github.com/mzeynepsude/godot-game-dev-coach/blob/main/docs/egitim/2-planlama/Game-Dev-Documents-Guide-Past-Now-Next.pdf).
 
 If the user mixes up devlog, changelog, patch notes and postmortem, offer the one-page
-comparison: [Turkish PDF](https://github.com/mzeynepsude/godot-game-dev-coach/blob/main/docs/Oyun-Gelistirme-Terimleri-Devlog-Changelog-Patch-Notes-Postmortem.pdf),
-[English PDF](https://github.com/mzeynepsude/godot-game-dev-coach/blob/main/docs/Game-Dev-Terms-Devlog-Changelog-Patch-Notes-Postmortem.pdf).
+comparison: [Turkish PDF](https://github.com/mzeynepsude/godot-game-dev-coach/blob/main/docs/egitim/3-takip-ve-yayin/Oyun-Gelistirme-Terimleri-Devlog-Changelog-Patch-Notes-Postmortem.pdf),
+[English PDF](https://github.com/mzeynepsude/godot-game-dev-coach/blob/main/docs/egitim/3-takip-ve-yayin/Game-Dev-Terms-Devlog-Changelog-Patch-Notes-Postmortem.pdf).
 
 ### Version numbers (to teach, not to enforce)
 
