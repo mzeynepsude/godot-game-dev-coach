@@ -38,7 +38,7 @@ Koç seninle Türkçe konuşur. Şunları da yazabilirsin:
 Koç emin olmadığında tahmin yürütmez, sana sorar.
 
 **Güncellemek için** aynı komutu tekrar çalıştır. Ayrıntılı anlatım:
-[Türkçe kullanım kılavuzu (PDF)](docs/Godot-Game-Dev-Coach-Kullanim-Kilavuzu-TR.pdf)
+[Türkçe kullanım kılavuzu (PDF)](docs/egitim/1-baslangic/Godot-Game-Dev-Coach-Kullanim-Kilavuzu-TR.pdf)
 
 ---
 
@@ -76,7 +76,7 @@ You can also type:
 When the coach is not sure, it asks you instead of guessing.
 
 **To update,** run the same command again. More detail: [Installation](#installation) ·
-[Quick guide (PDF)](docs/Godot-Game-Dev-Coach-Quick-Guide-EN.pdf)
+[Quick guide (PDF)](docs/egitim/1-baslangic/Godot-Game-Dev-Coach-Quick-Guide-EN.pdf)
 
 ---
 
@@ -182,7 +182,7 @@ a new release.
 3. **Roadmap & Sprint Planning (`docs/ROADMAP.md` & `docs/SPRINT_01.md`)**: Breaks your game into realistic milestones (Greybox → Vertical Slice → Alpha → Beta) and 1–2 week sprints with 1–3h tasks and playable `F5` Definition of Done checks.
 4. **Narrative & Strict Canon Auditing (`docs/CANON.md` & `docs/canon/`)**: Tags settled lore (`[CANON]`) vs. proposals (`[DRAFT]`), provides Character Sheet, World Rule, and Master Timeline templates ([canon-templates.md](skills/godot-game-dev-coach/references/canon-templates.md)), and runs 4-dimension contradiction audits (Timeline & Geography, Character Continuity, World Rules, Terminology & Naming) with `❌ / ⚠️ / ✅` reports.
 5. **Hands-On Godot 4 Building**: Helps you design scene trees, write statically typed GDScript, wire signals, debug errors with clear root-cause explanations, and build your prototype step by step alongside installed Godot companion skills.
-6. **Bundled Godot + AI Setup Guide**: Includes a Markdown reference ([godot-ai-setup-guide.md](skills/godot-game-dev-coach/references/godot-ai-setup-guide.md)) and printable 2-page PDFs in English ([Godot-and-AI-Recommended-Plugins-Guide.pdf](docs/Godot-and-AI-Recommended-Plugins-Guide.pdf)) and Turkish ([Godot-ve-AI-Onerilen-Eklentiler-Rehberi.pdf](docs/Godot-ve-AI-Onerilen-Eklentiler-Rehberi.pdf)) for setting up `godot-tools` (port `6005`), Godot MCP, recommended skills, Godot AssetLib addons (**Phantom Camera**, **Dialogue Manager**, **Sound Manager**), and the `handoff.md` + `/clear` context-saving workflow.
+6. **Bundled Godot + AI Setup Guide**: Includes a Markdown reference ([godot-ai-setup-guide.md](skills/godot-game-dev-coach/references/godot-ai-setup-guide.md)) and printable 2-page PDFs in English ([Godot-and-AI-Recommended-Plugins-Guide.pdf](docs/egitim/1-baslangic/Godot-and-AI-Recommended-Plugins-Guide.pdf)) and Turkish ([Godot-ve-AI-Onerilen-Eklentiler-Rehberi.pdf](docs/egitim/1-baslangic/Godot-ve-AI-Onerilen-Eklentiler-Rehberi.pdf)) for setting up `godot-tools` (port `6005`), Godot MCP, recommended skills, Godot AssetLib addons (**Phantom Camera**, **Dialogue Manager**, **Sound Manager**), and the `handoff.md` + `/clear` context-saving workflow.
 7. **Lightweight Playtest & First Release Checklist**: Simple 4-step guide (2–3 player playtest, basic sanity polish, Godot 4 export test, minimal itch.io share page) when your playable build is ready to share — no heavy marketing bloat.
 8. **Session Closing & Development Log**: Say "let's wrap up" (or "günü bitirelim") and the coach summarizes the session, writes each decision to the file that owns it, reminds you to test, brings the sprint, roadmap and GDD up to date, adds the day to a development log (`production/devlog.md`: what was done, decided and dropped, and why), proposes grouped commits, asks whether to push them to GitHub, and leaves one next step — asking before it writes documents, commits or pushes. Next time "devam et" is enough to continue.
 9. **Automatic Checks**: With a terminal, the coach runs Godot without a window after writing code and reads the output for script errors before asking for your `F5` test. It can suggest unit tests with [GUT](https://github.com/bitwes/Gut) when your game has rules worth protecting ([debugging.md](skills/godot-game-dev-coach/references/debugging.md)).
@@ -208,7 +208,7 @@ New to game production? The coach teaches and applies two standard studio priori
   - **`P1` (High):** Main goal of the current sprint.
   - **`P2` (Normal / Polish):** Done if time permits; otherwise carried over to the next sprint.
 
-*Printable 1-page cheat sheets:* [English PDF](docs/Game-Dev-Prioritization-Guide-MoSCoW-P0-P2.pdf) · [Turkish PDF](docs/Oyun-Gelistirme-Onceliklendirme-Rehberi-MoSCoW-P0-P2.pdf)
+*Printable 1-page cheat sheets:* [English PDF](docs/egitim/2-planlama/Game-Dev-Prioritization-Guide-MoSCoW-P0-P2.pdf) · [Turkish PDF](docs/egitim/2-planlama/Oyun-Gelistirme-Onceliklendirme-Rehberi-MoSCoW-P0-P2.pdf)
 
 ## Which Document for What: Past, Now, Next
 
@@ -218,9 +218,9 @@ New to game production? The coach teaches and applies two standard studio priori
 | Now | GDD, story documents, sprint, session note | What are the rules today, and where did we stop? |
 | Next | Roadmap, backlog | What comes next, and which ideas are parked? |
 
-*Printable 1-page guides:* [English PDF](docs/Game-Dev-Documents-Guide-Past-Now-Next.pdf) · [Türkçe PDF](docs/Oyun-Gelistirmede-Belgeler-Rehberi-Gecmis-Simdi-Gelecek.pdf)
+*Printable 1-page guides:* [English PDF](docs/egitim/2-planlama/Game-Dev-Documents-Guide-Past-Now-Next.pdf) · [Türkçe PDF](docs/egitim/2-planlama/Oyun-Gelistirmede-Belgeler-Rehberi-Gecmis-Simdi-Gelecek.pdf)
 
-*Devlog, changelog, patch notes or postmortem? 1-page comparison:* [English PDF](docs/Game-Dev-Terms-Devlog-Changelog-Patch-Notes-Postmortem.pdf) · [Türkçe PDF](docs/Oyun-Gelistirme-Terimleri-Devlog-Changelog-Patch-Notes-Postmortem.pdf)
+*Devlog, changelog, patch notes or postmortem? 1-page comparison:* [English PDF](docs/egitim/3-takip-ve-yayin/Game-Dev-Terms-Devlog-Changelog-Patch-Notes-Postmortem.pdf) · [Türkçe PDF](docs/egitim/3-takip-ve-yayin/Oyun-Gelistirme-Terimleri-Devlog-Changelog-Patch-Notes-Postmortem.pdf)
 
 ## Suggested Prompts
 

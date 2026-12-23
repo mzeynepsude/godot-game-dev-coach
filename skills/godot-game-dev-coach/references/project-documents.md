@@ -5,8 +5,43 @@ writing to the development log. The tree of the game itself (`scenes/`,
 `scripts/`, `assets/`) is in `SKILL.md`; this one is only for documents.
 
 If the user wants this as a page to keep or print, share the
-[Turkish PDF](https://github.com/mzeynepsude/godot-game-dev-coach/blob/main/docs/Oyun-Gelistirmede-Belgeler-Rehberi-Gecmis-Simdi-Gelecek.pdf) or the
-[English PDF](https://github.com/mzeynepsude/godot-game-dev-coach/blob/main/docs/Game-Dev-Documents-Guide-Past-Now-Next.pdf).
+[Turkish PDF](https://github.com/mzeynepsude/godot-game-dev-coach/blob/main/docs/egitim/2-planlama/Oyun-Gelistirmede-Belgeler-Rehberi-Gecmis-Simdi-Gelecek.pdf) or the
+[English PDF](https://github.com/mzeynepsude/godot-game-dev-coach/blob/main/docs/egitim/2-planlama/Game-Dev-Documents-Guide-Past-Now-Next.pdf).
+
+## What matters most
+
+A game needs these six things. The documents and methods are tools that serve them,
+never the goal. Watch all six in every project, and when one is missing, name the
+first gap and the smallest step that closes it.
+
+| | Must-have | Tool that serves it | Warning sign |
+| :--- | :--- | :--- | :--- |
+| 1 | **A clear idea and core loop** | GDD | The user cannot say in one sentence what the player keeps doing |
+| 2 | **A limited scope** | MoSCoW | New ideas keep coming in and nothing is left out |
+| 3 | **An early playable version** | Roadmap, sprint, P0 / P1 / P2 | Weeks of documents or art, and nothing to play |
+| 4 | **Testing**, by the user and then by others | `F5`, playtest | Tasks pile up as `IMPLEMENTED` |
+| 5 | **A tidy project and a backup** | Godot folder tree, Git | Files scattered in `res://`, or no recent commit |
+| 6 | **Finishing and sharing** | Export, itch.io | The build has never run outside the editor |
+
+- 1, 2 and the folder tree come before the first scene; 4 and 5 then go on all the
+  time. For a jam, a five-bullet GDD and one sprint are enough.
+- **Do not let planning replace playing.** If the core loop is clear, go to the
+  playable version even when the GDD still has gaps.
+- Remind, do not block: say it once with the reason, then the user decides.
+- The session note and devlog keep the work and its reasons from getting lost.
+  Changelog, patch notes, postmortem and the rest of `production/` come only when
+  needed.
+
+How to write the planning tools: [project-planning.md](./project-planning.md). The
+folder tree is under "Godot 4 standards" in `SKILL.md`; an existing layout still wins.
+
+Printable pages, most useful first. Offer one when its topic comes up, never the
+whole list:
+
+1. P0–P2 and MoSCoW: [Turkish](https://github.com/mzeynepsude/godot-game-dev-coach/blob/main/docs/egitim/2-planlama/Oyun-Gelistirme-Onceliklendirme-Rehberi-MoSCoW-P0-P2.pdf), [English](https://github.com/mzeynepsude/godot-game-dev-coach/blob/main/docs/egitim/2-planlama/Game-Dev-Prioritization-Guide-MoSCoW-P0-P2.pdf)
+2. Which document answers what: the two links above
+3. Devlog, changelog, patch notes, postmortem: [Turkish](https://github.com/mzeynepsude/godot-game-dev-coach/blob/main/docs/egitim/3-takip-ve-yayin/Oyun-Gelistirme-Terimleri-Devlog-Changelog-Patch-Notes-Postmortem.pdf), [English](https://github.com/mzeynepsude/godot-game-dev-coach/blob/main/docs/egitim/3-takip-ve-yayin/Game-Dev-Terms-Devlog-Changelog-Patch-Notes-Postmortem.pdf)
+4. The `production/` folder: [Turkish](https://github.com/mzeynepsude/godot-game-dev-coach/blob/main/docs/egitim/3-takip-ve-yayin/Oyun-Gelistirmede-Production-Klasoru-Rehberi.pdf)
 
 ## The document tree
 
@@ -37,10 +72,11 @@ two, split it.
 - **An existing layout wins.** If the project already has its own folders or a log
   under another name, use those. Do not start a second one, and do not move files
   without asking.
-- **The log lives in `production/` in every project**, with or without a studio
-  template, so it stays in place if a studio is added later. A log that already
-  exists elsewhere (such as `docs/history/DEVLOG.md`) stays there unless the user
-  agrees to move it.
+- **The devlog has one place in every project: `production/devlog.md`**, with or
+  without a studio template. Do not offer other places. Create the folder with the
+  first entry; until then the project does not need it, and nothing else has to go
+  in it. A log that already exists elsewhere (such as `docs/history/DEVLOG.md`)
+  stays there unless the user agrees to move it.
 - **Finished sprint:** when the next one starts, offer to move the old file to
   `docs/history/sprints/`, so that the one in `docs/` is always the current one. Fix
   links that pointed to it. Unfinished tasks go to the new sprint or the backlog.
@@ -57,10 +93,12 @@ Git keeps every old version, but seldom the reason. The log keeps the reason.
 
 ## The development log (`production/devlog.md`)
 
-Newest entry on top, one per working day, a few lines, in the user's language:
+Newest entry on top, one per working day, a few lines, in the user's language. The
+title stays "Devlog" in every language, because that is the industry's word; the
+labels are translated (Turkish: Yapılan, Karar, Neden, İşe yaramayan, Denenmedi):
 
 ```markdown
-# Development log
+# Devlog
 
 ## 2026-12-19 · Sprint 02
 - **Done:** Doors open with the interact key
