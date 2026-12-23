@@ -16,10 +16,14 @@ All notable changes to this project are documented here. The format follows
 - **The coach uses its own training guides:** it reads them for itself, acts on them, and tells the user only the next step in plain words (new `references/training-guides.md`). Asked for a guide, it gives the existing one; before, it wrote a new one or said there was none.
 - **The coach suggests playtesting and release itself** when the core loop is tested, one item at a time. Before, nothing in `SKILL.md` pointed to the checklist.
 - **The coach opens the Studio add-on first in a CCGS project.** Before, it could answer alone and recommend `/start` with no engine set, which leads to a browser game.
+- **The coach opens the Launch add-on for release and marketing questions.** Without it, answers from memory gave a wrong Steam waiting time and invented sales numbers. The add-on is not public yet; when it is not installed, the coach checks the store's official page first.
 - The "read only that one file" rule is gone: some steps, such as closing a session, need more than one.
 - A commit that was never pushed is no longer called a backup.
 
 ### Added
+- **Skill and add-on guide** (`references/using-skills.md`): the coach chooses the right one among the installed skills and add-ons itself, without suggesting new installs. It also offers, once per project, a short note so that the user need not say "coach" every time.
+- **The coach is the conductor in every project**, not only with the Studio add-on.
+- **Skill table for building steps** in `SKILL.md`: before, the coach often answered from memory although a matching skill was installed.
 - **Six must-haves for making a game** (`references/project-documents.md`): core loop, scope, early playable version, testing, tidy project with a backup, finishing. Each names the tool that serves it (GDD, MoSCoW, roadmap, sprint, P0 / P1 / P2, folder tree, Git) and a warning sign. The list is the first section of `SKILL.md`.
 - **Training folder** (`docs/egitim/`): all guides in three steps (start, planning, tracking and release), each as Markdown and PDF, with an index page. The old PDFs in `docs/` stay until the next major version so that existing links keep working.
 - Turkish one-page guides to Git and to the `production/` folder.
