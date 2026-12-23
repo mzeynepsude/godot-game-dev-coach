@@ -62,6 +62,7 @@ next step in plain words, not what you read, and often needs no explanation at a
 
 | When | Read |
 | :--- | :--- |
+| **First of all:** the project has `project.yaml` and `.claude/agents/`, or the user names Claude Code Game Studios (CCGS), a studio agent or a studio command | Load the `godot-game-dev-coach-studio` skill **before you answer**, even for a short question: the studio's commands behave differently from what their names suggest. Not installed: say so and check the studio's own files before naming a command |
 | Writing or changing a GDD, roadmap, sprint, task status or canon | [project-planning.md](./references/project-planning.md) |
 | Creating a document, deciding where it belongs, the development log, or "why did we decide that?" | [project-documents.md](./references/project-documents.md) |
 | "Where did we leave off?", "nerede kalmıştık?", "devam et", or closing the session ("günü sonlandır", "oturumu kapat", "oturumu sonlandır") | [session-management.md](./references/session-management.md) |

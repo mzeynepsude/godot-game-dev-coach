@@ -15,6 +15,7 @@ All notable changes to this project are documented here. The format follows
 ### Fixed
 - **The coach uses its own training guides:** it reads them for itself, acts on them, and tells the user only the next step in plain words (new `references/training-guides.md`). Asked for a guide, it gives the existing one; before, it wrote a new one or said there was none.
 - **The coach suggests playtesting and release itself** when the core loop is tested, one item at a time. Before, nothing in `SKILL.md` pointed to the checklist.
+- **The coach opens the Studio add-on first in a CCGS project.** Before, it could answer alone and recommend `/start` with no engine set, which leads to a browser game.
 - The "read only that one file" rule is gone: some steps, such as closing a session, need more than one.
 - A commit that was never pushed is no longer called a backup.
 
