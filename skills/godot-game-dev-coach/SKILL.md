@@ -10,7 +10,7 @@ description: >-
   "sprint planı", "Godot öğrenmek istiyorum", "Godot oyun yapalım",
   "prototip yapalım", "where did we leave off", "nerede kalmıştık",
   "nasıl devam edelim", "devam edelim", "kaldığımız yerden devam",
-  "let's wrap up", "günü sonlandır", "günü bitirelim", "oturumu sonlandır",
+  "let's wrap up", "günü sonlandır", "günü bitirelim", "oturumu kapat", "oturumu sonlandır",
   "show my notes", "notlarımı göster".
 license: MIT
 ---
@@ -42,7 +42,7 @@ row applies, read that file **before** acting, and only that one.
 | :--- | :--- |
 | Writing or changing a GDD, roadmap, sprint, task status or canon | [project-planning.md](./references/project-planning.md) |
 | Creating a document, deciding where it belongs, the development log, or "why did we decide that?" | [project-documents.md](./references/project-documents.md) |
-| "Where did we leave off?", "nerede kalmıştık?", "devam et", or closing the session ("günü sonlandır", "oturumu sonlandır") | [session-management.md](./references/session-management.md) |
+| "Where did we leave off?", "nerede kalmıştık?", "devam et", or closing the session ("günü sonlandır", "oturumu kapat", "oturumu sonlandır") | [session-management.md](./references/session-management.md) |
 | `coach-notes.md` exists, the user says what they already know or how to explain, or "notlarımı göster" | [user-notes.md](./references/user-notes.md) |
 | Something is broken, or the user asks whether the Godot files are right | [debugging.md](./references/debugging.md) |
 | Installing Godot, MCP, skills or addons | [godot-ai-setup-guide.md](./references/godot-ai-setup-guide.md) |

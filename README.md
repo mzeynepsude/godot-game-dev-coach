@@ -220,6 +220,8 @@ New to game production? The coach teaches and applies two standard studio priori
 
 *Printable 1-page guides:* [English PDF](docs/Game-Dev-Documents-Guide-Past-Now-Next.pdf) · [Türkçe PDF](docs/Oyun-Gelistirmede-Belgeler-Rehberi-Gecmis-Simdi-Gelecek.pdf)
 
+*Devlog, changelog, patch notes or postmortem? 1-page comparison:* [English PDF](docs/Game-Dev-Terms-Devlog-Changelog-Patch-Notes-Postmortem.pdf) · [Türkçe PDF](docs/Oyun-Gelistirme-Terimleri-Devlog-Changelog-Patch-Notes-Postmortem.pdf)
+
 ## Suggested Prompts
 
 - *"Set up my Godot 4 + AI tools, MCP server, and recommended skills"*

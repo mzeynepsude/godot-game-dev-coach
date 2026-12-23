@@ -148,6 +148,10 @@ being made. Here it means the team's own log. Where each file goes:
 [Turkish PDF](https://github.com/mzeynepsude/godot-game-dev-coach/blob/main/docs/Oyun-Gelistirmede-Belgeler-Rehberi-Gecmis-Simdi-Gelecek.pdf),
 [English PDF](https://github.com/mzeynepsude/godot-game-dev-coach/blob/main/docs/Game-Dev-Documents-Guide-Past-Now-Next.pdf).
 
+If the user mixes up devlog, changelog, patch notes and postmortem, offer the one-page
+comparison: [Turkish PDF](https://github.com/mzeynepsude/godot-game-dev-coach/blob/main/docs/Oyun-Gelistirme-Terimleri-Devlog-Changelog-Patch-Notes-Postmortem.pdf),
+[English PDF](https://github.com/mzeynepsude/godot-game-dev-coach/blob/main/docs/Game-Dev-Terms-Devlog-Changelog-Patch-Notes-Postmortem.pdf).
+
 ### Version numbers (to teach, not to enforce)
 
 A common pattern is **big change . new feature . bug fix** (semantic versioning);

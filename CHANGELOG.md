@@ -6,6 +6,13 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+- **The devlog is written at every closing:** it is now its own step in `references/session-management.md`, so the coach adds the day's entry without being asked and starts a log if there is none. Before, it was one line inside "bring the plan up to date" and could be missed.
+
+### Added
+- "Oturumu kapat" as a closing phrase.
+- One-page PDF guides in Turkish and English that compare devlog, changelog, patch notes and postmortem, linked from the README and `references/industry-terms.md`.
+
 ## [2.0.0] - 2026-12-20
 
 ### Changed

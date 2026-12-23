@@ -53,7 +53,7 @@ conversation could start from it.
 ## Closing a session
 
 Triggers: "let's wrap up", "end the day", "close the session", "günü bitirelim",
-"günü sonlandır", "gün sonu", "oturumu kapatalım", "oturumu sonlandır",
+"günü sonlandır", "gün sonu", "oturumu kapat", "oturumu kapatalım", "oturumu sonlandır",
 "toparlayalım", "dokümantasyona geçirelim", "dokümantasyon yap". Go through it over
 a few short turns, asking before documents are written (except the checkpoint),
 before a commit and before a push:
@@ -74,32 +74,37 @@ before a commit and before a push:
    - **Roadmap:** the milestone, only if its exit check was met or its scope changed.
    - **GDD:** rules, numbers or scope that were decided or built differently. If the
      game differs from the GDD and nobody decided it, ask which one is right.
-   - **Development log:** today's entry: done, decisions with their reason, what did
-     not work, what is not tested ([project-documents.md](./project-documents.md)).
-     The GDD keeps only the new rule; the old one and the why go here.
    - **Coach notes (optional):** if `coach-notes.md` exists and you noticed a
      clear shift in what needs less or more detail, suggest at most one
      `old → new` change and save only after a yes ([user-notes.md](./user-notes.md)).
 
-   Show the changes from steps 2 and 4 as one short list (file → what changes); one
-   yes covers that list. If the project uses an installed Studio add-on, let its
-   owning commands handle studio files. If nothing is out of date, say so.
-5. **Checkpoint:** write it so that "devam et" alone is enough next time: the date,
+   If the project uses an installed Studio add-on, let its owning commands handle
+   studio files. If nothing is out of date, say so.
+5. **Development log (devlog), at every closing:** add today's entry without waiting
+   for the user to ask for it: done, decisions with their reason, what did not work,
+   what is not tested. The GDD keeps only the new rule; the old one and the why go
+   here. If there is no log yet, start one with today. Where it lives and how an entry
+   looks: [project-documents.md](./project-documents.md). Skip it only if no work was
+   done.
+
+   Show the changes from steps 2, 4 and 5 as one short list (file → what changes);
+   one yes covers that list.
+6. **Checkpoint:** write it so that "devam et" alone is enough next time: the date,
    what was done, what is not tested, what waits for a decision, the current sprint
    and milestone, the documents changed in this closing (with paths), and one clear
    next step. Point to the documents instead of copying them. Write it before the
    commit so that it is saved with the rest; whether commits were pushed is not
    noted there, because Git shows it.
-6. **Commit:** ask whether to commit. Show the plan grouped by topic, then commit
+7. **Commit:** ask whether to commit. Show the plan grouped by topic, then commit
    with Conventional Commits messages after a yes. Check for secrets and stray
    files first.
-7. **Push to GitHub:** then ask separately whether to push, naming the branch and
+8. **Push to GitHub:** then ask separately whether to push, naming the branch and
    how many commits would go. A yes to committing is not a yes to pushing. If
    they want to wait, leave the commits here and bring it up when they next ask
    where you left off. If there is no remote yet, say so and offer to help set one
    up. For someone new to Git, explain it in one sentence: a commit saves on this
    computer, a push sends it to GitHub.
-8. **Finish:** say in two or three lines what was saved where, and suggest a fresh
+9. **Finish:** say in two or three lines what was saved where, and suggest a fresh
    session. Tell the user that "devam et" (or "where did we leave off?") is enough
    to continue.
 
