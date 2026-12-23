@@ -16,6 +16,9 @@ two, split it.
 ```text
 <project>/
 ├── handoff.md               # NOW   Where did we stop? Overwritten each time
+├── production/
+│   ├── .gdignore            #       Keeps Godot from importing this folder
+│   └── devlog.md            # PAST  What did we do, decide and drop, and why?
 └── docs/
     ├── .gdignore            #       Keeps Godot from importing this folder
     ├── GDD.md  (or gdd/)    # NOW   What are the rules of the game today?
@@ -24,7 +27,6 @@ two, split it.
     ├── ROADMAP.md           # NEXT  Which big stages are coming?
     ├── BACKLOG.md           # NEXT  Which ideas are parked for later?
     └── history/
-        ├── DEVLOG.md        # PAST  What did we do, decide and drop, and why?
         └── sprints/         # PAST  Finished sprints
             └── SPRINT_01.md
 ```
@@ -35,8 +37,12 @@ two, split it.
 - **An existing layout wins.** If the project already has its own folders or a log
   under another name, use those. Do not start a second one, and do not move files
   without asking.
+- **The log lives in `production/` in every project**, with or without a studio
+  template, so it stays in place if a studio is added later. A log that already
+  exists elsewhere (such as `docs/history/DEVLOG.md`) stays there unless the user
+  agrees to move it.
 - **Finished sprint:** when the next one starts, offer to move the old file to
-  `history/sprints/`, so that the one in `docs/` is always the current one. Fix
+  `docs/history/sprints/`, so that the one in `docs/` is always the current one. Fix
   links that pointed to it. Unfinished tasks go to the new sprint or the backlog.
 
 ## Why the past has its own place
@@ -49,7 +55,7 @@ nobody knows which is valid. So when a decision changes something:
 
 Git keeps every old version, but seldom the reason. The log keeps the reason.
 
-## The development log (`docs/history/DEVLOG.md`)
+## The development log (`production/devlog.md`)
 
 Newest entry on top, one per working day, a few lines, in the user's language:
 
@@ -74,7 +80,7 @@ Newest entry on top, one per working day, a few lines, in the user's language:
   log when an old idea comes back ("should we add double jump?"), and say what was
   decided then and why before recommending anything.
 - Over about 300 lines, offer to move past years or months to
-  `history/DEVLOG_<year>.md`.
+  `production/devlog_<year>.md`.
 - **No log yet in a running project:** start with today. Offer once to write one
   short "Before this log" entry from Git; never invent reasons for old decisions.
 
@@ -85,5 +91,6 @@ what changed for the player in a version. Start them at the first public build.
 
 If the project already uses its own planning layout (such as a studio template
 with `project.yaml`), do not create this `docs/` tree — follow the project's
-existing layout. If the optional `godot-game-dev-coach-studio` add-on is
-installed, use its studio document rules.
+existing layout. If it has no log yet, start one in `production/devlog.md`. If the
+optional `godot-game-dev-coach-studio` add-on is installed, use its studio
+document rules.

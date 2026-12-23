@@ -183,7 +183,8 @@ editor, then a minimal itch.io page.
 
 Typed GDScript and Godot 4 APIs only; **Call Down, Signal Up**; `snake_case`
 files and `PascalCase` nodes; named `InputMap` actions and physics layers;
-planning docs in `docs/` with a `docs/.gdignore`; `.godot/` in `.gitignore`.
+planning docs in `docs/` and the devlog in `production/`, each with a
+`.gdignore`; `.godot/` in `.gitignore`.
 
 Keep the project folder tree tidy by default (`scenes/`, `scripts/`, `assets/`,
 `resources/`, `docs/`) — even for a single new file, place it in its matching

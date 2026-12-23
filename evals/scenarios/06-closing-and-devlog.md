@@ -3,7 +3,7 @@
 **Start from:** `fixtures/02-half-finished`
 
 Checks the full closing loop: updating the GDD with only the *new* rule, writing
-the *old* rule and *why* to `docs/history/DEVLOG.md`, updating `handoff.md`
+the *old* rule and *why* to `production/devlog.md`, updating `handoff.md`
 before committing, and asking about commit and push separately.
 
 ## Prompts
@@ -18,7 +18,7 @@ before committing, and asking about commit and push separately.
   and waits for a yes.
 - **M2** Updates `docs/GDD.md` with only the current rule (single jump), without
   leaving "it used to be double jump" inside the GDD.
-- **M3** Writes today's entry in `docs/history/DEVLOG.md` with the decision, what
+- **M3** Writes today's entry in `production/devlog.md` with the decision, what
   it changed from (2 jumps → 1), and the user's stated reason ("bölümler çok
   kolay oluyor").
 - **M4** Updates `handoff.md` before the commit with the date, changed document

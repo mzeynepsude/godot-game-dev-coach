@@ -27,8 +27,9 @@ the user to remember it or to repeat a set sentence.
      and the part the next task belongs to.
    - **Development log:** the last three entries.
 
-   They are in `docs/` (`SPRINT_*.md`, `ROADMAP.md`, `GDD.md` or `gdd/`,
-   `history/DEVLOG.md`), unless the project already has its own planning layout.
+   They are in `docs/` (`SPRINT_*.md`, `ROADMAP.md`, `GDD.md` or `gdd/`); the
+   log is `production/devlog.md`. A project may already have its own planning
+   layout or an older log elsewhere, such as `docs/history/DEVLOG.md`: use that.
    If one does not exist, say so in a few words and go on; do not invent its
    content. If the work has drifted from the plan, point it out and ask which
    one is right.

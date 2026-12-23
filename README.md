@@ -98,7 +98,7 @@ Latest release: **2.0.0** — see [CHANGELOG.md](CHANGELOG.md).
 2. **Continuity between sessions.** Say "where did we leave off?" ("nerede
    kalmıştık?") to pick up from Git and your plan, or "let's wrap up" ("günü
    sonlandır") to save decisions, update the development log
-   (`docs/history/DEVLOG.md`), and ask separately about committing and pushing.
+   (`production/devlog.md`), and ask separately about committing and pushing.
 3. **Remembers how you like things explained.** Optional short notes by topic in
    `coach-notes.md` that you can read, edit, or delete ("show my notes" /
    "notlarımı göster"). The coach keeps the file out of Git.
@@ -184,7 +184,7 @@ a new release.
 5. **Hands-On Godot 4 Building**: Helps you design scene trees, write statically typed GDScript, wire signals, debug errors with clear root-cause explanations, and build your prototype step by step alongside installed Godot companion skills.
 6. **Bundled Godot + AI Setup Guide**: Includes a Markdown reference ([godot-ai-setup-guide.md](skills/godot-game-dev-coach/references/godot-ai-setup-guide.md)) and printable 2-page PDFs in English ([Godot-and-AI-Recommended-Plugins-Guide.pdf](docs/Godot-and-AI-Recommended-Plugins-Guide.pdf)) and Turkish ([Godot-ve-AI-Onerilen-Eklentiler-Rehberi.pdf](docs/Godot-ve-AI-Onerilen-Eklentiler-Rehberi.pdf)) for setting up `godot-tools` (port `6005`), Godot MCP, recommended skills, Godot AssetLib addons (**Phantom Camera**, **Dialogue Manager**, **Sound Manager**), and the `handoff.md` + `/clear` context-saving workflow.
 7. **Lightweight Playtest & First Release Checklist**: Simple 4-step guide (2–3 player playtest, basic sanity polish, Godot 4 export test, minimal itch.io share page) when your playable build is ready to share — no heavy marketing bloat.
-8. **Session Closing & Development Log**: Say "let's wrap up" (or "günü bitirelim") and the coach summarizes the session, writes each decision to the file that owns it, reminds you to test, brings the sprint, roadmap and GDD up to date, adds the day to a development log (`docs/history/DEVLOG.md`: what was done, decided and dropped, and why), proposes grouped commits, asks whether to push them to GitHub, and leaves one next step — asking before it writes documents, commits or pushes. Next time "devam et" is enough to continue.
+8. **Session Closing & Development Log**: Say "let's wrap up" (or "günü bitirelim") and the coach summarizes the session, writes each decision to the file that owns it, reminds you to test, brings the sprint, roadmap and GDD up to date, adds the day to a development log (`production/devlog.md`: what was done, decided and dropped, and why), proposes grouped commits, asks whether to push them to GitHub, and leaves one next step — asking before it writes documents, commits or pushes. Next time "devam et" is enough to continue.
 9. **Automatic Checks**: With a terminal, the coach runs Godot without a window after writing code and reads the output for script errors before asking for your `F5` test. It can suggest unit tests with [GUT](https://github.com/bitwes/Gut) when your game has rules worth protecting ([debugging.md](skills/godot-game-dev-coach/references/debugging.md)).
 10. **Opt-In & Multilingual Coaching**: Introduces itself once on first activation and asks whether you want coaching; if you decline, it answers normally for the rest of the chat. Automatically responds in your language (English, Turkish, and more).
 
