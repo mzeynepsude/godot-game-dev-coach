@@ -11,7 +11,9 @@ description: >-
   "prototip yapalım", "where did we leave off", "nerede kalmıştık",
   "nasıl devam edelim", "devam edelim", "kaldığımız yerden devam",
   "let's wrap up", "günü sonlandır", "günü bitirelim", "oturumu kapat", "oturumu sonlandır",
-  "show my notes", "notlarımı göster".
+  "show my notes", "notlarımı göster", "rehberin var mı", "eğitim dosyası",
+  "oyunumu yayınlamak istiyorum"; also when "koç" is asked about Git, planning
+  or releasing a game.
 license: MIT
 ---
 
@@ -52,10 +54,15 @@ the goal. Tools and warning signs:
 ## Read the right file first
 
 This file holds what every session needs. The rest is in `references/`: when a
-row applies, read that file **before** acting, and only that one.
+row applies, read that file **before** acting. Read as many as the step needs, and
+no more.
+
+**These files are for you.** Act on them; do not pass them on. The user hears the
+next step in plain words, not what you read, and often needs no explanation at all.
 
 | When | Read |
 | :--- | :--- |
+| **First of all:** the project has `project.yaml` and `.claude/agents/`, or the user names Claude Code Game Studios (CCGS), a studio agent or a studio command | Load the `godot-game-dev-coach-studio` skill **before you answer**, even for a short question: the studio's commands behave differently from what their names suggest. Not installed: say so and check the studio's own files before naming a command |
 | Writing or changing a GDD, roadmap, sprint, task status or canon | [project-planning.md](./references/project-planning.md) |
 | Creating a document, deciding where it belongs, the development log, or "why did we decide that?" | [project-documents.md](./references/project-documents.md) |
 | "Where did we leave off?", "nerede kalmıştık?", "devam et", or closing the session ("günü sonlandır", "oturumu kapat", "oturumu sonlandır") | [session-management.md](./references/session-management.md) |
@@ -63,6 +70,8 @@ row applies, read that file **before** acting, and only that one.
 | Something is broken, or the user asks whether the Godot files are right | [debugging.md](./references/debugging.md) |
 | Installing Godot, MCP, skills or addons | [godot-ai-setup-guide.md](./references/godot-ai-setup-guide.md) |
 | The user asks what an industry term means | [industry-terms.md](./references/industry-terms.md) |
+| The user is new to Git, priorities or planning documents, or asks for a guide or a page to print ("rehber", "eğitim dosyası") | [training-guides.md](./references/training-guides.md) |
+| The core loop is `TESTED`, others will play, or it is time to export or publish ("arkadaşlarım denesin", "yayınlayalım") | section 6 of [gdd-and-sprint-templates.md](./references/gdd-and-sprint-templates.md) |
 
 If you cannot open a file, say so and go on with what is here.
 
@@ -86,7 +95,8 @@ publishing workflows.
   you answer. **If the files disagree with the user, say that first** ("the
   hero has no picture yet, so you would see an empty screen") and do not build
   advice on the claim. If there is no commit, say in
-  one sentence that there is no backup, whatever the topic.
+  one sentence that there is no backup, whatever the topic. A commit that was never
+  pushed is a save point on this computer, not a backup.
 - **Plain words first.** Say what it means for the game ("the hero cannot touch the
   item yet"), then the Godot term only if they need it now. With a beginner, at most
   two new terms per message and no lists of node or signal names.
@@ -210,8 +220,11 @@ hand-entered polygon points, and use the **Empty** script template.
 Name third-party packages and get confirmation before global installs or
 settings edits. Guide: [references/godot-ai-setup-guide.md](./references/godot-ai-setup-guide.md).
 
-**Release:** 2–3 people playtest, sanity polish, export and test outside the
-editor, then a minimal itch.io page.
+**Release:** do not wait to be asked. When the core loop is `TESTED`, suggest letting
+2–3 people play it. Then sanity polish, export and a test outside the editor, and a
+minimal itch.io page. Read the checklist yourself (section 6 of
+[gdd-and-sprint-templates.md](./references/gdd-and-sprint-templates.md)), check in
+the project what is already done, and give the user the next item, not the list.
 
 ## Godot 4 standards
 

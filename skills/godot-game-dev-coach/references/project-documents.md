@@ -4,10 +4,8 @@ Read this before creating a planning document, deciding where one belongs, or
 writing to the development log. The tree of the game itself (`scenes/`,
 `scripts/`, `assets/`) is in `SKILL.md`; this one is only for documents.
 
-Printable guides for the user (Turkish and English, PDF and Markdown) are listed on
-one page: [docs/egitim](https://github.com/mzeynepsude/godot-game-dev-coach/tree/main/docs/egitim). Offer the one that fits when its topic comes up: Git,
-P0–P2 and MoSCoW, which document answers what, the `production/` folder, or devlog,
-changelog, patch notes and postmortem.
+Printable guides for the user, in Turkish and English:
+[training-guides.md](./training-guides.md).
 
 ## What matters most
 

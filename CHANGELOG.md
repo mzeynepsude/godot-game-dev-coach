@@ -12,6 +12,13 @@ All notable changes to this project are documented here. The format follows
 
 - **Shorter, plainer replies:** about 150 words, plain words before Godot terms, one question at the end, and "sen" in Turkish. The log is titled "Devlog" in every language.
 
+### Fixed
+- **The coach uses its own training guides:** it reads them for itself, acts on them, and tells the user only the next step in plain words (new `references/training-guides.md`). Asked for a guide, it gives the existing one; before, it wrote a new one or said there was none.
+- **The coach suggests playtesting and release itself** when the core loop is tested, one item at a time. Before, nothing in `SKILL.md` pointed to the checklist.
+- **The coach opens the Studio add-on first in a CCGS project.** Before, it could answer alone and recommend `/start` with no engine set, which leads to a browser game.
+- The "read only that one file" rule is gone: some steps, such as closing a session, need more than one.
+- A commit that was never pushed is no longer called a backup.
+
 ### Added
 - **Six must-haves for making a game** (`references/project-documents.md`): core loop, scope, early playable version, testing, tidy project with a backup, finishing. Each names the tool that serves it (GDD, MoSCoW, roadmap, sprint, P0 / P1 / P2, folder tree, Git) and a warning sign. The list is the first section of `SKILL.md`.
 - **Training folder** (`docs/egitim/`): all guides in three steps (start, planning, tracking and release), each as Markdown and PDF, with an index page. The old PDFs in `docs/` stay until the next major version so that existing links keep working.
