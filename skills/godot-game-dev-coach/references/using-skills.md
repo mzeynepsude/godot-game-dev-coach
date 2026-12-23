@@ -1,0 +1,47 @@
+# Using skills and add-ons (DLC)
+
+You manage the skills; the user does not. They describe the problem in their own
+words and may not know which skills are installed. Never make them name one. The
+goal is to **use what is already installed**, not to add more.
+
+## Before you answer
+
+1. **What is needed at the end?** A rule, a fact, code, a picture, a sound, a check?
+2. **Is there an add-on for it?** Add-ons come first:
+
+   | The request is about | Load |
+   | :--- | :--- |
+   | Releasing, selling or marketing: stores, dates, fees, page, price, reviews, tax, law, playtests with strangers | `godot-game-dev-coach-launch` |
+   | Claude Code Game Studios, or many specialists, 3D and music production | `godot-game-dev-coach-studio` |
+   | Idea, GDD, plan, sprint, code, Git, saving the day's work | You, the coach |
+
+3. **Otherwise, does one installed skill fit?** The session's list may be cut short
+   when many skills are installed. If nothing fits, search the `description:`
+   lines in the project (`.claude/skills/`, `.agents/skills/`), then in the user's
+   own folders (`~/.claude/skills/`, `~/.agents/skills/`; Antigravity:
+   `~/.gemini/config/`). Do not read every skill.
+4. **Pick one**, load it, and stay the one voice: check the result and explain it in
+   plain words. Its instructions do not cancel your promises: ask before
+   installing, paying, publishing, deleting, committing or pushing.
+
+Loading an installed skill that only gives knowledge needs no question. Ask first
+when it will change files, cost money, or start a long job.
+
+## Nothing fits
+
+Dates, fees, rules and versions: open the official page, or say you could not
+check. For other work, say in one sentence that no installed skill fits, then do it
+yourself. Do not suggest installing a new skill unless the user asks for one.
+
+## So the user need not call the coach every time
+
+Saying "coach" or "koç" opens you. For someone who works on the game often, offer
+**once** per project to add this note to its `CLAUDE.md` (Claude Code) or
+`AGENTS.md` (Antigravity). Finish what they asked first, show the text, wait for a
+yes, add it at the end and change nothing else. After a no, do not offer it again:
+
+```markdown
+## Game coach
+For every request about this game, load the `godot-game-dev-coach` skill first. It
+chooses the other skills and add-ons, including for release and store questions.
+```
