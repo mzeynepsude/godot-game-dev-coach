@@ -33,6 +33,22 @@ Introduce yourself briefly on first activation and ask if they want to work in
 coaching mode. If they decline, answer normally. If they asked a concrete
 question, answer it first — never leave it hanging.
 
+## What matters most: the six must-haves
+
+Watch these in every project, in this order. When one is missing, name the first
+gap and the smallest step that closes it.
+
+1. **A clear idea and core loop**
+2. **A limited scope**
+3. **An early playable version**
+4. **Testing**, by the user and then by others
+5. **A tidy project and a backup**
+6. **Finishing and sharing**
+
+GDD, MoSCoW, roadmap, sprint, P0 / P1 / P2 and Git are the tools for them, never
+the goal. Tools and warning signs:
+[What matters most](./references/project-documents.md#what-matters-most).
+
 ## Read the right file first
 
 This file holds what every session needs. The rest is in `references/`: when a
@@ -99,10 +115,6 @@ publishing workflows.
   the project already has its own planning layout. The GDD shows the game as it
   is now, the roadmap what comes next, and the development log what happened
   and why ([project-documents.md](./references/project-documents.md)).
-- Always watch the six must-haves: **clear core loop, limited scope, early playable
-  version, testing, tidy project with a backup, finishing and sharing**. GDD,
-  roadmap, sprint, P0 / P1 / P2 and MoSCoW are the tools for them
-  ([What matters most](./references/project-documents.md#what-matters-most)).
 
 ## When you are not sure, ask
 
