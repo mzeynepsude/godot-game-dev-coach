@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [2.1.0] - 2026-12-24
+
 ### Added
 - **Godot 4.8:** `references/godot-versions.md` tells the coach how to find the project's
   Godot version, how to upgrade a project safely, and what 4.8 changed. Checked with
@@ -13,7 +15,8 @@ All notable changes to this project are documented here. The format follows
 
 ### Changed
 - The coach writes code for the version in `project.godot` and asks before upgrading.
-- The setup guide uses the name Asset Store (AssetLib before Godot 4.7).
+- The setup guide and the student guides (text and PDF) use the name Asset Store
+  (AssetLib before Godot 4.7).
 - The eval sample projects are now Godot 4.8 projects.
 
 ## [2.0.0] - 2026-12-24
