@@ -1,6 +1,6 @@
 # Godot Game Dev Coach
 
-[![Version](https://img.shields.io/badge/version-2.0.0-blue)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-2.1.0-blue)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Godot](https://img.shields.io/badge/Godot-4.x%20(checked%20with%204.8)-478cbf)](https://godotengine.org)
 
@@ -87,7 +87,7 @@ A coach for making a game in Godot 4, for **Google Antigravity** and
 already know Godot, too): it asks questions, suggests the next step, and builds
 the game with you, from the first idea to a playable version.
 
-Latest release: **2.0.0** — see [CHANGELOG.md](CHANGELOG.md).
+Latest release: **2.1.0** — see [CHANGELOG.md](CHANGELOG.md).
 
 ## How it helps
 
@@ -183,7 +183,7 @@ a new release.
 3. **Roadmap & Sprint Planning (`docs/ROADMAP.md` & `docs/SPRINT_01.md`)**: Breaks your game into realistic milestones (Greybox → Vertical Slice → Alpha → Beta) and 1–2 week sprints with 1–3h tasks and playable `F5` Definition of Done checks.
 4. **Narrative & Strict Canon Auditing (`docs/CANON.md` & `docs/canon/`)**: Tags settled lore (`[CANON]`) vs. proposals (`[DRAFT]`), provides Character Sheet, World Rule, and Master Timeline templates ([canon-templates.md](skills/godot-game-dev-coach/references/canon-templates.md)), and runs 4-dimension contradiction audits (Timeline & Geography, Character Continuity, World Rules, Terminology & Naming) with `❌ / ⚠️ / ✅` reports.
 5. **Hands-On Godot 4 Building**: Helps you design scene trees, write statically typed GDScript, wire signals, debug errors with clear root-cause explanations, and build your prototype step by step alongside installed Godot companion skills.
-6. **Bundled Godot + AI Setup Guide**: Includes a Markdown reference ([godot-ai-setup-guide.md](skills/godot-game-dev-coach/references/godot-ai-setup-guide.md)) and printable 2-page PDFs in English ([Godot-and-AI-Recommended-Plugins-Guide.pdf](docs/egitim/1-baslangic/Godot-and-AI-Recommended-Plugins-Guide.pdf)) and Turkish ([Godot-ve-AI-Onerilen-Eklentiler-Rehberi.pdf](docs/egitim/1-baslangic/Godot-ve-AI-Onerilen-Eklentiler-Rehberi.pdf)) for setting up `godot-tools` (port `6005`), Godot MCP, recommended skills, Godot AssetLib addons (**Phantom Camera**, **Dialogue Manager**, **Sound Manager**), and the session note + `/clear` context-saving workflow.
+6. **Bundled Godot + AI Setup Guide**: Includes a Markdown reference ([godot-ai-setup-guide.md](skills/godot-game-dev-coach/references/godot-ai-setup-guide.md)) and printable 2-page PDFs in English ([Godot-and-AI-Recommended-Plugins-Guide.pdf](docs/egitim/1-baslangic/Godot-and-AI-Recommended-Plugins-Guide.pdf)) and Turkish ([Godot-ve-AI-Onerilen-Eklentiler-Rehberi.pdf](docs/egitim/1-baslangic/Godot-ve-AI-Onerilen-Eklentiler-Rehberi.pdf)) for setting up `godot-tools` (port `6005`), Godot MCP, recommended skills, Godot Asset Store addons (**Phantom Camera**, **Dialogue Manager**, **Sound Manager**), and the session note + `/clear` context-saving workflow.
 7. **Lightweight Playtest & First Release Checklist**: Simple 4-step guide (playtest with about five people, basic sanity polish, Godot 4 export test, minimal itch.io share page) when your playable build is ready to share — no heavy marketing bloat.
 8. **Session Closing & Development Log**: Say "let's wrap up" (or "günü bitirelim") and the coach summarizes the session, writes each decision to the file that owns it, reminds you to test, brings the sprint, roadmap and GDD up to date, adds the day to a development log (`production/devlog.md`: what was done, decided and dropped, and why), commits the work on its own branch, pushes it and opens a pull request if the project is on GitHub, and leaves one next step — asking before it writes documents and before it merges into the main project. Next time "devam et" is enough to continue.
 9. **Automatic Checks**: With a terminal, the coach runs Godot without a window after writing code and reads the output for script errors before asking for your `F5` test. It can suggest unit tests with [GUT](https://github.com/bitwes/Gut) when your game has rules worth protecting ([debugging.md](skills/godot-game-dev-coach/references/debugging.md)).

@@ -86,9 +86,9 @@ agy plugin install https://github.com/mzeynepsude/godot-game-dev-coach
 | **vscode-pdf** (IDE Extension) | `tomoki1207.pdf` — Read GDDs, course PDFs, and reference guides inside Antigravity IDE / VS Code. |
 | **codebase-memory-mcp** (Optional • Advanced) | Indexes large codebases (150+ languages including GDScript) into a local SQLite knowledge graph, dramatically reducing token usage. |
 
-## 3. Essential In-Godot Addons (AssetLib — Per Project)
+## 3. Essential In-Godot Addons (Asset Store — Per Project)
 
-Install these inside each Godot project via **AssetLib** into `addons/`, then enable them under `Project → Project Settings → Plugins`:
+Install these inside each Godot project via the **Asset Store** tab (AssetLib before Godot 4.7) into `addons/`, then enable them under `Project → Project Settings → Plugins`:
 
 | Addon | What it does |
 | --- | --- |

@@ -84,9 +84,9 @@ agy plugin install https://github.com/mzeynepsude/godot-game-dev-coach
 | **vscode-pdf** (IDE Eklentisi) | `tomoki1207.pdf` — Eğitim PDF'lerini, GDD ve rehber dokümanlarını tarayıcıya geçmeden doğrudan Antigravity IDE / VS Code içinde açıp okumanı sağlar. |
 | **codebase-memory-mcp** (İsteğe Bağlı • İleri) | Proje büyüdüğünde dosyaları tek tek okumak yerine yerel SQLite bilgi grafiğine çevirir (GDScript dahil 150+ dil, ücretsiz, API anahtarı yok). Büyük projelerde token harcamasını ciddi oranda düşürür. |
 
-## 3. Godot İçi Temel Eklentiler (AssetLib — Proje Bazlı)
+## 3. Godot İçi Temel Eklentiler (Asset Store — Proje Bazlı)
 
-Bu eklentiler bilgisayara değil, proje açtıktan sonra Godot içindeki **AssetLib**'den ilgili projenin `addons/` klasörüne kurulur ve `Project → Project Settings → Plugins` altından **Enable** edilir:
+Bu eklentiler bilgisayara değil, proje açtıktan sonra Godot içindeki **Asset Store** sekmesinden (4.7'den önceki adı AssetLib) ilgili projenin `addons/` klasörüne kurulur ve `Project → Project Settings → Plugins` altından **Enable** edilir:
 
 | Eklenti | Ne işe yarar? |
 | --- | --- |

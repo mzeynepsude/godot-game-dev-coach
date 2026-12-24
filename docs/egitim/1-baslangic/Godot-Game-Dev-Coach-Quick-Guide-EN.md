@@ -13,7 +13,7 @@
 | **Mode 3:** Narrative & Canon Audit | Separates `[CANON]` from `[DRAFT]`, creates character/world sheets, and runs **4-dimension contradiction audits** (❌ / ⚠️ / ✅). | _"Audit this new dialogue scene against my existing lore files."_ |
 | **Mode 4:** Hands-On Godot 4 Building | Builds one slice at a time with clean folder/naming conventions (`snake_case` / `PascalCase`), typed GDScript, **F5** checks, and a **Git** safety net. | _"Let's build the player movement scene from Sprint 1 step by step."_ |
 | **Mode 5:** Debugging & Session Note | Explains root causes while fixing bugs, reviews sprint progress, and writes a short session note (`active.md`) to reset long chats cleanly. | _"My jump script throws an error — explain why and help me fix it."_ |
-| **Mode 6:** Godot + AI Setup & Update | Installs missing Node.js/Git, `godot-tools` (port `6005`), Godot MCP, 7 core Godot 4 skills, and AssetLib addons; updates itself on request. | _"Set up my Godot 4 + AI tools" / "Update the coach plugin."_ |
+| **Mode 6:** Godot + AI Setup & Update | Installs missing Node.js/Git, `godot-tools` (port `6005`), Godot MCP, 7 core Godot 4 skills, and Asset Store addons; updates itself on request. | _"Set up my Godot 4 + AI tools" / "Update the coach plugin."_ |
 | **Mode 7:** Playtest & First Release | Lightweight 4-step checklist when your build is playable: playtest with about five people, basic sanity polish, Godot 4 export test, and minimal **itch.io** share page. | _"My prototype is playable — how do I export and share it on itch.io?"_ |
 
 **Install and update (Antigravity):** install or pull the latest version in one command:
