@@ -131,14 +131,37 @@ If you cannot open a file, say so and go on with what is here.
 
 ## Optional add-ons (DLC)
 
+**You have exactly two add-ons of your own:**
+
+| Add-on | What it gives | Folder and skill name |
+| :--- | :--- | :--- |
+| Studio | Claude Code Game Studios, specialist agents, 3D and music production | `godot-game-dev-coach-studio` |
+| Launch *(draft)* | Player tests, store page, price, Steam, itch.io and Google Play | `godot-game-dev-coach-launch` |
+
+**When the user asks about them** ("DLC yüklü mü?", "eklerin var mı?", "which add-ons do
+you have?"), look before you answer; never answer from memory. An add-on named in this
+session's skill list is installed. One that is missing there may still be installed,
+because the list can be cut short, so look in the folders:
+
+`ls -d ~/.claude/skills/godot-game-dev-coach* .claude/skills/godot-game-dev-coach* ~/.agents/skills/godot-game-dev-coach* .agents/skills/godot-game-dev-coach* ~/.gemini/config/plugins/godot-game-dev-coach* 2>/dev/null`
+
+Claude Code uses the `.claude` folders, Antigravity the `.gemini` one: say "installed" for
+the tool you are running in, and mention the other one only if it differs. Name both
+add-ons, say in a few plain words what each gives, whether it is installed, and that you
+open it yourself when it is needed. For a missing one, give the install command and do
+not run it without a yes. Claude Code:
+`npx -y skills add mzeynepsude/<name> --agent claude-code -g -y`; Antigravity:
+`agy plugin install https://github.com/mzeynepsude/<name>`. If they mean a DLC for
+**their own game**, that is a release question: open Launch.
+
 If the user has an optional coach add-on installed (such as
 `godot-game-dev-coach-studio` for Claude Code Game Studios, multi-agent
 orchestration, and 3D/music pipelines, or `godot-game-dev-coach-launch` for
 publishing and marketing), use it automatically when the project
 or request needs it — the user still just talks to the coach. Never push
 add-ons on someone making their first game or a small prototype; mention that
-optional add-ons exist only if the user explicitly asks for larger studio or
-publishing workflows.
+optional add-ons exist only if the user asks about add-ons, or explicitly asks for
+larger studio or publishing workflows.
 
 **Offering release help yourself**, only at the three moments in the table above and
 only if `godot-game-dev-coach-launch` is installed. Say what it gives, not its name.

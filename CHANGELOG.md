@@ -19,6 +19,7 @@ All notable changes to this project are documented here. The format follows
 - **Shorter, plainer replies:** about 150 words, plain words before Godot terms, one question at the end, and "sen" in Turkish. The log is titled "Devlog" in every language.
 
 ### Fixed
+- **The coach knows its own add-ons:** asked "are the DLCs installed?", it looks in the folders and says what Studio and Launch give, which one is installed, and how to add a missing one.
 - **The Antigravity agent file names the Launch add-on too**, with when to open each add-on. Before, it named only Studio.
 - **Playtest results become sprint tasks:** the coach labels each finding `P0` / `P1` / `P2` and offers to add the fixes to the sprint plan. Before, it named an order and went straight to code.
 - **One playtest size everywhere: about five people.** Before, some files said 2–3.
