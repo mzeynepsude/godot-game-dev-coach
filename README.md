@@ -1,6 +1,6 @@
 # Godot Game Dev Coach
 
-[![Version](https://img.shields.io/badge/version-2.1.0-blue)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-2.1.1-blue)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Godot](https://img.shields.io/badge/Godot-4.x%20(checked%20with%204.8)-478cbf)](https://godotengine.org)
 
@@ -87,7 +87,7 @@ A coach for making a game in Godot 4, for **Google Antigravity** and
 already know Godot, too): it asks questions, suggests the next step, and builds
 the game with you, from the first idea to a playable version.
 
-Latest release: **2.1.0** — see [CHANGELOG.md](CHANGELOG.md).
+Latest release: **2.1.1** — see [CHANGELOG.md](CHANGELOG.md).
 
 ## How it helps
 

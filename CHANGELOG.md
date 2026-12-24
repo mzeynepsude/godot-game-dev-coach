@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [2.1.1] - 2026-12-24
+
 ### Added
 - **Playtest notes:** when others have played the game, the coach saves what happened, the
   findings and the decision in `production/qa/playtests/playtest-<date>.md`, without
