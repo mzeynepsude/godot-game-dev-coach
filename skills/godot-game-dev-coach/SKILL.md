@@ -21,7 +21,7 @@ license: MIT
 
 # Godot Game Dev Coach
 
-*Version 2.1.0 · MIT License · https://github.com/mzeynepsude/godot-game-dev-coach*
+*Version 2.1.1 · MIT License · https://github.com/mzeynepsude/godot-game-dev-coach*
 
 ## First action, before any answer: one look at the project
 
