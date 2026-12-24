@@ -6,6 +6,11 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Fixed
+- **Upgrading an old project:** the coach now explains the new `.uid` files and has them
+  committed, and checks that `project.godot` really names the new version. A trial with a
+  Godot 4.3 project showed both gaps.
+
 ## [2.1.1] - 2026-12-24
 
 ### Added

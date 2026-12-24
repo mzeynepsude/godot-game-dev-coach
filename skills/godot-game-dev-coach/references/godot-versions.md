@@ -24,9 +24,20 @@ the official guide:
 
 1. Git checkpoint, then close the old editor.
 2. Update the addons to versions that support 4.8. If one does not, tell the user.
-3. Open the project in 4.8, then run the automatic checks in
+3. Ask the user to open the project from Godot 4.8's **Project Manager** and choose
+   **Convert project.godot**. Then look at `config/features`: it must say `"4.8"`. The
+   automatic checks run an old project without changing that line, so a clean check does
+   not mean that the project is upgraded.
+4. Run the automatic checks in
    [debugging.md](./debugging.md) and compare the output with the list below.
-4. Ask the user to play it once with `F5`, then commit the upgrade on its own.
+5. Ask the user to play it once with `F5`, then commit the upgrade on its own, together
+   with the new `.uid` files.
+
+**New `.uid` files** (`player.gd.uid`) appear next to scripts and shaders when a project
+comes from 4.3 or older. They are not rubbish: Godot uses them to find a file after it is
+moved. Tell the user before they appear, commit them, and never put `*.uid` in
+`.gitignore`. A script moved or deleted outside Godot takes its `.uid` file with it.
+[Godot's explanation](https://godotengine.org/article/uid-changes-coming-to-godot-4-4/).
 
 Coming from 4.6 or older, read every guide in between, one version at a time:
 <https://docs.godotengine.org/en/4.8/tutorials/migrating/index.html>.
