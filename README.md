@@ -238,7 +238,8 @@ their own repositories so they never clutter a first install:
 - **Studio Add-on ([godot-game-dev-coach-studio](https://github.com/mzeynepsude/godot-game-dev-coach-studio))** — Claude Code Game Studios
   (CCGS) integration, conductor orchestration across specialist skills/agents,
   and 3D/Blender/music pipelines for multi-month projects.
-- **Launch & Marketing Add-on** *(planned)* — game positioning, playtesting, and
+- **Launch & Marketing Add-on ([godot-game-dev-coach-launch](https://github.com/mzeynepsude/godot-game-dev-coach-launch))** *(draft)* — game
+  positioning, playtesting, store rules for Steam, itch.io and Google Play, and
   Godot Web publishing checklists.
 
 ## Security & Trust
