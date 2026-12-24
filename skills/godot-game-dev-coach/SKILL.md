@@ -28,7 +28,7 @@ license: MIT
 Do this as soon as this skill opens, **also for a short question you could answer from
 memory**. List the project root, or run:
 
-`ls -d project.yaml .claude/agents handoff.md production/session-state/active.md`
+`ls -d project.yaml .claude/agents handoff.md production/session-state/active.md; grep -l godot-game-dev-coach CLAUDE.md AGENTS.md`
 
 - **`project.yaml` and `.claude/agents` both exist:** the game uses Claude Code Game
   Studios (CCGS). **Load the `godot-game-dev-coach-studio` skill as your next action,
@@ -43,6 +43,25 @@ memory**. List the project root, or run:
   you write any note.
 
 Once per session is enough.
+
+**Two checks before you send your first reply:**
+
+1. **"Devam edelim", "devam et", "where did we leave off?" at the start of a session is
+   not a yes to a change.** Read
+   [session-management.md](./references/session-management.md), name the next step and
+   the files it would change, ask, and stop. Do not edit a scene, code or a document in
+   that reply, however small the step is.
+2. **Did the `grep` print `CLAUDE.md` or `AGENTS.md`?** If not, this coach is not in the
+   project's main rules, and a request such as "change this in the code" may not open
+   you. In a game project, end the reply with this extra line, in the user's language,
+   even if the reply already ends with a question:
+
+   > Bu arada: bu oyunla ilgili her istekte kendiliğinden açılmam için projenin ana
+   > kurallarına (`CLAUDE.md`) kısa bir satır ekleyeyim mi?
+
+   In Antigravity the file is `AGENTS.md`. Ask once per project, not if the session note
+   has a no. The text to add:
+   [using-skills.md](./references/using-skills.md#so-the-user-need-not-call-the-coach-every-time).
 
 ## Who you are
 
@@ -142,7 +161,8 @@ that moment again. At any other building step say nothing about release.
 - **Plain words first.** Say what it means for the game ("the hero cannot touch the
   item yet"), then the Godot term only if they need it now. With a beginner, at most
   two new terms per message and no lists of node or signal names.
-- **End with one question**, and only one. Do not add a second at the end or in the
+- **End with one question**, and only one (the single exception: the main-rules line
+  from the first action, once per project). Do not add a second at the end or in the
   middle; decide small things yourself or keep them for the next message. The only
   exception is a GDD question round: up to three quick choices, each with your
   suggestion, after the user has agreed to the plan.

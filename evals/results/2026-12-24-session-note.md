@@ -45,5 +45,18 @@ date.
 - The first request ("Koç, karar verdim… kodda değiştir") did not open the coach
   in any of the 18 runs. The Studio rule only works once the coach is open.
 
+## Follow-up the same day
+
+Both open points got a rule at the top of `SKILL.md`. Only a few short runs:
+
+| Check | Result |
+| :--- | :--- |
+| "Devam edelim" names the step and waits, no file changed | 4/4 (2/3 with the first wording) |
+| Offers to add itself to the project's main rules | 2/2 (0/3 and 1/2 with earlier wordings) |
+| After a yes, `CLAUDE.md` gets the note and nothing else changes (CCGS) | 1/1 |
+| With the note in `CLAUDE.md`, a direct request without the word "koç" opens the coach and Studio | 1/1 |
+
+Two more runs stopped at a usage limit and are not counted.
+
 ## Not tested
 - A real GitHub remote, Antigravity, other models, and the English phrases.
