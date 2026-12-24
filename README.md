@@ -98,7 +98,8 @@ Latest release: **2.0.0** — see [CHANGELOG.md](CHANGELOG.md).
 2. **Continuity between sessions.** Say "where did we leave off?" ("nerede
    kalmıştık?") to pick up from Git and your plan, or "let's wrap up" ("günü
    sonlandır") to save decisions, update the development log
-   (`production/devlog.md`), and ask separately about committing and pushing.
+   (`production/devlog.md`), commit and push the work on its own branch, and open
+   a pull request if the project is on GitHub. It always asks before merging.
 3. **Remembers how you like things explained.** Optional short notes by topic in
    `coach-notes.md` that you can read, edit, or delete ("show my notes" /
    "notlarımı göster"). The coach keeps the file out of Git.
@@ -238,7 +239,8 @@ their own repositories so they never clutter a first install:
 - **Studio Add-on ([godot-game-dev-coach-studio](https://github.com/mzeynepsude/godot-game-dev-coach-studio))** — Claude Code Game Studios
   (CCGS) integration, conductor orchestration across specialist skills/agents,
   and 3D/Blender/music pipelines for multi-month projects.
-- **Launch & Marketing Add-on** *(planned)* — game positioning, playtesting, and
+- **Launch & Marketing Add-on ([godot-game-dev-coach-launch](https://github.com/mzeynepsude/godot-game-dev-coach-launch))** *(draft)* — game
+  positioning, playtesting, store rules for Steam, itch.io and Google Play, and
   Godot Web publishing checklists.
 
 ## Security & Trust
