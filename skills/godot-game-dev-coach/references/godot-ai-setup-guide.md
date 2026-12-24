@@ -41,7 +41,7 @@ Install **only** the curated Godot + AI stack below. Do not install unrelated pl
 
 Do this **before** any AI tooling:
 
-- Confirm Godot 4 (Standard) is installed: run `godot --version`, or try opening the editor.
+- Confirm Godot 4 (Standard) is installed: run `godot --version`, or try opening the editor. For a new project use the latest stable version (checked with 4.8); for an existing one read [godot-versions.md](./godot-versions.md) before updating.
 - If missing, download the Standard edition from <https://godotengine.org/download/> (Steam: <https://store.steampowered.com/app/404790/Godot_Engine/>, Epic: <https://store.epicgames.com/p/godot-engine>). On Windows, `winget install Godot.Godot` also works.
 - Launch Godot → **New Project** → name it (e.g. `MyFirstGame`) → **Create & Edit**.
 - Open the same project folder in the IDE (`File → Open Folder`).
@@ -75,7 +75,7 @@ Name each third-party repository so the user can review and choose which skills 
 The user can install any chosen skill interactively with `npx skills add <owner/repo> --skill <name> -g` (and add `--agent claude-code` if syncing to Claude Code).
 
 ### 5. Project-Specific Godot Addons & Optional Tools
-- If the workspace contains a `project.godot` file, offer to help install recommended AssetLib addons into `addons/` (then enable via `Project → Project Settings → Plugins → Enable`):
+- If the workspace contains a `project.godot` file, offer to help install recommended addons from the **Asset Store** tab (called AssetLib before Godot 4.7) into `addons/`, in a version that supports the project's Godot (then enable via `Project → Project Settings → Plugins → Enable`):
   - **Phantom Camera** — Smooth character follow, zoom, camera transitions, and screen shake.
   - **Dialogue Manager** — NPC conversations and branching dialogue systems.
   - **Sound Manager** — Manage music and SFX cleanly with one-line GDScript calls.

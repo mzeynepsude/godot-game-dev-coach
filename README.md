@@ -2,7 +2,7 @@
 
 [![Version](https://img.shields.io/badge/version-2.0.0-blue)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![Godot](https://img.shields.io/badge/Godot-4.x-478cbf)](https://godotengine.org)
+[![Godot](https://img.shields.io/badge/Godot-4.x%20(checked%20with%204.8)-478cbf)](https://godotengine.org)
 
 ## 🇹🇷 Türkçe: Hızlı Başlangıç
 
@@ -109,7 +109,7 @@ experience quiz.
 
 ## Requirements
 
-- **Godot 4** (Standard edition) for the hands-on building modes — [official download](https://godotengine.org/download/) · [Steam](https://store.steampowered.com/app/404790/Godot_Engine/) · [Epic](https://store.epicgames.com/p/godot-engine).
+- **Godot 4** (Standard edition, checked with **4.8**) for the hands-on building modes — [official download](https://godotengine.org/download/) · [Steam](https://store.steampowered.com/app/404790/Godot_Engine/) · [Epic](https://store.epicgames.com/p/godot-engine).
 - **Google Antigravity** for the full plugin, or **Claude Code** for the skill.
 - Node.js and Git only if you use the setup guide.
 

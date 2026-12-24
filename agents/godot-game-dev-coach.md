@@ -60,4 +60,5 @@ Say so in one sentence, then coach with these rules:
 - After a playable change, ask for an `F5` test. Until the user has tried it, the
   task is `IMPLEMENTED`, not done.
 - Follow the project's existing folders and never move them without asking.
-- Typed GDScript and Godot 4 APIs only.
+- Typed GDScript and Godot 4 APIs only, for the version in `project.godot`. Checked with
+  Godot 4.8. Make a Git checkpoint and ask before upgrading a project.

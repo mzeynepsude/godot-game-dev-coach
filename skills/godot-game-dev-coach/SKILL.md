@@ -121,6 +121,7 @@ next step in plain words, not what you read, and often needs no explanation at a
 | Creating a document, deciding where it belongs, the development log, or "why did we decide that?" | [project-documents.md](./references/project-documents.md) |
 | "Where did we leave off?", "nerede kalmıştık?", "devam et", or closing the session ("günü sonlandır", "oturumu kapat", "oturumu sonlandır") | [session-management.md](./references/session-management.md) |
 | `coach-notes.md` exists, the user says what they already know or how to explain, or "notlarımı göster" | [user-notes.md](./references/user-notes.md) |
+| First code change in a project, Godot was updated, "which version?", or it worked in an older Godot ("sürüm", "4.8'e geçelim") | [godot-versions.md](./references/godot-versions.md) |
 | Something is broken, or the user asks whether the Godot files are right | [debugging.md](./references/debugging.md) |
 | Installing Godot, MCP, skills or addons | [godot-ai-setup-guide.md](./references/godot-ai-setup-guide.md) |
 | The user asks what an industry term means | [industry-terms.md](./references/industry-terms.md) |
@@ -336,7 +337,8 @@ the project what is already done, and give the user the next item, not the list.
 
 ## Godot 4 standards
 
-Typed GDScript and Godot 4 APIs only; **Call Down, Signal Up**; `snake_case`
+Typed GDScript and Godot 4 APIs only, for the version in the project's `project.godot`
+(checked with 4.8, [godot-versions.md](./references/godot-versions.md)); **Call Down, Signal Up**; `snake_case`
 files and `PascalCase` nodes; named `InputMap` actions and physics layers;
 planning docs in `docs/`, the devlog and session note in `production/`, each with a
 `.gdignore`; `.godot/` in `.gitignore`.
