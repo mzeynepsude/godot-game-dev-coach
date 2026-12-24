@@ -1,4 +1,4 @@
-# GDD, Roadmap, Sprint & Handoff Templates
+# GDD, Roadmap, Sprint & Release Templates
 
 Use these templates inside `docs/` (alongside an empty `docs/.gdignore` file so Godot's FileSystem panel stays uncluttered) so every game project starts organized, realistic, and easy to build in Godot 4.
 
@@ -115,20 +115,10 @@ Status: `TODO → IN PROGRESS → IMPLEMENTED (not tried yet) → TESTED → DON
 
 ---
 
-## 5. Long-Session Continuity (`handoff.md`)
+## 5. Session note (`production/session-state/active.md`)
 
-```markdown
-# Session Handoff
-
-**Last closed:** <date> · **Sprint / milestone:** <current ones>
-
-1. **Goal:** <What we are trying to accomplish right now>
-2. **Current Status:** <What is working, what is in progress, what is not tested, what waits for a decision>
-3. **Relevant Files:** <Exact paths to key `.tscn`, `.gd`, `docs/` files>
-4. **Changes Made:** <Summary of completed edits, and which documents were updated (sprint, roadmap, GDD…)>
-5. **What Didn't Work & Why:** <Dead ends or bugs to avoid repeating>
-6. **Next Step:** <The exact single next task to resume with>
-```
+The template and its rules are in
+[session-management.md](./session-management.md#the-session-note).
 
 ---
 

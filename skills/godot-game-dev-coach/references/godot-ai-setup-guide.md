@@ -124,10 +124,10 @@ The user can install any chosen skill interactively with `npx skills add <owner/
 
 ---
 
-## Golden Tip: Preserving Context in Long Sessions (`handoff.md` + `/clear`)
+## Golden Tip: Preserving Context in Long Sessions (session note + `/clear`)
 
 When a conversation gets long and AI starts losing context (or to save tokens):
-1. Ask the AI to write these 6 items into `handoff.md`:
+1. Ask the AI to write these 6 items into `production/session-state/active.md`:
    1. **Goal**
    2. **Current status**
    3. **Relevant files**
@@ -135,4 +135,4 @@ When a conversation gets long and AI starts losing context (or to save tokens):
    5. **What didn't work and why**
    6. **Next step**
 2. Run `/clear` (or open a new chat) and send:
-   > *"Read `handoff.md`, inspect the current files, and continue from the next step."*
+   > *"Read `production/session-state/active.md`, inspect the current files, and continue from the next step."*

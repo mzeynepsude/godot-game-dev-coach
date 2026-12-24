@@ -25,7 +25,7 @@ Past, now and next: which information goes in which document?
 
 | Time | Where | What it holds |
 | --- | --- | --- |
-| **Now** | `handoff.md` | Where did we stop? |
+| **Now** | `production/session-state/active.md` | Where did we stop? |
 | **Now** | `docs/GDD.md` | The rules of the game today |
 | **Now** | `docs/SPRINT_02.md` | This week's work |
 | **Next** | `docs/ROADMAP.md` | Coming stages |

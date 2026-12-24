@@ -9,7 +9,7 @@ belongs to the user**: they can see all of it and change any line at any time.
 
 ## The file
 
-`coach-notes.md` in the project root, next to `handoff.md`, with no hidden copy
+`coach-notes.md` in the project root, with no hidden copy
 anywhere else. Write it in the user's language, at most about 10 lines of notes:
 
 ```markdown

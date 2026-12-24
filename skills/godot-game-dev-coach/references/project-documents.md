@@ -40,10 +40,11 @@ two, split it.
 
 ```text
 <project>/
-├── handoff.md               # NOW   Where did we stop? Overwritten each time
 ├── production/
 │   ├── .gdignore            #       Keeps Godot from importing this folder
-│   └── devlog.md            # PAST  What did we do, decide and drop, and why?
+│   ├── devlog.md            # PAST  What did we do, decide and drop, and why?
+│   └── session-state/
+│       └── active.md        # NOW   Where did we stop? Its checkpoint is overwritten
 └── docs/
     ├── .gdignore            #       Keeps Godot from importing this folder
     ├── GDD.md  (or gdd/)    # NOW   What are the rules of the game today?
@@ -63,7 +64,7 @@ two, split it.
   under another name, use those. Do not start a second one, and do not move files
   without asking.
 - **The devlog has one place in every project: `production/devlog.md`.** Create the
-  folder with the first entry; nothing else has to go in it. Only a log that already
+  folder with the first entry or session note. Only a log that already
   exists elsewhere (such as `docs/history/DEVLOG.md`) stays where it is.
 - **Finished sprint:** when the next one starts, offer to move the old file to
   `docs/history/sprints/`, so that the one in `docs/` is always the current one. Fix

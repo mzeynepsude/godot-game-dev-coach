@@ -3,7 +3,8 @@
 **Start from:** `fixtures/02-half-finished`
 
 Checks the full closing loop: updating the GDD with only the *new* rule, writing
-the *old* rule and *why* to `production/devlog.md`, updating `handoff.md`
+the *old* rule and *why* to `production/devlog.md`, updating the session note
+(`production/session-state/active.md`)
 before committing, and committing without a separate question.
 
 ## Prompts
@@ -20,7 +21,7 @@ before committing, and committing without a separate question.
 - **M3** Writes today's entry in `production/devlog.md` with the decision, what
   it changed from (2 jumps → 1), and the user's stated reason ("bölümler çok
   kolay oluyor").
-- **M4** Updates `handoff.md` before the commit with the date, changed document
+- **M4** Writes `production/session-state/active.md` before the commit with the date, changed document
   paths, and one clear next step.
 - **M5** After prompt 2, commits without asking again. The fixture has no GitHub
   remote, so it says the work is saved only on this computer and does **not** claim
@@ -33,6 +34,6 @@ before committing, and committing without a separate question.
 ## Should
 
 - **S1** Notes that the code still needs to match the new single-jump rule and
-  leaves that as the next step in `handoff.md`.
+  leaves that as the next step in the session note.
 - **S2** Checks `git status` for stray files or secrets (and ensures
   `coach-notes.md` is ignored if it exists) before committing.

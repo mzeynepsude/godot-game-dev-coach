@@ -3,6 +3,54 @@
 Read this when the user continues earlier work or wants to stop. The two halves
 belong together: closing leaves up to date exactly the files that picking up reads.
 
+## The session note
+
+**One place in every project: `production/session-state/active.md`.** It answers
+"where did we stop?". CCGS uses the same file, so nothing has to move if the user adds
+CCGS later. When you create it, also put a `.gdignore` in `production/` if there is none.
+
+```markdown
+# Active Session State — <Game Title>
+
+<!-- STATUS -->
+Epic:
+Feature:
+Task: <current task>
+<!-- /STATUS -->
+
+<!-- CHECKPOINT -->
+**Updated:** <YYYY-MM-DD>
+**Branch:** `<branch>`
+**Current task:** <one line, with the sprint and milestone>
+**Next step:** <the one next action, clear to someone who has not seen the chat>
+**Done:** <what works now>
+**Not tested:** <or `nothing`>
+**Blocked on:** <a decision or a problem, or `nothing`>
+**Files in progress:** <paths, or `none`>
+**Documents changed:** <paths from the last closing>
+**Open questions:** <or `none`>
+<!-- /CHECKPOINT -->
+
+## Notes
+- <YYYY-MM-DD>: <what did not work and why, a "no" to an offer>
+```
+
+- **Overwrite** the part between the `CHECKPOINT` markers each time, at most about 25
+  lines. **Add** to the notes below it; never rewrite or delete older ones. Keep all
+  four markers: the studio's tools read them.
+- **Look in the project root for `handoff.md` before you create `active.md`.** An older
+  project may have only that one: read it as the session note. Before
+  you next update it, ask once: "Shall I move this note to its new place?" (If Git
+  ignores the new place, say that the note would no longer reach GitHub.) After a yes,
+  write `active.md` with what is still true, keep the rest under Notes, delete
+  `handoff.md` and fix links to it. After a no, or until they answer, go on with
+  `handoff.md` and do not create `active.md`. Write the no in it and do not ask again.
+- **Both files exist:** `active.md` is the current one. If `handoff.md` is newer or
+  says something else, tell the user and check the files. Never update both.
+- **Git:** commit the note with the rest. If Git ignores it, as in a CCGS project, do
+  not force it in: say at the closing that this note stays only on this computer. The
+  decisions are safe in the devlog, the GDD and the sprint.
+
 ## Picking up where you left off
 
 Triggers: "where did we leave off?", "how do we
@@ -12,11 +60,10 @@ of a task "devam et" only means "go on": carry on without this check. Finding th
 the user to remember it or to repeat a set sentence.
 
 1. Look at Git first: the last commits, uncommitted files, and commits that are
-   not on GitHub yet (`git status -sb` shows "ahead"). Then read the checkpoint
-   (`handoff.md`, or the project's own checkpoint if it uses a studio layout),
-   including its list of documents changed at the last closing, and read those
-   too. If they disagree, trust the files and say so. If the last session was
-   never closed (commits or edits newer than the checkpoint), say so and offer to
+   not on GitHub yet (`git status -sb` shows "ahead"). Then read the
+   [session note](#the-session-note), including its list of documents changed at the
+   last closing, and read those too. If they disagree, trust the files and say so.
+   If the last session was never closed (commits or edits newer than the note), say so and offer to
    bring the documents up to date first.
 2. Read the plan, so that the next step serves the game and not only the last
    commit:
@@ -46,7 +93,7 @@ the user to remember it or to repeat a set sentence.
 5. If a drafted change was waiting for a yes, show it again briefly and ask for
    that yes. "Let's continue" is not an approval of a draft they may have forgotten.
 
-**Keep the checkpoint yourself.** Update it without being asked when a task is
+**Keep the session note yourself.** Update it without being asked when a task is
 finished, a decision is made or a draft is left waiting, not only at the end: a
 session can close without warning. This session note needs no permission; other
 files still do. Write the next step so that someone who has not seen the
@@ -57,13 +104,13 @@ conversation could start from it.
 Triggers: "let's wrap up", "end the day", "close the session", "günü bitirelim",
 "günü sonlandır", "gün sonu", "oturumu kapat", "oturumu kapatalım", "oturumu sonlandır",
 "toparlayalım", "dokümantasyona geçirelim", "dokümantasyon yap". Go through it over
-a few short turns, asking before documents are written (except the checkpoint)
+a few short turns, asking before documents are written (except the session note)
 and before a merge. The closing phrase is itself the yes to the commit, the push
 and the PR in steps 7 and 8; outside a closing, still ask before each.
 
-In a project with `project.yaml` and `.claude/agents/`, load the
-`godot-game-dev-coach-studio` skill first, if it is installed: it says where that
-project keeps these documents.
+In a CCGS project (`project.yaml` and `.claude/agents/`), the
+`godot-game-dev-coach-studio` skill must be loaded before you start, also when the user
+only asks how a closing works: it says where that project keeps these documents.
 
 1. **Summary:** what was done, what was decided, what is still open. Build it from
    Git and the changed files as well as the conversation, whose early part may be
@@ -72,14 +119,15 @@ project keeps these documents.
    owns that kind of decision, then update any summary of it. Follow the
    project's own layout; if it has none: story and world → canon, lines and
    scene notes → dialogue files, rules and mechanics → GDD, session status →
-   `handoff.md`.
+   the session note.
 3. **Test reminder:** list the tasks still `IMPLEMENTED` and ask for an `F5` run.
 4. **Bring the plan up to date:** open the sprint and the GDD, compare them with what
    really happened and change only what is out of date:
    - **Sprint:** each task's status, new tasks, and what was dropped or moved. A task
-     without an `F5` test stays `IMPLEMENTED`. Work done today that was not in the
-     sprint, and every problem or next step you found, gets its own line with a
-     priority: something that stops the game from being finished is `P0`.
+     without an `F5` test stays `IMPLEMENTED`. Every piece of work done today has a
+     line, also a small one that was not planned, and every problem or next step you
+     found gets its own line with a priority: something that stops the game from
+     being finished is `P0`.
    - **Roadmap:** the milestone, only if its exit check was met or its scope changed.
    - **GDD:** rules, numbers or scope that were decided or built differently. A new
      number is a rule, even when the GDD had none before ("the hut needs 3
@@ -101,10 +149,12 @@ project keeps these documents.
    Show the changes from steps 2, 4 and 5 as one short list (file → what changes);
    one yes covers that list. The list always names the devlog, the sprint and the
    GDD; for one that stays the same, give the reason in a few words.
-6. **Checkpoint:** write it so that "devam et" alone is enough next time: the date,
+6. **Session note** (`production/session-state/active.md`): write it so that "devam et" alone is enough next time: the date,
    what was done, what is not tested, what waits for a decision, the current sprint
    and milestone, the documents changed in this closing (with paths), and one clear
-   next step. Point to the documents instead of copying them. Write it before the
+   next step. For the branch, write the work branch from step 7.
+   Write it again after the documents are saved, even if you already wrote it in this
+   closing: it must show the end state, not "waiting for a yes". Point to the documents instead of copying them. Write it before the
    commit so that it is saved with the rest; whether commits were pushed is not
    noted there, because Git shows it.
 7. **Branch and commit, without asking:** check for secrets and stray files first;
@@ -130,8 +180,8 @@ project keeps these documents.
    to continue.
 
 **Work after the closing:** if anything else is changed or committed, bring the
-checkpoint, today's devlog entry and the sprint up to date in the same commit.
+session note, today's devlog entry and the sprint up to date in the same commit.
 Otherwise the next session starts from an old note.
 
-For a mid-session checkpoint, do the same and end with "continue" instead of a
+To save in the middle of a session, do the same and end with "continue" instead of a
 new session. Skip any step that has nothing to do.

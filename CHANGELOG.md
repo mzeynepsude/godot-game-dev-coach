@@ -7,6 +7,9 @@ All notable changes to this project are documented here. The format follows
 ## [Unreleased]
 
 ### Changed
+- **One session note in every project: `production/session-state/active.md`** (was `handoff.md`). It has the layout Claude Code Game Studios (CCGS) uses, so nothing has to move if the studio is added later. In an older project the coach reads `handoff.md` and asks once before moving it.
+- **In a CCGS project the coach opens the Studio add-on before its first answer, whatever the message is about.** Before, it could answer a short question or a closing without the studio's rules.
+- **Every piece of work done today gets a line in the sprint** at the closing, also a small unplanned one.
 - **The devlog now lives in `production/devlog.md` in every project** (was `docs/history/DEVLOG.md`), so it stays in place if a studio template is added later. An existing log is not moved without asking.
 - **The devlog is written at every closing:** it is now its own step in `references/session-management.md`, so the coach adds the day's entry without being asked and starts a log if there is none. Before, it was one line inside "bring the plan up to date" and could be missed.
 
