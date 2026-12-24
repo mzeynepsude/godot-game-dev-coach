@@ -6,7 +6,12 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [2.0.0] - 2026-12-24
+
 ### Changed
+- **Core + Add-on (DLC) split:** Slimmed `godot-game-dev-coach` down to the lightweight core coach so first-time users install only what they need to design, plan, build, and test a Godot 4 game.
+- Moved optional studio & multi-agent workflows (`studio-integration.md`, `tools-and-skills.md`, and the 3D/Blender/ACE-Step/CCGS setup section) into a separate optional add-on repository: `godot-game-dev-coach-studio`.
+- Core `SKILL.md` and `agents/godot-game-dev-coach.md` now carry a small loose-coupling bridge: if an optional add-on is installed, the coach uses it automatically; otherwise first-time users never see studio bloat.
 - **One session note in every project: `production/session-state/active.md`** (was `handoff.md`). It has the layout Claude Code Game Studios (CCGS) uses, so nothing has to move if the studio is added later. In an older project the coach reads `handoff.md` and asks once before moving it.
 - **In a CCGS project the coach opens the Studio add-on before its first answer, whatever the message is about.** Before, it could answer a short question or a closing without the studio's rules.
 - **The coach asks once per project whether it may add itself to the main rules** (`CLAUDE.md` or `AGENTS.md`), so that it opens for every request about the game. Before, the offer was in a file it rarely read.
@@ -15,11 +20,28 @@ All notable changes to this project are documented here. The format follows
 - **Every piece of work done today gets a line in the sprint** at the closing, also a small unplanned one.
 - **The devlog now lives in `production/devlog.md` in every project** (was `docs/history/DEVLOG.md`), so it stays in place if a studio template is added later. An existing log is not moved without asking.
 - **The devlog is written at every closing:** it is now its own step in `references/session-management.md`, so the coach adds the day's entry without being asked and starts a log if there is none. Before, it was one line inside "bring the plan up to date" and could be missed.
-
 - **Closing a session now saves everything by itself:** "günü sonlandır" is the yes to a work branch, the commits, the push and a pull request. The coach asks only before the merge. Before, it asked separately about the commit and the push. Without a GitHub remote it commits and stops there.
 - **Shorter, plainer replies:** about 150 words, plain words before Godot terms, one question at the end, and "sen" in Turkish. The log is titled "Devlog" in every language.
 
+### Added
+- `SKILL.md` trigger phrases for `"show my notes"` and `"notlarımı göster"`.
+- Optional `coach-notes.md` update check in session closing (`references/session-management.md`).
+- Closing & development log behaviour eval (`evals/scenarios/06-closing-and-devlog.md`).
+- The coach can give the Launch add-on's student guide to releasing a game.
+- **Skill and add-on guide** (`references/using-skills.md`): the coach chooses the right one among the installed skills and add-ons itself, without suggesting new installs. It also offers, once per project, a short note so that the user need not say "coach" every time.
+- **The coach is the conductor in every project**, not only with the Studio add-on.
+- **Three moments when the coach offers release help itself:** at the idea when the user plans to release, at the first tested playable version, and before an export or store page is shared. One sentence, dropped after a no. Before, the rule was only inside the Launch add-on, which is not open at those moments.
+- **Skill table for building steps** in `SKILL.md`: before, the coach often answered from memory although a matching skill was installed.
+- **Six must-haves for making a game** (`references/project-documents.md`): core loop, scope, early playable version, testing, tidy project with a backup, finishing. Each names the tool that serves it (GDD, MoSCoW, roadmap, sprint, P0 / P1 / P2, folder tree, Git) and a warning sign. The list is the first section of `SKILL.md`.
+- **Training folder** (`docs/egitim/`): all guides in three steps (start, planning, tracking and release), each as Markdown and PDF, with an index page. The old PDFs in `docs/` stay until 3.0.0 so that existing links keep working.
+- One-page guides to Git and to the `production/` folder, in Turkish and English. The second also shows where each document lives with and without Claude Code Game Studios.
+- **Repo, issue, branch, PR, merge, pull and conflict** in the Turkish Git guide, as something to learn later, with the name of the order: GitHub Flow.
+- "Oturumu kapat" as a closing phrase.
+- One-page PDF guides in Turkish and English that compare devlog, changelog, patch notes and postmortem, linked from the README and `references/industry-terms.md`.
+
 ### Fixed
+- `plugin.json` trimmed to 3 `suggestedPrompts` (matching Antigravity's 3-item card limit).
+- Added `invoke_subagent` to `agents/godot-game-dev-coach.md` tools and documented it in `README.md`.
 - **The coach knows its own add-ons:** asked "are the DLCs installed?", it looks in the folders and says what Studio and Launch give, which one is installed, and how to add a missing one.
 - **The Antigravity agent file names the Launch add-on too**, with when to open each add-on. Before, it named only Studio.
 - **Playtest results become sprint tasks:** the coach labels each finding `P0` / `P1` / `P2` and offers to add the fixes to the sprint plan. Before, it named an order and went straight to code.
@@ -33,35 +55,6 @@ All notable changes to this project are documented here. The format follows
 - **Closing leaves complete records:** the new devlog entry goes on top, the coach finds the latest entries by date, new numbers go into the GDD, and new work and problems go into the sprint. In a CCGS project the coach is told to open the Studio add-on first (it did in one of two tests), and work done after the closing updates the session note too. In tests some of these were skipped.
 - The "read only that one file" rule is gone: some steps, such as closing a session, need more than one.
 - A commit that was never pushed is no longer called a backup.
-
-### Added
-- The coach can give the Launch add-on's student guide to releasing a game.
-- **Skill and add-on guide** (`references/using-skills.md`): the coach chooses the right one among the installed skills and add-ons itself, without suggesting new installs. It also offers, once per project, a short note so that the user need not say "coach" every time.
-- **The coach is the conductor in every project**, not only with the Studio add-on.
-- **Three moments when the coach offers release help itself:** at the idea when the user plans to release, at the first tested playable version, and before an export or store page is shared. One sentence, dropped after a no. Before, the rule was only inside the Launch add-on, which is not open at those moments.
-- **Skill table for building steps** in `SKILL.md`: before, the coach often answered from memory although a matching skill was installed.
-- **Six must-haves for making a game** (`references/project-documents.md`): core loop, scope, early playable version, testing, tidy project with a backup, finishing. Each names the tool that serves it (GDD, MoSCoW, roadmap, sprint, P0 / P1 / P2, folder tree, Git) and a warning sign. The list is the first section of `SKILL.md`.
-- **Training folder** (`docs/egitim/`): all guides in three steps (start, planning, tracking and release), each as Markdown and PDF, with an index page. The old PDFs in `docs/` stay until the next major version so that existing links keep working.
-- One-page guides to Git and to the `production/` folder, in Turkish and English. The second also shows where each document lives with and without Claude Code Game Studios.
-- **Repo, issue, branch, PR, merge, pull and conflict** in the Turkish Git guide, as something to learn later, with the name of the order: GitHub Flow.
-- "Oturumu kapat" as a closing phrase.
-- One-page PDF guides in Turkish and English that compare devlog, changelog, patch notes and postmortem, linked from the README and `references/industry-terms.md`.
-
-## [2.0.0] - 2026-12-20
-
-### Changed
-- **Core + Add-on (DLC) split:** Slimmed `godot-game-dev-coach` down to the lightweight core coach so first-time users install only what they need to design, plan, build, and test a Godot 4 game.
-- Moved optional studio & multi-agent workflows (`studio-integration.md`, `tools-and-skills.md`, and the 3D/Blender/ACE-Step/CCGS setup section) into a separate optional add-on repository: `godot-game-dev-coach-studio`.
-- Core `SKILL.md` and `agents/godot-game-dev-coach.md` now carry a small loose-coupling bridge: if an optional add-on is installed, the coach uses it automatically; otherwise first-time users never see studio bloat.
-
-### Added
-- `SKILL.md` trigger phrases for `"show my notes"` and `"notlarımı göster"`.
-- Optional `coach-notes.md` update check in session closing (`references/session-management.md`).
-- Closing & development log behaviour eval (`evals/scenarios/06-closing-and-devlog.md`).
-
-### Fixed
-- `plugin.json` trimmed to 3 `suggestedPrompts` (matching Antigravity's 3-item card limit).
-- Added `invoke_subagent` to `agents/godot-game-dev-coach.md` tools and documented it in `README.md`.
 
 ## [1.8.0] - 2026-12-19
 
