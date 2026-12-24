@@ -99,9 +99,9 @@ Install these inside each Godot project via **AssetLib** into `addons/`, then en
 
 ## 4. Golden Tip: Preserving Context & Tokens in Long Sessions (No Plugin Needed)
 
-**The `handoff.md` + `/clear` Technique**
+**The session note + `/clear` Technique**
 
-When a chat gets very long and AI starts losing context (or to save tokens), ask AI to write these 6 items into `handoff.md`: **1. Goal • 2. Current status • 3. Relevant files • 4. Changes made • 5. What didn't work & why • 6. Next step.** Then run `/clear` (or open a new chat) and send: _"Read `handoff.md`, inspect the current files, and continue from the next step."_
+When a chat gets very long and AI starts losing context (or to save tokens), ask AI to write these 6 items into `production/session-state/active.md`: **1. Goal • 2. Current status • 3. Relevant files • 4. Changes made • 5. What didn't work & why • 6. Next step.** Then run `/clear` (or open a new chat) and send: _"Read `production/session-state/active.md`, inspect the current files, and continue from the next step."_
 
 ## 5. Godot Game Dev Coach Plugin (GitHub & One-Command Install)
 

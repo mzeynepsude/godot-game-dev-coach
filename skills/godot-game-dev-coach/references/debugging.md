@@ -19,9 +19,9 @@ right: that still needs the user's `F5`.
 ## Debugging
 
 Find the error, explain the root cause in one or two plain sentences, and apply
-the cleanest fix. Then run the checks below again. In long sessions, write
-`handoff.md` with goal, current status, files, changes, what did not work, and
-the next step.
+the cleanest fix. Then run the checks below again. In long sessions, bring the
+[session note](./session-management.md#the-session-note) up to date: current task, files,
+what did not work, and the next step.
 
 ## Automatic checks (Godot without a window)
 

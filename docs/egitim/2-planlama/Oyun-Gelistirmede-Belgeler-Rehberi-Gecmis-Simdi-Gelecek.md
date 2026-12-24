@@ -25,7 +25,7 @@ Geçmiş, şimdi ve gelecek: hangi bilgi hangi belgeye yazılır?
 
 | Zaman | Yer | Ne tutar? |
 | --- | --- | --- |
-| **Şimdi** | `handoff.md` | Nerede kaldık? |
+| **Şimdi** | `production/session-state/active.md` | Nerede kaldık? |
 | **Şimdi** | `docs/GDD.md` | Oyunun bugünkü kuralları |
 | **Şimdi** | `docs/SPRINT_02.md` | Bu haftanın işleri |
 | **Gelecek** | `docs/ROADMAP.md` | Gelecek aşamalar |

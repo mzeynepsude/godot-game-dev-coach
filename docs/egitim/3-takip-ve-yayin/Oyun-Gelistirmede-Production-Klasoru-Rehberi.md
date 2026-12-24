@@ -4,7 +4,7 @@ Oyunun kendisi değil, oyunu yapma işinin takibi
 
 **Production ne demek?** Oyunun nasıl ve ne zaman yapılacağını yöneten iş alanı. Sorumlusuna **producer (yapımcı)** denir. Tek kişilik ekipte producer da sensin.
 
-**Klasör zorunlu mu?** Hayır, ilk devlog kaydıyla açılır. Ama devlog tutuyorsan yeri her projede aynıdır: `production/devlog.md`
+**Klasör zorunlu mu?** Hayır, ilk devlog kaydı ya da oturum notuyla açılır. Ama devlog tutuyorsan yeri her projede aynıdır: `production/devlog.md`
 
 ## 1. Producer neyi takip eder?
 
@@ -27,12 +27,12 @@ Oyunun kendisi değil, oyunu yapma işinin takibi
 
 ## 3. Hangi belge nerede durur?
 
-**Claude Code Game Studios (CCGS)**, büyük oyunlar için hazır bir stüdyo düzenidir. Kullanıyorsan bazı belgelerin yeri değişir; devlog'unki değişmez.
+**Claude Code Game Studios (CCGS)**, büyük oyunlar için hazır bir stüdyo düzenidir. Kullanıyorsan bazı belgelerin yeri değişir; devlog'unki ve oturum notununki değişmez.
 
 | Belge | CCGS yoksa | CCGS varsa |
 | --- | --- | --- |
 | **Devlog** | `production/devlog.md` | `production/devlog.md` |
-| **Nerede kaldık notu** | `handoff.md` | `production/session-state/active.md` |
+| **Nerede kaldık notu** | `production/session-state/active.md` | `production/session-state/active.md` |
 | **Oyunun kuralları (GDD)** | `docs/GDD.md` | `design/gdd/` |
 | **Bu haftanın işi (sprint)** | `docs/SPRINT_02.md` | `production/sprints/` |
 | **Yol haritası** | `docs/ROADMAP.md` | `production/milestones/`, `production/epics/` |

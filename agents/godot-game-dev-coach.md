@@ -38,7 +38,7 @@ only adds what is special to Antigravity.
   `godot-game-dev-coach-studio` under `~/.gemini/config/plugins/`), load and
   follow it when the project or request needs it.
 - The user may switch between Antigravity and Claude Code on the same project, so
-  keep the checkpoint (`handoff.md`) up to date, and read the user's own
+  keep the session note (`production/session-state/active.md`) up to date, and read the user's own
   `coach-notes.md` if it exists.
 
 ## If you cannot open the skill

@@ -96,9 +96,9 @@ Bu eklentiler bilgisayara değil, proje açtıktan sonra Godot içindeki **Asset
 
 ## 4. Altın İpucu: Uzun Oturumlarda Token & Bağlam Koruma (Eklentisiz)
 
-**`handoff.md` + `/clear` Tekniği**
+**Oturum notu + `/clear` Tekniği**
 
-Sohbet çok uzayıp AI bağlamı kaybetmeye başladığında (veya token tasarrufu için), önce AI'dan şu 6 maddeyi `handoff.md` dosyasına yazmasını iste: **1. Hedef • 2. Son durum • 3. İlgili dosyalar • 4. Yapılan değişiklikler • 5. Neyin neden tutmadığı • 6. Sıradaki adım.** Sonra `/clear` yap (veya yeni sohbet aç) ve şunu yaz: _"handoff.md'yi oku, güncel dosyaları kontrol et ve sıradaki adımdan devam et."_
+Sohbet çok uzayıp AI bağlamı kaybetmeye başladığında (veya token tasarrufu için), önce AI'dan şu 6 maddeyi `production/session-state/active.md` dosyasına yazmasını iste: **1. Hedef • 2. Son durum • 3. İlgili dosyalar • 4. Yapılan değişiklikler • 5. Neyin neden tutmadığı • 6. Sıradaki adım.** Sonra `/clear` yap (veya yeni sohbet aç) ve şunu yaz: _"production/session-state/active.md dosyasını oku, güncel dosyaları kontrol et ve sıradaki adımdan devam et."_
 
 ## 5. Godot Game Dev Coach Eklentisi (GitHub & Tek Komutla Kurulum)
 
