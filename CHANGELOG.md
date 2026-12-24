@@ -30,7 +30,7 @@ All notable changes to this project are documented here. The format follows
 - **Six must-haves for making a game** (`references/project-documents.md`): core loop, scope, early playable version, testing, tidy project with a backup, finishing. Each names the tool that serves it (GDD, MoSCoW, roadmap, sprint, P0 / P1 / P2, folder tree, Git) and a warning sign. The list is the first section of `SKILL.md`.
 - **Training folder** (`docs/egitim/`): all guides in three steps (start, planning, tracking and release), each as Markdown and PDF, with an index page. The old PDFs in `docs/` stay until the next major version so that existing links keep working.
 - Turkish one-page guides to Git and to the `production/` folder.
-- **Repo, branch, PR, merge, pull and conflict** in the Turkish Git guide, as something to learn later, with the name of the order: GitHub Flow.
+- **Repo, issue, branch, PR, merge, pull and conflict** in the Turkish Git guide, as something to learn later, with the name of the order: GitHub Flow.
 - "Oturumu kapat" as a closing phrase.
 - One-page PDF guides in Turkish and English that compare devlog, changelog, patch notes and postmortem, linked from the README and `references/industry-terms.md`.
 
