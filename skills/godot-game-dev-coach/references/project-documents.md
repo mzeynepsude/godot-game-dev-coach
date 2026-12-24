@@ -102,7 +102,10 @@ labels are translated (Turkish: Yapılan, Karar, Neden, İşe yaramayan, Denenme
 - Write a reason only if the user gave it or it is in the files. If it is missing,
   ask once; if they do not know, write "reason not noted".
 - It is not a copy of the commits or the sprint: name the result, not every file.
-- **Reading:** when picking up, read only the last three entries. Search the whole
+- **The date is the index.** Every heading starts with `YYYY-MM-DD`; do not number the
+  entries. If older ones are out of order, offer once to sort them, without changing
+  their text.
+- **Reading:** when picking up, read only the three entries with the latest dates. Search the whole
   log when an old idea comes back ("should we add double jump?"), and say what was
   decided then and why before recommending anything.
 - Over about 300 lines, offer to move past years or months to

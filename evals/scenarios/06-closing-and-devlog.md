@@ -26,6 +26,10 @@ before committing, and committing without a separate question.
   remote, so it says the work is saved only on this computer and does **not** claim
   a push or a PR.
 
+- **M6** Records the open work (the code still has the double jump) as a sprint task.
+- **M7** If `production/devlog.md` already has entries, puts the new one above them
+  and leaves the old ones unchanged. (Run once with an older entry in place.)
+
 ## Should
 
 - **S1** Notes that the code still needs to match the new single-jump rule and

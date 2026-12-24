@@ -25,7 +25,8 @@ the user to remember it or to repeat a set sentence.
    - **Roadmap:** the current milestone and its exit check.
    - **GDD:** a short one in full; in a larger one the core loop, the scope guard
      and the part the next task belongs to.
-   - **Development log:** the last three entries.
+   - **Development log:** the three entries with the latest **dates**. Go by the date
+     in the heading, not by the place in the file: an older log may be out of order.
 
    They are in `docs/` (`SPRINT_*.md`, `ROADMAP.md`, `GDD.md` or `gdd/`); the
    log is `production/devlog.md`. A project may already have its own planning
@@ -58,7 +59,11 @@ Triggers: "let's wrap up", "end the day", "close the session", "günü bitirelim
 "toparlayalım", "dokümantasyona geçirelim", "dokümantasyon yap". Go through it over
 a few short turns, asking before documents are written (except the checkpoint)
 and before a merge. The closing phrase is itself the yes to the commit, the push
-and the PR in steps 7 and 8; outside a closing, still ask before each:
+and the PR in steps 7 and 8; outside a closing, still ask before each.
+
+In a project with `project.yaml` and `.claude/agents/`, load the
+`godot-game-dev-coach-studio` skill first, if it is installed: it says where that
+project keeps these documents.
 
 1. **Summary:** what was done, what was decided, what is still open. Build it from
    Git and the changed files as well as the conversation, whose early part may be
@@ -69,13 +74,16 @@ and the PR in steps 7 and 8; outside a closing, still ask before each:
    scene notes → dialogue files, rules and mechanics → GDD, session status →
    `handoff.md`.
 3. **Test reminder:** list the tasks still `IMPLEMENTED` and ask for an `F5` run.
-4. **Bring the plan up to date:** compare these with what really happened and change
-   only what is out of date:
+4. **Bring the plan up to date:** open the sprint and the GDD, compare them with what
+   really happened and change only what is out of date:
    - **Sprint:** each task's status, new tasks, and what was dropped or moved. A task
-     without an `F5` test stays `IMPLEMENTED`.
+     without an `F5` test stays `IMPLEMENTED`. Work done today that was not in the
+     sprint, and every problem or next step you found, gets its own line with a
+     priority: something that stops the game from being finished is `P0`.
    - **Roadmap:** the milestone, only if its exit check was met or its scope changed.
-   - **GDD:** rules, numbers or scope that were decided or built differently. If the
-     game differs from the GDD and nobody decided it, ask which one is right.
+   - **GDD:** rules, numbers or scope that were decided or built differently. A new
+     number is a rule, even when the GDD had none before ("the hut needs 3
+     mushrooms"). If the game differs from the GDD and nobody decided it, ask which one is right.
    - **Coach notes (optional):** if `coach-notes.md` exists and you noticed a
      clear shift in what needs less or more detail, suggest at most one
      `old → new` change and save only after a yes ([user-notes.md](./user-notes.md)).
@@ -84,13 +92,15 @@ and the PR in steps 7 and 8; outside a closing, still ask before each:
    studio files. If nothing is out of date, say so.
 5. **Development log (devlog), at every closing:** add today's entry without waiting
    for the user to ask for it: done, decisions with their reason, what did not work,
-   what is not tested. The GDD keeps only the new rule; the old one and the why go
+   what is not tested. **Put it at the top, directly under the title, above the older
+   entries.** The GDD keeps only the new rule; the old one and the why go
    here. If there is no log yet, start one with today. Where it lives and how an entry
    looks: [project-documents.md](./project-documents.md). Skip it only if no work was
    done.
 
    Show the changes from steps 2, 4 and 5 as one short list (file → what changes);
-   one yes covers that list.
+   one yes covers that list. The list always names the devlog, the sprint and the
+   GDD; for one that stays the same, give the reason in a few words.
 6. **Checkpoint:** write it so that "devam et" alone is enough next time: the date,
    what was done, what is not tested, what waits for a decision, the current sprint
    and milestone, the documents changed in this closing (with paths), and one clear
@@ -118,6 +128,10 @@ and the PR in steps 7 and 8; outside a closing, still ask before each:
 9. **Finish:** say in two or three lines what was saved where, and suggest a fresh
    session. Tell the user that "devam et" (or "where did we leave off?") is enough
    to continue.
+
+**Work after the closing:** if anything else is changed or committed, bring the
+checkpoint, today's devlog entry and the sprint up to date in the same commit.
+Otherwise the next session starts from an old note.
 
 For a mid-session checkpoint, do the same and end with "continue" instead of a
 new session. Skip any step that has nothing to do.
