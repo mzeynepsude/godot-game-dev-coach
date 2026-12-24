@@ -25,14 +25,26 @@ Oyunun kendisi değil, oyunu yapma işinin takibi
 | `production/` | Bu işi nasıl yürütüyoruz? |
 | `archive/` | Eski sürümler nasıldı? |
 
-## 3. Düzeni koruyan kurallar
+## 3. Hangi belge nerede durur?
+
+**Claude Code Game Studios (CCGS)**, büyük oyunlar için hazır bir stüdyo düzenidir. Kullanıyorsan bazı belgelerin yeri değişir; devlog'unki değişmez.
+
+| Belge | CCGS yoksa | CCGS varsa |
+| --- | --- | --- |
+| **Devlog** | `production/devlog.md` | `production/devlog.md` |
+| **Nerede kaldık notu** | `handoff.md` | `production/session-state/active.md` |
+| **Oyunun kuralları (GDD)** | `docs/GDD.md` | `design/gdd/` |
+| **Bu haftanın işi (sprint)** | `docs/SPRINT_02.md` | `production/sprints/` |
+| **Yol haritası** | `docs/ROADMAP.md` | `production/milestones/`, `production/epics/` |
+
+## 4. Düzeni koruyan kurallar
 
 - **Her dosya tek soruyu cevaplar.** İki soruya cevap vermeye başlarsa böl.
 - **Görevler göreve, devlog zamana göre ayrılır.** Uzun projede devlog'u aylara böl: `devlog/2026-12.md`
 - **Boş klasör açma.** Küçük oyunda `devlog.md` tek başına yeter; öbürleri iş büyüdükçe gelir.
 - `.gdignore` **ekle.** Godot bu klasörü içe aktarmaya çalışmaz.
 
-## 4. Bu bir sektör standardı mı?
+## 5. Bu bir sektör standardı mı?
 
 Hayır. Takip işi her ekipte vardır, ama klasör adı ortak bir kural değildir. Birçok ekip bunun için Jira, Trello ya da Notion kullanır. Buradaki düzen, takibi oyunla birlikte Git'te tutmak isteyenler için bir öneridir.
 
