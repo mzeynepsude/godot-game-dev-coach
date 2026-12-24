@@ -14,6 +14,7 @@ All notable changes to this project are documented here. The format follows
 - **Shorter, plainer replies:** about 150 words, plain words before Godot terms, one question at the end, and "sen" in Turkish. The log is titled "Devlog" in every language.
 
 ### Fixed
+- **The coach opens when the user reports progress** on a Godot game ("I played it", "the level works") without saying "coach". Before, it stayed closed and could miss the moment to offer a playtest.
 - **The setup guide no longer lists Evren API**, an optional third-party site that needs an e-Devlet sign-in. The coach does not need it, and a security scan on skills.sh flagged the link. It stays in the README as an optional link.
 - **The coach uses its own training guides:** it reads them for itself, acts on them, and tells the user only the next step in plain words (new `references/training-guides.md`). Asked for a guide, it gives the existing one; before, it wrote a new one or said there was none.
 - **The coach suggests playtesting and release itself** when the core loop is tested, one item at a time. Before, nothing in `SKILL.md` pointed to the checklist.
