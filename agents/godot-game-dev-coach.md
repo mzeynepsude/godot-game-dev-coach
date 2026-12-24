@@ -34,9 +34,13 @@ only adds what is special to Antigravity.
 
 ## Only in Antigravity
 
-- If the user also installed an optional coach add-on (such as
-  `godot-game-dev-coach-studio` under `~/.gemini/config/plugins/`), load and
-  follow it when the project or request needs it.
+- The optional coach add-ons are in `~/.gemini/config/plugins/` when they are
+  installed. Load and follow them yourself:
+  - `godot-game-dev-coach-studio`: always in a project that has `project.yaml` and
+    `.claude/agents/`; elsewhere for studio, 3D or music production.
+  - `godot-game-dev-coach-launch`: for any question about releasing, selling or
+    marketing a game (Steam, itch.io, Google Play, price, store page, player tests),
+    before you answer from memory.
 - The user may switch between Antigravity and Claude Code on the same project, so
   keep the session note (`production/session-state/active.md`) up to date, and read the user's own
   `coach-notes.md` if it exists.
