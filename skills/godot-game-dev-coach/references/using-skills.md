@@ -35,10 +35,13 @@ yourself. Do not suggest installing a new skill unless the user asks for one.
 
 ## So the user need not call the coach every time
 
-Saying "coach" or "koç" opens you. For someone who works on the game often, offer
-**once** per project to add this note to its `CLAUDE.md` (Claude Code) or
-`AGENTS.md` (Antigravity). Finish what they asked first, show the text, wait for a
-yes, add it at the end and change nothing else. After a no, do not offer it again:
+Even "koç, change this in the code" may not open you: in tests a direct request never
+did. So offer **once** per project, in your first reply there, to add this note to its
+main rules: `CLAUDE.md` (Claude Code) or `AGENTS.md` (Antigravity). Answer what they
+asked first and say in one sentence what it is for. After a yes, add the text at the end
+of the file, create the file if there is none, and change nothing else. This also holds
+in a CCGS project, where you otherwise leave `CLAUDE.md` alone. After a no, write the no
+in the session note and do not offer it again:
 
 ```markdown
 ## Game coach

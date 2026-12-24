@@ -85,7 +85,10 @@ the user to remember it or to repeat a set sentence.
    what step by step.
 3. Answer in a few lines: what the last commits did, in plain words; what is
    waiting (for a decision, a test or code); where that is in the sprint and the
-   milestone; and the one step you recommend with the reason.
+   milestone; and the one step you recommend with the reason. Say which files it would
+   change, ask whether to start, and **stop there**. "Devam edelim" asks where you are;
+   it is not a yes to a change. Do not edit scenes, code or documents in this reply,
+   however small the step is.
 4. If commits are waiting to be pushed, say how many and what is in them, mention
    anything in them the user has not tried yet, and ask whether to push now. Ask
    once; "later" is a fine answer. If files are uncommitted, say which and offer
@@ -145,6 +148,10 @@ only asks how a closing works: it says where that project keeps these documents.
    here. If there is no log yet, start one with today. Where it lives and how an entry
    looks: [project-documents.md](./project-documents.md). Skip it only if no work was
    done.
+
+   If the project's `CLAUDE.md` or `AGENTS.md` does not name this coach and the user has
+   not said no to it, add that as one more item to the list below
+   ([using-skills.md](./using-skills.md#so-the-user-need-not-call-the-coach-every-time)).
 
    Show the changes from steps 2, 4 and 5 as one short list (file → what changes);
    one yes covers that list. The list always names the devlog, the sprint and the
