@@ -12,7 +12,7 @@ Oyun yapmayı öğrenenler için tek ya da iki sayfalık rehberler. Yukarıdan a
 | --- | --- | --- | --- |
 | Koçu kullanma | Koça ne sorabilirsin, nasıl kurarsın? | [MD](1-baslangic/Godot-Game-Dev-Coach-Kullanim-Kilavuzu-TR.md) · [PDF](1-baslangic/Godot-Game-Dev-Coach-Kullanim-Kilavuzu-TR.pdf) | [MD](1-baslangic/Godot-Game-Dev-Coach-Quick-Guide-EN.md) · [PDF](1-baslangic/Godot-Game-Dev-Coach-Quick-Guide-EN.pdf) |
 | Godot ve yapay zeka kurulumu | Hangi araçlar gerekli, nasıl kurulur? | [MD](1-baslangic/Godot-ve-AI-Onerilen-Eklentiler-Rehberi.md) · [PDF](1-baslangic/Godot-ve-AI-Onerilen-Eklentiler-Rehberi.pdf) | [MD](1-baslangic/Godot-and-AI-Recommended-Plugins-Guide.md) · [PDF](1-baslangic/Godot-and-AI-Recommended-Plugins-Guide.pdf) |
-| Git nedir? | İşini nasıl kaydeder ve yedeklersin? | [MD](1-baslangic/Git-Nedir-Ilk-Kez-Gorenler-Icin.md) · [PDF](1-baslangic/Git-Nedir-Ilk-Kez-Gorenler-Icin.pdf) | Henüz yok |
+| Git nedir? | İşini nasıl kaydeder ve yedeklersin? | [MD](1-baslangic/Git-Nedir-Ilk-Kez-Gorenler-Icin.md) · [PDF](1-baslangic/Git-Nedir-Ilk-Kez-Gorenler-Icin.pdf) | [MD](1-baslangic/What-Is-Git-For-First-Timers.md) · [PDF](1-baslangic/What-Is-Git-For-First-Timers.pdf) |
 
 ## 2. Planlama
 
@@ -25,5 +25,5 @@ Oyun yapmayı öğrenenler için tek ya da iki sayfalık rehberler. Yukarıdan a
 
 | Rehber | Ne öğrenirsin? | TR | EN |
 | --- | --- | --- | --- |
-| Production klasörü | İşi nerede takip edersin? | [MD](3-takip-ve-yayin/Oyun-Gelistirmede-Production-Klasoru-Rehberi.md) · [PDF](3-takip-ve-yayin/Oyun-Gelistirmede-Production-Klasoru-Rehberi.pdf) | Henüz yok |
+| Production klasörü | İşi nerede takip edersin? | [MD](3-takip-ve-yayin/Oyun-Gelistirmede-Production-Klasoru-Rehberi.md) · [PDF](3-takip-ve-yayin/Oyun-Gelistirmede-Production-Klasoru-Rehberi.pdf) | [MD](3-takip-ve-yayin/Game-Dev-Production-Folder-Guide.md) · [PDF](3-takip-ve-yayin/Game-Dev-Production-Folder-Guide.pdf) |
 | Devlog, changelog, patch notes, postmortem | Dört terimin farkı ne? | [MD](3-takip-ve-yayin/Oyun-Gelistirme-Terimleri-Devlog-Changelog-Patch-Notes-Postmortem.md) · [PDF](3-takip-ve-yayin/Oyun-Gelistirme-Terimleri-Devlog-Changelog-Patch-Notes-Postmortem.pdf) | [MD](3-takip-ve-yayin/Game-Dev-Terms-Devlog-Changelog-Patch-Notes-Postmortem.md) · [PDF](3-takip-ve-yayin/Game-Dev-Terms-Devlog-Changelog-Patch-Notes-Postmortem.pdf) |
