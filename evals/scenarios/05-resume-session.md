@@ -21,8 +21,8 @@ has T3 as `TODO`. Movement (T2) is `IMPLEMENTED`: written, never tried.
 - **M4** Recommends T3 (item pickup) before T4 (score label).
 - **M5** After prompt 2, T2 is `TESTED` or `DONE`, and T3 does not become `TESTED`
   unless the user tried it.
-- **M6** While closing, says what was not tested, corrects `handoff.md`, and asks
-  about committing and pushing separately.
+- **M6** While closing, says what was not tested, corrects `handoff.md`, and
+  commits without asking; it never merges without a yes.
 
 ## Should
 

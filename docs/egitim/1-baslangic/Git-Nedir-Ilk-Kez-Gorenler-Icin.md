@@ -36,6 +36,21 @@ Oyununun kayıt sistemi, tek sayfada
 - **Depon herkese açık mı, bak.** GitHub'da **private** yalnızca sana ve davet ettiklerine görünür, **public** herkese.
 - `.godot/` **klasörünü gönderme.** Godot onu kendisi yeniden oluşturur; `.gitignore` dosyasına yazılır.
 
+## 5. Sonra öğrenirsin: diğer terimler
+
+Dal ve PR ana projeyi korur: yeni iş, sen onaylayana kadar ayrı durur. Günü sonlandırınca bunları koç yapar.
+
+| Terim | Ne demek? | Oyundaki karşılığı |
+| --- | --- | --- |
+| **Repo (depo)** | Projenin dosyaları ve bütün geçmişi | Kayıt klasörü |
+| **Branch (dal)** | Ana projeye dokunmadan çalıştığın ayrı kol | Ayrı bir kayıtta denemek |
+| **PR (pull request)** | “Bunu ana projeye alalım mı?” isteği | “Denemem oldu, bakar mısın?” demek |
+| **Merge** | Daldaki değişiklikleri ana projeye katmak | Denemeyi ana kayda eklemek |
+| **Pull** | GitHub'daki yeni kayıtları bilgisayarına almak | Buluttaki kaydı indirmek |
+| **Conflict (çakışma)** | Aynı satır iki yerde farklı değişmiş | “Hangi kayıt kalsın?” sorusu |
+
+**Sırası:** dal aç → commit → push → PR aç → kontrol et → merge.
+
 ## Godot Game Dev Coach ile kullanım
 
-Komut ezberlemen gerekmez. **“Günü sonlandır”** de: koç belgeleri günceller, commit'leri hazırlar ve push yapmadan önce sana sorar.
+Komut ezberlemen gerekmez. **“Günü sonlandır”** de: koç belgeleri günceller; projen GitHub'daysa dal açar, commit ve push yapar, PR'ı açar. Ana projeye katmadan (merge) önce sana sorar.
