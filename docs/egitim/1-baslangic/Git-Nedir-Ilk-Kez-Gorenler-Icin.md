@@ -44,12 +44,12 @@ Dal ve PR ana projeyi korur: yeni iş, sen onaylayana kadar ayrı durur. Günü 
 | --- | --- | --- |
 | **Repo (depo)** | Projenin dosyaları ve bütün geçmişi | Kayıt klasörü |
 | **Branch (dal)** | Ana projeye dokunmadan çalıştığın ayrı kol | Ayrı bir kayıtta denemek |
-| **PR (pull request)** | “Bunu ana projeye alalım mı?” isteği | “Denemem oldu, bakar mısın?” demek |
+| **PR (pull request)** | Birleştirme isteği: “Bunu ana projeye alalım mı?” | “Denemem oldu, bakar mısın?” demek |
 | **Merge** | Daldaki değişiklikleri ana projeye katmak | Denemeyi ana kayda eklemek |
 | **Pull** | GitHub'daki yeni kayıtları bilgisayarına almak | Buluttaki kaydı indirmek |
 | **Conflict (çakışma)** | Aynı satır iki yerde farklı değişmiş | “Hangi kayıt kalsın?” sorusu |
 
-**Sırası:** dal aç → commit → push → PR aç → kontrol et → merge.
+**Sırası:** dal aç → commit → push → PR aç → kontrol et → merge. Bu düzenin adı **GitHub Flow**; birçok ekip böyle çalışır.
 
 ## Godot Game Dev Coach ile kullanım
 
