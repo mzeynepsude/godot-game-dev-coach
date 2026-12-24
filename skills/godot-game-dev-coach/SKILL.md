@@ -2,9 +2,11 @@
 name: godot-game-dev-coach
 description: >-
   Godot 4 game development and release coach, also for any Steam, itch.io or
-  Google Play question: builds the GDD with the user question by question, turns it into a roadmap and sprint plan, and coaches the build with
-  typed GDScript and test reminders. Activates on "Godot game dev coach",
-  "coach", "koç", "oyun koçu", "teach me Godot", "design a Godot game",
+  Google Play question: builds the GDD, plans sprints, coaches the build with
+  typed GDScript. Use it too when the user reports progress on a Godot game
+  without saying "coach": they played or tested it, a level works, the game can
+  be finished ("oynadım", "test ettim", "bölüm bitti"). Activates on "coach",
+  "koç", "oyun koçu", "teach me Godot",
   "write a GDD", "game roadmap", "sprint plan", "canon check", "build a Godot
   prototype", "setup Godot AI tools", "GDD hazırla", "oyun yol haritası",
   "sprint planı", "Godot öğrenmek istiyorum", "Godot oyun yapalım",
