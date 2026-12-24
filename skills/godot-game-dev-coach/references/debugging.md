@@ -41,6 +41,7 @@ godot --headless --path . --quit-after 120                                # 3. r
   `Failed to load` line is a failure.
 - Step 2 can report an autoload as unknown although the game runs. If that is
   the only error, trust step 3.
+- Errors that started after a Godot update: [godot-versions.md](./godot-versions.md).
 - Step 1 writes to `.godot/`, which belongs in `.gitignore`.
 - Give each command a time limit. Do not run two on the same project at once.
 - Say the result in one sentence: "It starts without errors; please try the jump
@@ -56,7 +57,8 @@ for a first prototype or a jam, and leave feel and looks to `F5`.
 
 - It is a third-party addon: name it and ask before installing. Pick the version
   for the user's Godot from the table in GUT's README; if theirs is newer than
-  the table, say that it may not work yet.
+  the table, say that it may not work yet. On 2026-12-24 the table had no row for
+  Godot 4.8, but 9.7.1 (made for 4.7) ran a small test there without a window.
 - Tests go in the project's test folder (`tests/unit/` by default), in files
   named `test_*.gd` that start with `extends GutTest`:
 
