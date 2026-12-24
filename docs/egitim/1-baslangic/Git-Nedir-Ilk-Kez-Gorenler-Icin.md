@@ -43,6 +43,7 @@ Dal ve PR ana projeyi korur: yeni iş, sen onaylayana kadar ayrı durur. Günü 
 | Terim | Ne demek? | Oyundaki karşılığı |
 | --- | --- | --- |
 | **Repo (depo)** | Projenin dosyaları ve bütün geçmişi | Kayıt klasörü |
+| **Issue** | GitHub'da açılan iş ya da hata notu | “Kapı bazen açılmıyor” notu |
 | **Branch (dal)** | Ana projeye dokunmadan çalıştığın ayrı kol | Ayrı bir kayıtta denemek |
 | **PR (pull request)** | Birleştirme isteği: “Bunu ana projeye alalım mı?” | “Denemem oldu, bakar mısın?” demek |
 | **Merge** | Daldaki değişiklikleri ana projeye katmak | Denemeyi ana kayda eklemek |
