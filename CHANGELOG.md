@@ -23,6 +23,7 @@ All notable changes to this project are documented here. The format follows
 ### Added
 - **Skill and add-on guide** (`references/using-skills.md`): the coach chooses the right one among the installed skills and add-ons itself, without suggesting new installs. It also offers, once per project, a short note so that the user need not say "coach" every time.
 - **The coach is the conductor in every project**, not only with the Studio add-on.
+- **Three moments when the coach offers release help itself:** at the idea when the user plans to release, at the first tested playable version, and before an export or store page is shared. One sentence, dropped after a no. Before, the rule was only inside the Launch add-on, which is not open at those moments.
 - **Skill table for building steps** in `SKILL.md`: before, the coach often answered from memory although a matching skill was installed.
 - **Six must-haves for making a game** (`references/project-documents.md`): core loop, scope, early playable version, testing, tidy project with a backup, finishing. Each names the tool that serves it (GDD, MoSCoW, roadmap, sprint, P0 / P1 / P2, folder tree, Git) and a warning sign. The list is the first section of `SKILL.md`.
 - **Training folder** (`docs/egitim/`): all guides in three steps (start, planning, tracking and release), each as Markdown and PDF, with an index page. The old PDFs in `docs/` stay until the next major version so that existing links keep working.

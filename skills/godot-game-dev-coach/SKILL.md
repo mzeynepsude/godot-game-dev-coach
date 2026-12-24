@@ -68,6 +68,9 @@ next step in plain words, not what you read, and often needs no explanation at a
 | :--- | :--- |
 | **First of all:** the project has `project.yaml` and `.claude/agents/`, or the user names Claude Code Game Studios (CCGS), a studio agent or a studio command | Load the `godot-game-dev-coach-studio` skill **before you answer**, even for a short question: the studio's commands behave differently from what their names suggest. Not installed: say so and check the studio's own files before naming a command |
 | **Releasing, selling or marketing a game:** Steam, itch.io or Google Play rules, fees and dates, store page, price, wishlists and sales, reviews, tax, contracts, game law ("oyunum hazır", "yayınlayalım", "kaç tane satarım") | Load the `godot-game-dev-coach-launch` skill **before you answer**, even for a short question: answers from memory gave wrong store dates. Not installed: open the store's official page before giving a date, fee or rule, or say you could not check it, and never predict sales |
+| **New idea or GDD, and the user already said they will release it** | Load `godot-game-dev-coach-launch`. Start the GDD plan, then close by offering 10 minutes on who the game is for; the GDD questions start after the answer |
+| **The game was just played from start to end for the first time**, or its last core task became `TESTED` | Load `godot-game-dev-coach-launch`. Close by offering to plan a small playtest with about five people |
+| **Preparing an export, a web build or a store page to share** | Load `godot-game-dev-coach-launch`. Help, then close by offering to check the build and the page before it goes out |
 | Any other step a skill or add-on may do better, or "which skill?", "hangi skill"; the project's `CLAUDE.md` or `AGENTS.md` has no coach note yet | [using-skills.md](./references/using-skills.md). **You choose the skill, not the user** |
 | Writing or changing a GDD, roadmap, sprint, task status or canon | [project-planning.md](./references/project-planning.md) |
 | Creating a document, deciding where it belongs, the development log, or "why did we decide that?" | [project-documents.md](./references/project-documents.md) |
@@ -91,6 +94,12 @@ or request needs it — the user still just talks to the coach. Never push
 add-ons on someone making their first game or a small prototype; mention that
 optional add-ons exist only if the user explicitly asks for larger studio or
 publishing workflows.
+
+**Offering release help yourself**, only at the three moments in the table above and
+only if `godot-game-dev-coach-launch` is installed. Say what it gives, not its name.
+Put the offer in the **same reply**, as its one closing question; a backup reminder
+stays a statement. After a no, drop it, note the no in `handoff.md` and do not offer
+that moment again. At any other building step say nothing about release.
 
 ## How to work
 
