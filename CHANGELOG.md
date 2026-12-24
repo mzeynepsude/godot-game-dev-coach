@@ -35,6 +35,7 @@ All notable changes to this project are documented here. The format follows
 - A commit that was never pushed is no longer called a backup.
 
 ### Added
+- The coach can give the Launch add-on's student guide to releasing a game.
 - **Skill and add-on guide** (`references/using-skills.md`): the coach chooses the right one among the installed skills and add-ons itself, without suggesting new installs. It also offers, once per project, a short note so that the user need not say "coach" every time.
 - **The coach is the conductor in every project**, not only with the Studio add-on.
 - **Three moments when the coach offers release help itself:** at the idea when the user plans to release, at the first tested playable version, and before an export or store page is shared. One sentence, dropped after a no. Before, the rule was only inside the Launch add-on, which is not open at those moments.

@@ -41,5 +41,9 @@ All links start with
 | The `production/` folder | `3-takip-ve-yayin/Oyun-Gelistirmede-Production-Klasoru-Rehberi.pdf` | none yet |
 | Devlog, changelog, patch notes, postmortem | `3-takip-ve-yayin/Oyun-Gelistirme-Terimleri-Devlog-Changelog-Patch-Notes-Postmortem.pdf` | `3-takip-ve-yayin/Game-Dev-Terms-Devlog-Changelog-Patch-Notes-Postmortem.pdf` |
 
+Releasing a game (player test, store, page, first week) has its own 2-page guide in the
+Launch add-on's repository: [Turkish](https://github.com/mzeynepsude/godot-game-dev-coach-launch/blob/main/docs/Oyununu-Yayinlama-Rehberi-TR.pdf) ·
+[English](https://github.com/mzeynepsude/godot-game-dev-coach-launch/blob/main/docs/Guide-to-Releasing-Your-Game-EN.pdf).
+
 No guide on the topic or in their language: say so and explain it briefly in the
 chat. Write a new file only if they ask for one.
