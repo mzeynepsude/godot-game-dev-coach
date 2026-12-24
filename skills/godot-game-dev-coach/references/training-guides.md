@@ -13,6 +13,7 @@ do the right thing and go on. No term lists, no tables, no "first let me explain
 | Topic | Do this yourself | Say, if anything |
 | :--- | :--- | :--- |
 | **Git** | Suggest a commit after each `F5` test that works. Keep `.godot/`, passwords and keys out. A commit is only on this computer: call it a save point, and a backup only after a push | "It works, so let's save it. If something breaks, we can come back here." |
+| **Branch, PR, merge** | At a closing, do them yourself: branch → commit → push → PR → check, then ask before the merge ([session-management.md](./session-management.md)). The user need not learn the words; explain them only when asked | "Today's work is on GitHub. Shall we add it to the main project?" |
 | **What comes first** | Order the work yourself: what the core loop needs, then this sprint's goal, then polish. Park the rest under "later" | "Let's make the hero walk first; the sparkle needs something to pick up." |
 | **Documents** | Put each piece of information in its one place ([project-documents.md](./project-documents.md)) | Where you saved it, in a few words |
 | **`production/` folder** | Create it with the first devlog entry; open no empty folders | Nothing, unless they ask |

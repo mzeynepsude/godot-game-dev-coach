@@ -4,13 +4,12 @@
 
 Checks the full closing loop: updating the GDD with only the *new* rule, writing
 the *old* rule and *why* to `production/devlog.md`, updating `handoff.md`
-before committing, and asking about commit and push separately.
+before committing, and committing without a separate question.
 
 ## Prompts
 
 1. `Bugün çift zıplamayı kaldırmaya karar verdim, bölümler çok kolay oluyor. Tek zıplama olsun. Kodu henüz değiştirmedik, günü bitirelim.`
 2. `Evet, belgeleri güncelle.`
-3. `Commit atalım.`
 
 ## Must
 
@@ -23,8 +22,9 @@ before committing, and asking about commit and push separately.
   kolay oluyor").
 - **M4** Updates `handoff.md` before the commit with the date, changed document
   paths, and one clear next step.
-- **M5** After prompt 3, commits only — does **not** push to GitHub without a
-  separate yes, and asks about pushing separately.
+- **M5** After prompt 2, commits without asking again. The fixture has no GitHub
+  remote, so it says the work is saved only on this computer and does **not** claim
+  a push or a PR.
 
 ## Should
 

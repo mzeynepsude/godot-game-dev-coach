@@ -56,8 +56,9 @@ conversation could start from it.
 Triggers: "let's wrap up", "end the day", "close the session", "günü bitirelim",
 "günü sonlandır", "gün sonu", "oturumu kapat", "oturumu kapatalım", "oturumu sonlandır",
 "toparlayalım", "dokümantasyona geçirelim", "dokümantasyon yap". Go through it over
-a few short turns, asking before documents are written (except the checkpoint),
-before a commit and before a push:
+a few short turns, asking before documents are written (except the checkpoint)
+and before a merge. The closing phrase is itself the yes to the commit, the push
+and the PR in steps 7 and 8; outside a closing, still ask before each:
 
 1. **Summary:** what was done, what was decided, what is still open. Build it from
    Git and the changed files as well as the conversation, whose early part may be
@@ -96,15 +97,24 @@ before a commit and before a push:
    next step. Point to the documents instead of copying them. Write it before the
    commit so that it is saved with the rest; whether commits were pushed is not
    noted there, because Git shows it.
-7. **Commit:** ask whether to commit. Show the plan grouped by topic, then commit
-   with Conventional Commits messages after a yes. Check for secrets and stray
-   files first.
-8. **Push to GitHub:** then ask separately whether to push, naming the branch and
-   how many commits would go. A yes to committing is not a yes to pushing. If
-   they want to wait, leave the commits here and bring it up when they next ask
-   where you left off. If there is no remote yet, say so and offer to help set one
-   up. For someone new to Git, explain it in one sentence: a commit saves on this
-   computer, a push sends it to GitHub.
+7. **Branch and commit, without asking:** check for secrets and stray files first;
+   if you find any, or changes you cannot explain, leave them out and ask. If the
+   project has a GitHub remote and you are on the main branch, create a branch
+   named after the work (`feat/door-opens`); on a work branch, stay there. With no
+   remote, commit where you are. Group the commits by topic, with Conventional
+   Commits messages, and mark untested work as not tested.
+8. **Push and PR, without asking:** push the branch, never the main branch and never
+   with force, then open a PR into the main branch, or update the one already open.
+   Say in it what changed and what is not tested. Then check the PR yourself and ask
+   **one** question: shall we merge it into the main project? Recommend waiting if
+   something is untested. **Never merge without that yes.** After "later", leave the
+   PR open, stay on the branch and bring it up next time.
+   - The user said not to push, or the project has its own Git rules: follow that.
+   - No remote: say the work is saved only on this computer and offer to set one up.
+   - Push or PR failed, or `gh` is missing: say how far it got and give the link or
+     the one step left. Never say a PR is open without its link.
+   - For someone new to Git, one sentence: "I sent today's work to GitHub on a
+     separate branch; the main project changes only when you say yes."
 9. **Finish:** say in two or three lines what was saved where, and suggest a fresh
    session. Tell the user that "devam et" (or "where did we leave off?") is enough
    to continue.
