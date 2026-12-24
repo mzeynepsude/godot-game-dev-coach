@@ -35,10 +35,10 @@ All links start with
 | :--- | :--- | :--- |
 | Using the coach | `1-baslangic/Godot-Game-Dev-Coach-Kullanim-Kilavuzu-TR.pdf` | `1-baslangic/Godot-Game-Dev-Coach-Quick-Guide-EN.pdf` |
 | Setting up Godot and AI tools | `1-baslangic/Godot-ve-AI-Onerilen-Eklentiler-Rehberi.pdf` | `1-baslangic/Godot-and-AI-Recommended-Plugins-Guide.pdf` |
-| What is Git? | `1-baslangic/Git-Nedir-Ilk-Kez-Gorenler-Icin.pdf` | none yet |
+| What is Git? | `1-baslangic/Git-Nedir-Ilk-Kez-Gorenler-Icin.pdf` | `1-baslangic/What-Is-Git-For-First-Timers.pdf` |
 | What comes first: P0 / P1 / P2, MoSCoW | `2-planlama/Oyun-Gelistirme-Onceliklendirme-Rehberi-MoSCoW-P0-P2.pdf` | `2-planlama/Game-Dev-Prioritization-Guide-MoSCoW-P0-P2.pdf` |
 | Which document holds what | `2-planlama/Oyun-Gelistirmede-Belgeler-Rehberi-Gecmis-Simdi-Gelecek.pdf` | `2-planlama/Game-Dev-Documents-Guide-Past-Now-Next.pdf` |
-| The `production/` folder | `3-takip-ve-yayin/Oyun-Gelistirmede-Production-Klasoru-Rehberi.pdf` | none yet |
+| The `production/` folder | `3-takip-ve-yayin/Oyun-Gelistirmede-Production-Klasoru-Rehberi.pdf` | `3-takip-ve-yayin/Game-Dev-Production-Folder-Guide.pdf` |
 | Devlog, changelog, patch notes, postmortem | `3-takip-ve-yayin/Oyun-Gelistirme-Terimleri-Devlog-Changelog-Patch-Notes-Postmortem.pdf` | `3-takip-ve-yayin/Game-Dev-Terms-Devlog-Changelog-Patch-Notes-Postmortem.pdf` |
 
 Releasing a game (player test, store, page, first week) has its own 2-page guide in the
