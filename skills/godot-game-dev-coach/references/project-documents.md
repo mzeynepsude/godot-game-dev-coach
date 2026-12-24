@@ -43,6 +43,8 @@ two, split it.
 ├── production/
 │   ├── .gdignore            #       Keeps Godot from importing this folder
 │   ├── devlog.md            # PAST  What did we do, decide and drop, and why?
+│   ├── qa/playtests/        # PAST  What happened when others played?
+│   │   └── playtest-2026-12-24.md
 │   └── session-state/
 │       └── active.md        # NOW   Where did we stop? Its checkpoint is overwritten
 └── docs/
@@ -116,6 +118,46 @@ labels are translated (Turkish: Yapılan, Karar, Neden, İşe yaramayan, Denenme
 
 Player-facing release notes (`CHANGELOG.md`) are a different document: they say
 what changed for the player in a version. Start them at the first public build.
+
+## Playtest notes (`production/qa/playtests/`)
+
+When other people played the game and the user brings the results, save them in
+`playtest-YYYY-MM-DD.md`, one file per test, in the user's language. Do it without being
+asked and name the file in one sentence. The folder comes with the first note. A second
+test on the same day gets `-2` at the end.
+
+**Write the whole note in the language the user speaks to you**, also when this form or the
+GDD is in English. Turkish labels: Sürüm, Testçi sayısı, Soru, Başarı ölçütü, Sonuç, Ne
+oldu?, Testçi 1, Bulgular, Karar.
+
+```markdown
+# Playtest 2026-12-24
+
+- **Build:** 0.2-playtest · **Testers:** 3
+- **Question:** Can a new player finish Level 1 without help?
+- **Pass mark:** 2 of 3 testers · **Result:** 1 of 3, not passed
+
+## What happened
+- **Tester 1:** got stuck at the door, did not see the key. Liked the jump.
+- **Tester 2:** finished in 6 minutes, started again without being asked.
+
+## Findings
+- **P0:** The key is easy to miss (2 of 3 testers)
+- **P1:** The jump sound is too quiet (1 of 3)
+
+## Decision
+- Key gets a glow, added to Sprint 02. Not decided yet: jump sound
+```
+
+- **Write only what the user told you.** Leave out a line that has no answer, or ask one
+  short question about the most important gap. Never invent a tester or a quote.
+- **No names, contact details or faces:** "Tester 1", "Tester 2".
+- Fill in **Decision** after the user has decided. New ideas go to `BACKLOG.md`, tasks to
+  the sprint; the note only says where they went.
+- **Before the next test, read the latest note** and say what to compare: "Last time two
+  people missed the key. Let's see if the glow helps."
+- **In a CCGS project** the studio's `/playtest-report` writes these files, in the same
+  folder. Use it there. An existing folder for test notes also wins.
 
 ## Projects with their own document layout
 
