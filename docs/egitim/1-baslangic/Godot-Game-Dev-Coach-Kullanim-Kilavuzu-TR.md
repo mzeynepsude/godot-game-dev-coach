@@ -14,7 +14,7 @@
 | **Mod 4:** Adım Adım Godot 4 Geliştirme | Klasör/sahne ağacı (`snake_case` / `PascalCase`), tipli GDScript, _Call Down / Signal Up_, **F5** testi ve çalışan adımda **Git** yedeğiyle oyunu birlikte yapar. | _"Sprint 1'deki oyuncu hareketi sahnesini adım adım birlikte kuralım."_ |
 | **Mod 5:** Hata Ayıklama & handoff.md | Hatanın nedenini öğreterek çözer, sprint durumunu günceller ve sohbet uzadığında 6 maddelik `handoff.md` ile temiz devir yapar. | _"Karakter zıplarken hata veriyor, sebebini anlatıp düzeltelim."_ |
 | **Mod 6:** Godot + AI Kurulum & Güncelleme | Eksik Node.js/Git, `godot-tools` (port `6005`), Godot MCP, 7 çekirdek Godot 4 skill'i ve AssetLib eklentilerini kurar; istenince kendini günceller. | _"Godot + AI kurulumumu yap" / "Koç eklentisini güncelle."_ |
-| **Mod 7:** Playtest & İlk Yayın | Oynanabilir sürüm hazır olduğunda 2–3 kişilik sessiz playtest, temel cila, Godot 4 export testi ve sade **itch.io** paylaşım listesinde rehberlik eder. | _"İlk prototipim bitti, export alıp itch.io'da nasıl paylaşabilirim?"_ |
+| **Mod 7:** Playtest & İlk Yayın | Oynanabilir sürüm hazır olduğunda yaklaşık beş kişilik sessiz playtest, temel cila, Godot 4 export testi ve sade **itch.io** paylaşım listesinde rehberlik eder. | _"İlk prototipim bitti, export alıp itch.io'da nasıl paylaşabilirim?"_ |
 
 **Kurulum ve güncelleme (Antigravity):** tek komutla kur veya en son sürüme güncelle:
 
