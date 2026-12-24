@@ -23,8 +23,6 @@ With **Godot Game Dev Coach** installed, simply ask your AI assistant:
 - Poly Pizza (3D): <https://poly.pizza>
 - Quaternius (low-poly 3D): <https://quaternius.com>
 
-**Optional third-party API**
-
 ---
 
 ## Step-by-Step Setup Instructions (For AI Assistants)
