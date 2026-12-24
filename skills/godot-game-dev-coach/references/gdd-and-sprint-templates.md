@@ -137,7 +137,7 @@ Status: `TODO → IN PROGRESS → IMPLEMENTED (not tried yet) → TESTED → DON
 ```markdown
 # Playtest & Release Checklist — <Game Title>
 
-## 1. Playtest (2–3 Players)
+## 1. Playtest (about 5 Players)
 - [ ] Watch players try the game **without explaining the controls first**
 - [ ] Note top 3 moments where players got confused or stuck
 - [ ] Fix blocker issues only (park big new features in Backlog)
