@@ -65,7 +65,6 @@ In a project with `project.yaml` and `.claude/agents/`, load the
 `godot-game-dev-coach-studio` skill first, if it is installed: it says where that
 project keeps these documents.
 
-
 1. **Summary:** what was done, what was decided, what is still open. Build it from
    Git and the changed files as well as the conversation, whose early part may be
    gone. Say plainly what was not tested.
