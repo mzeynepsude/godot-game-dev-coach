@@ -6,6 +6,13 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+- **Visual terms guide:** twelve terms from displacement to color grading, with what each
+  does, when it is needed and where it is in Godot 4.8. Turkish and English, text and PDF,
+  in `docs/egitim/4-gorsellik/`. The coach has the short version in `industry-terms.md` and
+  uses it when a term comes up or the game looks too plain. Inspired by a video by
+  [@cizirt](https://www.instagram.com/cizirt/).
+
 ### Fixed
 - **Upgrading an old project:** the coach now explains the new `.uid` files and has them
   committed, and checks that `project.godot` really names the new version. A trial with a

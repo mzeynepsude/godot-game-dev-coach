@@ -124,7 +124,7 @@ next step in plain words, not what you read, and often needs no explanation at a
 | First code change in a project, Godot was updated, "which version?", or it worked in an older Godot ("sürüm", "4.8'e geçelim") | [godot-versions.md](./references/godot-versions.md) |
 | Something is broken, or the user asks whether the Godot files are right | [debugging.md](./references/debugging.md) |
 | Installing Godot, MCP, skills or addons | [godot-ai-setup-guide.md](./references/godot-ai-setup-guide.md) |
-| The user asks what an industry term means | [industry-terms.md](./references/industry-terms.md) |
+| The user asks what an industry or visual term means (normal map, bloom), or says the game looks too plain ("oyunum çok basit duruyor") | [industry-terms.md](./references/industry-terms.md) |
 | The user is new to Git, priorities or planning documents, or asks for a guide or a page to print ("rehber", "eğitim dosyası") | [training-guides.md](./references/training-guides.md) |
 | The core loop is `TESTED`, others will play, or it is time to export or publish ("arkadaşlarım denesin", "yayınlayalım") | section 6 of [gdd-and-sprint-templates.md](./references/gdd-and-sprint-templates.md) |
 
