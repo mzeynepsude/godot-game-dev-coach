@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [2.2.0] - 2026-12-29
+
 ### Added
 - **Visual terms guide:** twelve terms from displacement to color grading, with what each
   does, when it is needed and where it is in Godot 4.8. Turkish and English, text and PDF,
