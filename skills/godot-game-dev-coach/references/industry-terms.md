@@ -4,6 +4,7 @@ For the coach: explain a term when it comes up, in one plain sentence, with an
 example from the user's own game. Never recite the list. Put the words that
 belong to game development first (sections 1–3); the planning words in sections
 4–6 come from software teams in general, and many game studios use them too.
+Section 10 has the words for how a game looks.
 Studios use all of these a little differently, so say "usually", and tell the
 user to ask how their own team uses a term.
 
@@ -192,3 +193,29 @@ blocking me."
 - **Larger team or Claude Code Game Studios:** epics and stories as well.
 
 Use a term because it helps the work, not to look professional.
+
+## 10. Visual terms: how the game looks
+
+When a 3D game looks too plain, find the one or two missing steps below and do one
+at a time, in this order. If the **Studio add-on** is installed, use its
+`visual-upgrade.md` for the work itself; this table is for explaining.
+
+| Term | Turkish | What it does | Needed when | In Godot |
+| :--- | :--- | :--- | :--- | :--- |
+| **Displacement** | yüzey kabartma | Really moves the surface | Water or ground is flat as paper | Vertex shader |
+| **3D model** | 3B model | Replaces boxes with a real shape | The object cannot be recognised | `.glb` from Blender |
+| **Instancing** | çoğaltma | Draws one object many times at low cost | The scene is empty | `MultiMeshInstance3D` |
+| **Normal map** | normal haritası | Fakes small bumps; the shape stays the same | Surfaces look like plastic | `StandardMaterial3D` |
+| **PBR** | fiziksel tabanlı malzeme | Sets how matt or metallic a surface is | Stone, cloth and metal look alike | Roughness, Metallic |
+| **Shadow map** | gölge | Casts a light's shadow | Objects seem to float | `DirectionalLight3D` → Shadow |
+| **Ambient occlusion** | köşe gölgesi | Darkens corners and contact points | Corners are too bright | `WorldEnvironment` → SSAO (not in Mobile) |
+| **HDRI** | 360° gökyüzü görüntüsü | Sky picture that also lights the scene | The sky is one flat colour | `WorldEnvironment` → Sky |
+| **Atmospheric scattering** | uzaklık pusu | Blends far things into the sky | Far is as sharp as near | `WorldEnvironment` → Fog |
+| **Particle system** | parçacıklar | Dust, sparks, splashes | Movement leaves no trace | `GPUParticles3D` |
+| **Bloom** | ışık taşması | Halo around bright lights | Lamps look dull | `WorldEnvironment` → Glow |
+| **Color grading** | renk ayarı | Sets the colours of the whole picture | The colours do not match | `WorldEnvironment` → Adjustments |
+
+Often mixed up: displacement changes the shape, a normal map only tricks the light;
+a shadow has a direction, ambient occlusion has none.
+
+To print or read: [training-guides.md](./training-guides.md) has the 2-page guide.

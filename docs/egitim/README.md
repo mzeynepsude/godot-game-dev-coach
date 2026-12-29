@@ -27,3 +27,9 @@ Oyun yapmayı öğrenenler için tek ya da iki sayfalık rehberler. Yukarıdan a
 | --- | --- | --- | --- |
 | Production klasörü | İşi nerede takip edersin? | [MD](3-takip-ve-yayin/Oyun-Gelistirmede-Production-Klasoru-Rehberi.md) · [PDF](3-takip-ve-yayin/Oyun-Gelistirmede-Production-Klasoru-Rehberi.pdf) | [MD](3-takip-ve-yayin/Game-Dev-Production-Folder-Guide.md) · [PDF](3-takip-ve-yayin/Game-Dev-Production-Folder-Guide.pdf) |
 | Devlog, changelog, patch notes, postmortem | Dört terimin farkı ne? | [MD](3-takip-ve-yayin/Oyun-Gelistirme-Terimleri-Devlog-Changelog-Patch-Notes-Postmortem.md) · [PDF](3-takip-ve-yayin/Oyun-Gelistirme-Terimleri-Devlog-Changelog-Patch-Notes-Postmortem.pdf) | [MD](3-takip-ve-yayin/Game-Dev-Terms-Devlog-Changelog-Patch-Notes-Postmortem.md) · [PDF](3-takip-ve-yayin/Game-Dev-Terms-Devlog-Changelog-Patch-Notes-Postmortem.pdf) |
+
+## 4. Görsellik
+
+| Rehber | Ne öğrenirsin? | TR | EN |
+| --- | --- | --- | --- |
+| 12 görsel terim | Oyunun neden basit duruyor, hangi adım eksik? | [MD](4-gorsellik/Oyunu-Guzellestiren-12-Gorsel-Terim.md) · [PDF](4-gorsellik/Oyunu-Guzellestiren-12-Gorsel-Terim.pdf) | [MD](4-gorsellik/12-Visual-Terms-For-A-Better-Looking-Game.md) · [PDF](4-gorsellik/12-Visual-Terms-For-A-Better-Looking-Game.pdf) |

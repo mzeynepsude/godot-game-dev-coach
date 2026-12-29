@@ -223,6 +223,12 @@ New to game production? The coach teaches and applies two standard studio priori
 
 *Devlog, changelog, patch notes or postmortem? 1-page comparison:* [English PDF](docs/egitim/3-takip-ve-yayin/Game-Dev-Terms-Devlog-Changelog-Patch-Notes-Postmortem.pdf) · [Türkçe PDF](docs/egitim/3-takip-ve-yayin/Oyun-Gelistirme-Terimleri-Devlog-Changelog-Patch-Notes-Postmortem.pdf)
 
+## Why Does My Game Look Plain?
+
+Twelve visual terms (normal map, PBR, bloom and more): what each one does, when you need it and where it is in Godot.
+
+*Printable 2-page guides:* [English PDF](docs/egitim/4-gorsellik/12-Visual-Terms-For-A-Better-Looking-Game.pdf) · [Türkçe PDF](docs/egitim/4-gorsellik/Oyunu-Guzellestiren-12-Gorsel-Terim.pdf)
+
 ## Suggested Prompts
 
 - *"Set up my Godot 4 + AI tools, MCP server, and recommended skills"*
@@ -269,6 +275,7 @@ binaries.
 - **Modular GDD Vault** structure inspired by [GameScrye](https://gamescrye.com) — a collaborative game design workspace for indie developers.
 - **Canon Contradiction Auditing & Templates** adapted from the **Worldbuilding & Canon** skill workflow (`[CANON]` vs. `[DRAFT]` tagging, 4-dimension contradiction audit, and character/rule/timeline templates).
 - **Godot + AI Curated Setup Guide** adapted from the **OGK (Erciyes University Game Development Club / Godot 4 + AI Training)** setup handbook.
+- **Visual terms guide:** the order of the 12 terms is inspired by a video by [@cizirt](https://www.instagram.com/cizirt/) on Instagram.
 - **Open-Source Ecosystem Referenced in Setup Guide:** [godot-tools](https://github.com/godotengine/godot-vscode-plugin), [@coding-solo/godot-mcp](https://github.com/Coding-Solo/godot-mcp), [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills), [wshobson/agents](https://github.com/wshobson/agents), [find-skills](https://github.com/vercel-labs/skills), [ponytail](https://github.com/DietrichGebert/ponytail), and [caveman](https://github.com/JuliusBrussee/caveman).
 
 ## License

@@ -17,6 +17,7 @@ do the right thing and go on. No term lists, no tables, no "first let me explain
 | **What comes first** | Order the work yourself: what the core loop needs, then this sprint's goal, then polish. Park the rest under "later" | "Let's make the hero walk first; the sparkle needs something to pick up." |
 | **Documents** | Put each piece of information in its one place ([project-documents.md](./project-documents.md)) | Where you saved it, in a few words |
 | **`production/` folder** | Create it with the first devlog entry; open no empty folders | Nothing, unless they ask |
+| **How the game looks** | Look at the scene, name the one or two missing steps from section 10 of [industry-terms.md](./industry-terms.md), and do one at a time. Fun with grey boxes comes first | "The rocks look like plastic. Let's give them a rough surface first." |
 | **Release** | Go through the checklist in section 6 of [gdd-and-sprint-templates.md](./gdd-and-sprint-templates.md) one item at a time | The one item that comes next |
 
 Use the names (commit, P0, MoSCoW) when the user uses them or asks.
@@ -40,6 +41,7 @@ All links start with
 | Which document holds what | `2-planlama/Oyun-Gelistirmede-Belgeler-Rehberi-Gecmis-Simdi-Gelecek.pdf` | `2-planlama/Game-Dev-Documents-Guide-Past-Now-Next.pdf` |
 | The `production/` folder | `3-takip-ve-yayin/Oyun-Gelistirmede-Production-Klasoru-Rehberi.pdf` | `3-takip-ve-yayin/Game-Dev-Production-Folder-Guide.pdf` |
 | Devlog, changelog, patch notes, postmortem | `3-takip-ve-yayin/Oyun-Gelistirme-Terimleri-Devlog-Changelog-Patch-Notes-Postmortem.pdf` | `3-takip-ve-yayin/Game-Dev-Terms-Devlog-Changelog-Patch-Notes-Postmortem.pdf` |
+| Visual terms: normal map, PBR, bloom and nine more | `4-gorsellik/Oyunu-Guzellestiren-12-Gorsel-Terim.pdf` | `4-gorsellik/12-Visual-Terms-For-A-Better-Looking-Game.pdf` |
 
 Releasing a game (player test, store, page, first week) has its own 2-page guide in the
 Launch add-on's repository: [Turkish](https://github.com/mzeynepsude/godot-game-dev-coach-launch/blob/main/docs/Oyununu-Yayinlama-Rehberi-TR.pdf) ·
