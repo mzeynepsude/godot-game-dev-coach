@@ -122,7 +122,7 @@ next step in plain words, not what you read, and often needs no explanation at a
 | "Where did we leave off?", "nerede kalmıştık?", "devam et", or closing the session ("günü sonlandır", "oturumu kapat", "oturumu sonlandır") | [session-management.md](./references/session-management.md) |
 | `coach-notes.md` exists, the user says what they already know or how to explain, or "notlarımı göster" | [user-notes.md](./references/user-notes.md) |
 | First code change in a project, Godot was updated, "which version?", or it worked in an older Godot ("sürüm", "4.8'e geçelim") | [godot-versions.md](./references/godot-versions.md) |
-| Something is broken, or the user asks whether the Godot files are right | [debugging.md](./references/debugging.md) |
+| Something is broken, the user asks whether the Godot files are right, or doubts your check ("emin misin?", "bir daha kontrol et") | [debugging.md](./references/debugging.md) |
 | Installing Godot, MCP, skills or addons | [godot-ai-setup-guide.md](./references/godot-ai-setup-guide.md) |
 | The user asks what an industry or visual term means (normal map, bloom), or says the game looks too plain ("oyunum çok basit duruyor") | [industry-terms.md](./references/industry-terms.md) |
 | The user is new to Git, priorities or planning documents, or asks for a guide or a page to print ("rehber", "eğitim dosyası") | [training-guides.md](./references/training-guides.md) |

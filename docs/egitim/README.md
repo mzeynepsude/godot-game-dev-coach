@@ -32,4 +32,4 @@ Oyun yapmayı öğrenenler için tek ya da iki sayfalık rehberler. Yukarıdan a
 
 | Rehber | Ne öğrenirsin? | TR | EN |
 | --- | --- | --- | --- |
-| 12 görsel terim | Oyunun neden basit duruyor, hangi adım eksik? | [MD](4-gorsellik/Oyunu-Guzellestiren-12-Gorsel-Terim.md) · [PDF](4-gorsellik/Oyunu-Guzellestiren-12-Gorsel-Terim.pdf) | [MD](4-gorsellik/12-Visual-Terms-For-A-Better-Looking-Game.md) · [PDF](4-gorsellik/12-Visual-Terms-For-A-Better-Looking-Game.pdf) |
+| 16 görsel terim | Oyunun neden basit duruyor, hangi adım eksik? | [MD](4-gorsellik/Oyunu-Guzellestiren-16-Gorsel-Terim.md) · [PDF](4-gorsellik/Oyunu-Guzellestiren-16-Gorsel-Terim.pdf) | [MD](4-gorsellik/16-Visual-Terms-For-A-Better-Looking-Game.md) · [PDF](4-gorsellik/16-Visual-Terms-For-A-Better-Looking-Game.pdf) |

@@ -6,6 +6,15 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+- **A second look with fresh eyes:** before a build, GDD or store page goes out, the coach
+  offers a reviewer that has not seen the chat, and checks its findings. In `debugging.md`.
+  Idea from a video by [@grafikburak](https://www.instagram.com/grafikburak/).
+- **Four more visual terms:** procedural texture, emissive, reflection and volumetric fog, in
+  `industry-terms.md` and the visual terms guide (now 16 terms, text and PDF, new file names).
+  Checked with the Godot 4.8 docs. Inspired by videos by
+  [@dablabs.ai](https://www.instagram.com/dablabs.ai/).
+
 ## [2.2.0] - 2026-12-29
 
 ### Added
