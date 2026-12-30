@@ -12,7 +12,7 @@ goal is to **use what is already installed**, not to add more.
    | The request is about | Load |
    | :--- | :--- |
    | Releasing, selling or marketing: stores, dates, fees, page, price, reviews, tax, law, playtests with strangers | `godot-game-dev-coach-launch` |
-   | Claude Code Game Studios, or many specialists, 3D and music production | `godot-game-dev-coach-studio` |
+   | Claude Code Game Studios, many specialists, 3D and music production, a plain-looking 3D scene, a stiff 3D character | `godot-game-dev-coach-studio` |
    | Idea, GDD, plan, sprint, code, Git, saving the day's work | You, the coach |
 
 3. **Otherwise, does one installed skill fit?** The session's list may be cut short

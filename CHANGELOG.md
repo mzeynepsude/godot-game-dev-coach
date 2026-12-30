@@ -7,6 +7,9 @@ All notable changes to this project are documented here. The format follows
 ## [Unreleased]
 
 ### Changed
+- **The coach's map leads straight to the Studio add-on** when a 3D scene looks too plain or
+  a 3D character moves stiffly. It also says that an add-on's map is added to the coach's
+  own map and does not replace it.
 - The setup guide says "may be paid" next to the tools that can cost money.
 
 ### Added
