@@ -1,4 +1,4 @@
-# 12 Visual Terms for a Better-Looking Game
+# 16 Visual Terms for a Better-Looking Game
 
 For when you say “my game looks too plain” and want to find what is missing
 
@@ -18,30 +18,36 @@ For when you say “my game looks too plain” and want to find what is missing
 
 | Term | What does it do? | When do you need it? | In Godot |
 | --- | --- | --- | --- |
-| **4. Normal map** | Fakes cracks, scales or cloth without changing the model | Surfaces are smooth like plastic | `StandardMaterial3D` → Normal Map |
-| **5. PBR** (physically based rendering) | Sets how light behaves on a surface: roughness is how matt it is, metallic is whether it is metal | Stone, cloth and metal look the same | `StandardMaterial3D` → Roughness, Metallic |
+| **4. Procedural texture** | Makes stains, veins and rough patterns without an image file | A road, wall or floor is one flat colour | `NoiseTexture2D` or a shader |
+| **5. Normal map** | Fakes cracks, scales or cloth without changing the model | Surfaces are smooth like plastic | `StandardMaterial3D` → Normal Map |
+| **6. PBR** (physically based rendering) | Sets how light behaves on a surface: roughness is how matt it is, metallic is whether it is metal | Stone, cloth and metal look the same | `StandardMaterial3D` → Roughness, Metallic |
 
 ## 3. Light: how is it lit?
 
 | Term | What does it do? | When do you need it? | In Godot |
 | --- | --- | --- | --- |
-| **6. Shadow map** | Casts the shadow of a light, so objects stand on the ground | Objects seem to float | `DirectionalLight3D` → Shadow |
-| **7. Ambient occlusion** | Slightly darkens corners and places where objects touch | Corners are too bright | `WorldEnvironment` → SSAO |
-| **8. HDRI** (360° sky picture) | Is the sky and lights the scene too | The sky is one flat colour, the light looks fake | `WorldEnvironment` → Sky |
+| **7. Shadow map** | Casts the shadow of a light, so objects stand on the ground | Objects seem to float | `DirectionalLight3D` → Shadow |
+| **8. Ambient occlusion** | Slightly darkens corners and places where objects touch | Corners are too bright | `WorldEnvironment` → SSAO |
+| **9. HDRI** (360° sky picture) | Is the sky and lights the scene too | The sky is one flat colour, the light looks fake | `WorldEnvironment` → Sky |
+| **10. Emissive** | Makes windows, signs or crystals glow in the dark | Light sources look dull in a night scene | `StandardMaterial3D` → Emission |
+| **11. Reflection** | Shows lights and objects in water, wet roads and metal | A wet or shiny floor looks matt | `ReflectionProbe` or `WorldEnvironment` → SSR |
 
 ## 4. Air and final touches
 
 | Term | What does it do? | When do you need it? | In Godot |
 | --- | --- | --- | --- |
-| **9. Atmospheric scattering** (distance haze) | Blends far things into the sky colour and adds depth | A far mountain is as sharp as a near rock | `WorldEnvironment` → Fog |
-| **10. Particle system** | Makes dust, sparks and splashes | Movement leaves no trace | `GPUParticles3D` |
-| **11. Bloom** | Adds a halo around bright lights | Lamps and the sun look dull | `WorldEnvironment` → Glow |
-| **12. Color grading** | Sets the colour and contrast of the whole picture together | All is in place but the colours do not match | `WorldEnvironment` → Adjustments |
+| **12. Atmospheric scattering** (distance haze) | Blends far things into the sky colour and adds depth | A far mountain is as sharp as a near rock | `WorldEnvironment` → Fog |
+| **13. Volumetric fog** | Fills the air with fog, so light shows as a beam | Light from a lamp or window leaves no trace in the air | `WorldEnvironment` → Volumetric Fog |
+| **14. Particle system** | Makes dust, sparks and splashes | Movement leaves no trace | `GPUParticles3D` |
+| **15. Bloom** | Adds a halo around bright lights | Lamps and the sun look dull | `WorldEnvironment` → Glow |
+| **16. Color grading** | Sets the colour and contrast of the whole picture together | All is in place but the colours do not match | `WorldEnvironment` → Adjustments |
 
 ## 5. Easy to mix up
 
 - **Displacement or normal map?** Displacement really changes the shape. A normal map only tricks the light; from the side the surface is still flat.
 - **Shadow or ambient occlusion?** A shadow falls from a light and has a direction. Ambient occlusion is the soft darkening in corners and has none.
+- **Emissive or bloom?** Emissive makes the surface itself glow. Bloom adds a halo around it. Emissive alone does not light the wall next to it: add a light there.
+- **Distance haze or volumetric fog?** Haze fades far things. Volumetric fog shows beams of light.
 - **Bloom or color grading?** Bloom affects only bright places. Color grading affects the whole picture.
 
 ## 6. Rules that keep the order
@@ -59,6 +65,8 @@ Godot draws the picture in one of three ways (renderers). Web games always use C
 | Feature | Forward+ | Mobile | Compatibility |
 | --- | --- | --- | --- |
 | **Ambient occlusion (SSAO)** | Yes | No | Yes, simplified |
+| **Volumetric Fog, SSR** | Yes | No | No |
+| **ReflectionProbe** | Yes | Yes, up to 8 per mesh | Yes, up to 2 per mesh |
 | **Fog, Adjustments** | Yes | Yes | Yes |
 | **Glow (bloom)** | Yes | Yes, looks different | Yes, fewer settings |
 
@@ -68,4 +76,4 @@ Say **“My game looks too plain”** and the coach helps you find the missing s
 
 Ask **“What is a normal map?”** and it explains the term with an example from your own game.
 
-*Checked with the Godot 4.8 documentation. The order of the 12 terms is inspired by an Instagram video by [@cizirt](https://www.instagram.com/cizirt/).*
+*Checked with the Godot 4.8 documentation. The terms and their order are inspired by Instagram videos by [@cizirt](https://www.instagram.com/cizirt/) and [@dablabs.ai](https://www.instagram.com/dablabs.ai/).*

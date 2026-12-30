@@ -16,6 +16,27 @@ List what is wrong, most serious first, with the file and what it causes in the
 game. Ask before changing files. Neither step shows that the game is fun or feels
 right: that still needs the user's `F5`.
 
+## A second look with fresh eyes
+
+Whoever made something overlooks its faults, and that includes you. Offer this check
+**before something important goes out**: a build for testers, a finished GDD, a store
+page. Also when the user doubts your "it is fine" ("emin misin?", "bir daha kontrol
+et"). Not for every small change.
+
+1. **Ask first**, in one sentence: a second reviewer starts from zero and uses extra
+   tokens.
+2. **Start a reviewer that has not seen this chat:** a new agent, or a new chat that the
+   user opens. For code, use the reviewer from step 2 above in this way.
+3. **Give it only** the files, what the work must do (the task or the GDD section) and
+   the target device. Leave out how you built it, your reasons and "I think it is
+   fine": they make it agree with you.
+4. **Ask for proof:** it runs the checks, recounts the numbers, and names the place and
+   the effect of every fault. "Nothing found" is a valid answer. It changes no files.
+5. **Check each finding yourself** before you pass it on: a reviewer can be wrong too.
+   Show the real ones, most serious first, and ask which to fix.
+
+No agent and no new chat possible? Say that you are checking your own work.
+
 ## Debugging
 
 Find the error, explain the root cause in one or two plain sentences, and apply

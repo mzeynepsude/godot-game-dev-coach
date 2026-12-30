@@ -225,9 +225,9 @@ New to game production? The coach teaches and applies two standard studio priori
 
 ## Why Does My Game Look Plain?
 
-Twelve visual terms (normal map, PBR, bloom and more): what each one does, when you need it and where it is in Godot.
+Sixteen visual terms (normal map, PBR, reflection, bloom and more): what each one does, when you need it and where it is in Godot.
 
-*Printable 2-page guides:* [English PDF](docs/egitim/4-gorsellik/12-Visual-Terms-For-A-Better-Looking-Game.pdf) · [Türkçe PDF](docs/egitim/4-gorsellik/Oyunu-Guzellestiren-12-Gorsel-Terim.pdf)
+*Printable 2-page guides:* [English PDF](docs/egitim/4-gorsellik/16-Visual-Terms-For-A-Better-Looking-Game.pdf) · [Türkçe PDF](docs/egitim/4-gorsellik/Oyunu-Guzellestiren-16-Gorsel-Terim.pdf)
 
 ## Suggested Prompts
 
@@ -275,7 +275,8 @@ binaries.
 - **Modular GDD Vault** structure inspired by [GameScrye](https://gamescrye.com) — a collaborative game design workspace for indie developers.
 - **Canon Contradiction Auditing & Templates** adapted from the **Worldbuilding & Canon** skill workflow (`[CANON]` vs. `[DRAFT]` tagging, 4-dimension contradiction audit, and character/rule/timeline templates).
 - **Godot + AI Curated Setup Guide** adapted from the **OGK (Erciyes University Game Development Club / Godot 4 + AI Training)** setup handbook.
-- **Visual terms guide:** the order of the 12 terms is inspired by a video by [@cizirt](https://www.instagram.com/cizirt/) on Instagram.
+- **Visual terms guide:** the terms and their order are inspired by Instagram videos by [@cizirt](https://www.instagram.com/cizirt/) and [@dablabs.ai](https://www.instagram.com/dablabs.ai/).
+- **Second look with fresh eyes:** the idea of a reviewer that has not seen the chat is inspired by a video by [@grafikburak](https://www.instagram.com/grafikburak/) on Instagram; the steps are our own.
 - **Open-Source Ecosystem Referenced in Setup Guide:** [godot-tools](https://github.com/godotengine/godot-vscode-plugin), [@coding-solo/godot-mcp](https://github.com/Coding-Solo/godot-mcp), [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills), [wshobson/agents](https://github.com/wshobson/agents), [find-skills](https://github.com/vercel-labs/skills), [ponytail](https://github.com/DietrichGebert/ponytail), and [caveman](https://github.com/JuliusBrussee/caveman).
 
 ## License

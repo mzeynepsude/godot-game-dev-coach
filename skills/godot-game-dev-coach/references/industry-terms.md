@@ -205,17 +205,23 @@ at a time, in this order. If the **Studio add-on** is installed, use its
 | **Displacement** | yüzey kabartma | Really moves the surface | Water or ground is flat as paper | Vertex shader |
 | **3D model** | 3B model | Replaces boxes with a real shape | The object cannot be recognised | `.glb` from Blender |
 | **Instancing** | çoğaltma | Draws one object many times at low cost | The scene is empty | `MultiMeshInstance3D` |
+| **Procedural texture** | formülle üretilen doku | Makes a pattern without an image file | A road or wall is one flat colour | `NoiseTexture2D` or a shader |
 | **Normal map** | normal haritası | Fakes small bumps; the shape stays the same | Surfaces look like plastic | `StandardMaterial3D` |
 | **PBR** | fiziksel tabanlı malzeme | Sets how matt or metallic a surface is | Stone, cloth and metal look alike | Roughness, Metallic |
 | **Shadow map** | gölge | Casts a light's shadow | Objects seem to float | `DirectionalLight3D` → Shadow |
 | **Ambient occlusion** | köşe gölgesi | Darkens corners and contact points | Corners are too bright | `WorldEnvironment` → SSAO (not in Mobile) |
 | **HDRI** | 360° gökyüzü görüntüsü | Sky picture that also lights the scene | The sky is one flat colour | `WorldEnvironment` → Sky |
+| **Emissive** | kendinden parlama | Makes windows, signs, crystals glow | Light sources look dull at night | `StandardMaterial3D` → Emission |
+| **Reflection** | yansıma | Shows lights in water, wet roads, metal | A wet or shiny floor looks matt | `ReflectionProbe`, or SSR (Forward+ only) |
 | **Atmospheric scattering** | uzaklık pusu | Blends far things into the sky | Far is as sharp as near | `WorldEnvironment` → Fog |
+| **Volumetric fog** | hacimli sis | Fog in the air that shows light beams | Lamp light leaves no trace in the air | `WorldEnvironment` → Volumetric Fog (Forward+ only) |
 | **Particle system** | parçacıklar | Dust, sparks, splashes | Movement leaves no trace | `GPUParticles3D` |
 | **Bloom** | ışık taşması | Halo around bright lights | Lamps look dull | `WorldEnvironment` → Glow |
 | **Color grading** | renk ayarı | Sets the colours of the whole picture | The colours do not match | `WorldEnvironment` → Adjustments |
 
 Often mixed up: displacement changes the shape, a normal map only tricks the light;
-a shadow has a direction, ambient occlusion has none.
+a shadow has a direction, ambient occlusion has none; emissive makes the surface glow
+but does not light what is around it, so add a light; haze fades far things,
+volumetric fog shows beams.
 
 To print or read: [training-guides.md](./training-guides.md) has the 2-page guide.
