@@ -16,7 +16,7 @@ With **Godot Game Dev Coach** installed, simply ask your AI assistant:
 - Godot 4 (Official — Standard): <https://godotengine.org/download/>
 - Godot (Steam): <https://store.steampowered.com/app/404790/Godot_Engine/>
 - Godot (Epic Games): <https://store.epicgames.com/p/godot-engine>
-- Antigravity IDE: <https://antigravity.google/>
+- Antigravity IDE: <https://antigravity.google/> *(higher usage limits may be paid)*
 
 **Free 2D / 3D assets**
 - Kenney (2D/3D, CC0): <https://kenney.nl/assets>
@@ -59,7 +59,7 @@ The user can install these from the Extensions panel (`Ctrl+Shift+X`):
     "godotTools.lsp.serverPort": 6005
     ```
 - **`vscode-pdf`** (`tomoki1207.pdf`) — View GDDs, course PDFs, and guides inside the IDE.
-- **Claude Code (Optional — only if requested):** Install the `anthropic.claude-code` IDE extension and follow Anthropic's official installation docs (<https://claude.ai/code>) to install the native CLI. (Avoid the deprecated global npm package.)
+- **Claude Code (Optional — only if requested; may be paid):** Install the `anthropic.claude-code` IDE extension and follow Anthropic's official installation docs (<https://claude.ai/code>) to install the native CLI. (Avoid the deprecated global npm package.)
 
 ### 3. Godot MCP (`@coding-solo/godot-mcp` — Optional Live AI ↔ Godot Bridge)
 - Third-party package; let the user review `@coding-solo/godot-mcp` on npm before installing (`npm install -g @coding-solo/godot-mcp`).
