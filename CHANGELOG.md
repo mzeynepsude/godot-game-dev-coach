@@ -6,6 +6,9 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+- The setup guide says "may be paid" next to the tools that can cost money.
+
 ### Added
 - **A second look with fresh eyes:** before a build, GDD or store page goes out, the coach
   offers a reviewer that has not seen the chat, and checks its findings. In `debugging.md`.
